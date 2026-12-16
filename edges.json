@@ -1,0 +1,714 @@
+[
+ {
+  "id": "e-fb-survey-buchungsnummer",
+  "data": {
+   "ausloeser": "speichert die Antwort",
+   "from": "fb-survey",
+   "to": "fb-cf-buchungsnummer"
+  }
+ },
+ {
+  "id": "e-fb-survey-danke",
+  "data": {
+   "ausloeser": "nach dem Absenden",
+   "from": "fb-survey",
+   "to": "fb-danke"
+  }
+ },
+ {
+  "id": "e-fb-survey-erwartungen",
+  "data": {
+   "ausloeser": "speichert die Antwort",
+   "from": "fb-survey",
+   "to": "fb-cf-erwartungen"
+  }
+ },
+ {
+  "id": "e-fb-survey-fragen",
+  "data": {
+   "ausloeser": "enthält",
+   "from": "fb-survey",
+   "to": "fb-fragen"
+  }
+ },
+ {
+  "id": "e-fb-survey-highlight",
+  "data": {
+   "ausloeser": "speichert die Antwort",
+   "from": "fb-survey",
+   "to": "fb-cf-highlight"
+  }
+ },
+ {
+  "id": "e-fb-survey-hilfreich",
+  "data": {
+   "ausloeser": "speichert die Antwort",
+   "from": "fb-survey",
+   "to": "fb-cf-hilfreich"
+  }
+ },
+ {
+  "id": "e-fb-survey-kundenstimme-freigabe",
+  "data": {
+   "ausloeser": "speichert die Antwort",
+   "from": "fb-survey",
+   "to": "fb-cf-kundenstimme-freigabe"
+  }
+ },
+ {
+  "id": "e-fb-survey-reiseziel",
+  "data": {
+   "ausloeser": "speichert die Antwort",
+   "from": "fb-survey",
+   "to": "fb-cf-reiseziel"
+  }
+ },
+ {
+  "id": "e-fb-survey-sonstiges",
+  "data": {
+   "ausloeser": "speichert die Antwort",
+   "from": "fb-survey",
+   "to": "fb-cf-sonstiges"
+  }
+ },
+ {
+  "id": "e-fb-survey-verbesserung-reise",
+  "data": {
+   "ausloeser": "speichert die Antwort",
+   "from": "fb-survey",
+   "to": "fb-cf-verbesserung-reise"
+  }
+ },
+ {
+  "id": "e-fb-survey-verbesserung-service",
+  "data": {
+   "ausloeser": "speichert die Antwort",
+   "from": "fb-survey",
+   "to": "fb-cf-verbesserung-service"
+  }
+ },
+ {
+  "id": "e-fb-survey-weiterempfehlung",
+  "data": {
+   "ausloeser": "speichert die Antwort",
+   "from": "fb-survey",
+   "to": "fb-cf-weiterempfehlung"
+  }
+ },
+ {
+  "id": "e-fb-survey-wf",
+  "data": {
+   "ausloeser": "Survey abgeschickt",
+   "from": "fb-survey",
+   "to": "fb-wf-auswertung"
+  }
+ },
+ {
+  "id": "e-fb-survey-wiederbuchung",
+  "data": {
+   "ausloeser": "speichert die Antwort",
+   "from": "fb-survey",
+   "to": "fb-cf-wiederbuchung"
+  }
+ },
+ {
+  "id": "e-fb-survey-zufriedenheit-betreuung",
+  "data": {
+   "ausloeser": "speichert die Antwort",
+   "from": "fb-survey",
+   "to": "fb-cf-zufriedenheit-betreuung"
+  }
+ },
+ {
+  "id": "e-fb-survey-zufriedenheit-reise",
+  "data": {
+   "ausloeser": "speichert die Antwort",
+   "from": "fb-survey",
+   "to": "fb-cf-zufriedenheit-reise"
+  }
+ },
+ {
+  "id": "e-fb-wf-kundenstimme",
+  "data": {
+   "ausloeser": "setzt NEIN, JA – persönlich prüfen oder MANUELL PRÜFEN",
+   "from": "fb-wf-auswertung",
+   "to": "fb-cf-kundenstimme-potential"
+  }
+ },
+ {
+  "id": "e-fb-wf-n-ks-pruefen",
+  "data": {
+   "ausloeser": "bei Kundenstimme-Potenzial MANUELL PRÜFEN",
+   "from": "fb-wf-auswertung",
+   "to": "fb-n-kundenstimme-pruefen"
+  }
+ },
+ {
+  "id": "e-fb-wf-n-kundenstimme",
+  "data": {
+   "ausloeser": "bei GRÜN und Kundenstimme JA – persönlich prüfen",
+   "from": "fb-wf-auswertung",
+   "to": "fb-n-kundenstimme"
+  }
+ },
+ {
+  "id": "e-fb-wf-n-pruefen",
+  "data": {
+   "ausloeser": "Zweig Unklar (#UNKLAR#)",
+   "from": "fb-wf-auswertung",
+   "to": "fb-n-pruefen"
+  }
+ },
+ {
+  "id": "e-fb-wf-n-rot",
+  "data": {
+   "ausloeser": "bei Feedbackstatus ROT",
+   "from": "fb-wf-auswertung",
+   "to": "fb-n-rot"
+  }
+ },
+ {
+  "id": "e-fb-wf-status",
+  "data": {
+   "ausloeser": "setzt ROT, GRÜN oder GELB",
+   "from": "fb-wf-auswertung",
+   "to": "fb-cf-feedbackstatus"
+  }
+ },
+ {
+  "id": "e-fb-wf-task-kundenstimme",
+  "data": {
+   "ausloeser": "bei Kundenstimme-Potenzial MANUELL PRÜFEN",
+   "from": "fb-wf-auswertung",
+   "to": "fb-task-kundenstimme"
+  }
+ },
+ {
+  "id": "e-fb-wf-task-pruefen",
+  "data": {
+   "ausloeser": "Zweig Unklar (#UNKLAR#)",
+   "from": "fb-wf-auswertung",
+   "to": "fb-task-pruefen"
+  }
+ },
+ {
+  "id": "e-rc-cf-ampel",
+  "data": {
+   "ausloeser": "setzt Rot, Grün, Orange oder Gelb",
+   "from": "rc-wf-ampel",
+   "to": "rc-cf-ampel"
+  }
+ },
+ {
+  "id": "e-rc-cf-beratung",
+  "data": {
+   "ausloeser": "setzt 1, 2 oder 3",
+   "from": "rc-wf-beratung",
+   "to": "rc-cf-beratung"
+  }
+ },
+ {
+  "id": "e-rc-cf-beratung-amp",
+  "data": {
+   "ausloeser": "liest den Score",
+   "from": "rc-cf-beratung",
+   "to": "rc-wf-ampel"
+  }
+ },
+ {
+  "id": "e-rc-cf-buchung",
+  "data": {
+   "ausloeser": "setzt 1, 2 oder 3",
+   "from": "rc-wf-buchung",
+   "to": "rc-cf-buchung"
+  }
+ },
+ {
+  "id": "e-rc-cf-buchung-amp",
+  "data": {
+   "ausloeser": "liest den Score",
+   "from": "rc-cf-buchung",
+   "to": "rc-wf-ampel"
+  }
+ },
+ {
+  "id": "e-rc-cf-entscheidung",
+  "data": {
+   "ausloeser": "setzt 1, 2 oder 3",
+   "from": "rc-wf-entscheidung",
+   "to": "rc-cf-entscheidung"
+  }
+ },
+ {
+  "id": "e-rc-cf-entscheidung-amp",
+  "data": {
+   "ausloeser": "liest den Score",
+   "from": "rc-cf-entscheidung",
+   "to": "rc-wf-ampel"
+  }
+ },
+ {
+  "id": "e-rc-cf-recherche",
+  "data": {
+   "ausloeser": "setzt 1, 2 oder 3",
+   "from": "rc-wf-recherche",
+   "to": "rc-cf-recherche"
+  }
+ },
+ {
+  "id": "e-rc-cf-recherche-amp",
+  "data": {
+   "ausloeser": "liest den Score",
+   "from": "rc-cf-recherche",
+   "to": "rc-wf-ampel"
+  }
+ },
+ {
+  "id": "e-rc-survey-fragen",
+  "data": {
+   "ausloeser": "enthält",
+   "from": "rc-survey",
+   "to": "rc-fragen"
+  }
+ },
+ {
+  "id": "e-rc-wf-ampel",
+  "data": {
+   "ausloeser": "Survey Submitted, wartet 1 Minute",
+   "from": "rc-survey",
+   "to": "rc-wf-ampel"
+  }
+ },
+ {
+  "id": "e-rc-wf-beratung",
+  "data": {
+   "ausloeser": "Survey Submitted",
+   "from": "rc-survey",
+   "to": "rc-wf-beratung"
+  }
+ },
+ {
+  "id": "e-rc-wf-buchung",
+  "data": {
+   "ausloeser": "Survey Submitted",
+   "from": "rc-survey",
+   "to": "rc-wf-buchung"
+  }
+ },
+ {
+  "id": "e-rc-wf-entscheidung",
+  "data": {
+   "ausloeser": "Survey Submitted",
+   "from": "rc-survey",
+   "to": "rc-wf-entscheidung"
+  }
+ },
+ {
+  "id": "e-rc-wf-recherche",
+  "data": {
+   "ausloeser": "Survey Submitted",
+   "from": "rc-survey",
+   "to": "rc-wf-recherche"
+  }
+ },
+ {
+  "id": "e-rs-survey-fragen",
+  "data": {
+   "ausloeser": "enthält",
+   "from": "rs-survey",
+   "to": "rs-fragen"
+  }
+ },
+ {
+  "id": "e-rs-survey-wf-bedarf-farblicht",
+  "data": {
+   "ausloeser": "nach dem Absenden",
+   "from": "rs-survey",
+   "to": "rs-wf-bedarf-farblicht"
+  }
+ },
+ {
+  "id": "e-rs-survey-wf-bedarf-reisebalance",
+  "data": {
+   "ausloeser": "nach dem Absenden",
+   "from": "rs-survey",
+   "to": "rs-wf-bedarf-reisebalance"
+  }
+ },
+ {
+  "id": "e-rs-survey-wf-bedarf-reiseprofil",
+  "data": {
+   "ausloeser": "nach dem Absenden",
+   "from": "rs-survey",
+   "to": "rs-wf-bedarf-reiseprofil"
+  }
+ },
+ {
+  "id": "e-rs-survey-wf-bedarf-reisezielcoaching",
+  "data": {
+   "ausloeser": "nach dem Absenden",
+   "from": "rs-survey",
+   "to": "rs-wf-bedarf-reisezielcoaching"
+  }
+ },
+ {
+  "id": "e-rs-survey-wf-interesse-energetisch",
+  "data": {
+   "ausloeser": "nach dem Absenden",
+   "from": "rs-survey",
+   "to": "rs-wf-interesse-energetisch"
+  }
+ },
+ {
+  "id": "e-rs-survey-wf-interesse-farblicht",
+  "data": {
+   "ausloeser": "nach dem Absenden",
+   "from": "rs-survey",
+   "to": "rs-wf-interesse-farblicht"
+  }
+ },
+ {
+  "id": "e-rs-survey-wf-interesse-reisebalance",
+  "data": {
+   "ausloeser": "nach dem Absenden",
+   "from": "rs-survey",
+   "to": "rs-wf-interesse-reisebalance"
+  }
+ },
+ {
+  "id": "e-rs-survey-wf-interesse-reisekompass",
+  "data": {
+   "ausloeser": "nach dem Absenden",
+   "from": "rs-survey",
+   "to": "rs-wf-interesse-reisekompass"
+  }
+ },
+ {
+  "id": "e-rs-survey-wf-interesse-reiseprofil",
+  "data": {
+   "ausloeser": "nach dem Absenden",
+   "from": "rs-survey",
+   "to": "rs-wf-interesse-reiseprofil"
+  }
+ },
+ {
+  "id": "e-rs-survey-wf-interesse-reisezielcoaching",
+  "data": {
+   "ausloeser": "nach dem Absenden",
+   "from": "rs-survey",
+   "to": "rs-wf-interesse-reisezielcoaching"
+  }
+ },
+ {
+  "id": "e-rs-survey-wf-wunsch-reisekompass",
+  "data": {
+   "ausloeser": "nach dem Absenden",
+   "from": "rs-survey",
+   "to": "rs-wf-wunsch-reisekompass"
+  }
+ },
+ {
+  "id": "e-rs-wf-bedarf-farblicht-feld",
+  "data": {
+   "ausloeser": "setzt Ja / Nein",
+   "from": "rs-wf-bedarf-farblicht",
+   "to": "rs-wert-bedarf-farblicht"
+  }
+ },
+ {
+  "id": "e-rs-wf-bedarf-reisebalance-feld",
+  "data": {
+   "ausloeser": "setzt Ja / Nein",
+   "from": "rs-wf-bedarf-reisebalance",
+   "to": "rs-wert-bedarf-reisebalance"
+  }
+ },
+ {
+  "id": "e-rs-wf-bedarf-reiseprofil-feld",
+  "data": {
+   "ausloeser": "setzt Ja / Nein",
+   "from": "rs-wf-bedarf-reiseprofil",
+   "to": "rs-wert-bedarf-reiseprofil"
+  }
+ },
+ {
+  "id": "e-rs-wf-bedarf-reisezielcoaching-feld",
+  "data": {
+   "ausloeser": "setzt Ja / Nein",
+   "from": "rs-wf-bedarf-reisezielcoaching",
+   "to": "rs-wert-bedarf-reisezielcoaching"
+  }
+ },
+ {
+  "id": "e-rs-wf-interesse-energetisch-feld",
+  "data": {
+   "ausloeser": "setzt Hoch / Mittel / Kein",
+   "from": "rs-wf-interesse-energetisch",
+   "to": "rs-wert-interesse-energetisch"
+  }
+ },
+ {
+  "id": "e-rs-wf-interesse-reisekompass-feld",
+  "data": {
+   "ausloeser": "setzt Hoch / Mittel / Kein",
+   "from": "rs-wf-interesse-reisekompass",
+   "to": "rs-wert-interesse-reisekompass"
+  }
+ },
+ {
+  "id": "e-rs-wf-wunsch-reisekompass-feld",
+  "data": {
+   "ausloeser": "setzt Ja / Nein",
+   "from": "rs-wf-wunsch-reisekompass",
+   "to": "rs-wert-wunsch-reisekompass"
+  }
+ },
+ {
+  "id": "e-sl-alle",
+  "data": {
+   "ausloeser": "zeigt alle Karten",
+   "from": "p-angebot",
+   "to": "sl-alle"
+  }
+ },
+ {
+  "id": "e-sl-offen",
+  "data": {
+   "ausloeser": "zeigt offene Karten",
+   "from": "p-angebot",
+   "to": "sl-offen"
+  }
+ },
+ {
+  "id": "e-storno-in",
+  "data": {
+   "ausloeser": "Termin storniert",
+   "from": "k-ab",
+   "to": "wf-storno"
+  }
+ },
+ {
+  "id": "e-storno-out",
+  "data": {
+   "ausloeser": "schiebt Karte auf Rückfrage",
+   "from": "wf-storno",
+   "to": "p-angebot"
+  }
+ },
+ {
+  "id": "e1",
+  "data": {
+   "ausloeser": "Formular abgeschickt",
+   "from": "f-start",
+   "to": "wf-mails"
+  }
+ },
+ {
+  "id": "e10",
+  "data": {
+   "ausloeser": "Kunde antwortet per Mail (Customer Replied)",
+   "from": "t-aktiv",
+   "to": "wf-antwort"
+  }
+ },
+ {
+  "id": "e11",
+  "data": {
+   "ausloeser": "INHALT, UNKLAR: Rückfrage · RESERVIERUNG: Reservierungswunsch · ABSAGE: Reise NICHT gebucht",
+   "from": "wf-antwort",
+   "to": "p-angebot"
+  }
+ },
+ {
+  "id": "e12",
+  "data": {
+   "ausloeser": "außer EMPFANG: aus Workflow entfernt",
+   "from": "wf-antwort",
+   "to": "wf-mails"
+  }
+ },
+ {
+  "id": "e13",
+  "data": {
+   "ausloeser": "außer EMPFANG: entfernt",
+   "from": "wf-antwort",
+   "to": "t-aktiv"
+  }
+ },
+ {
+  "id": "e14",
+  "data": {
+   "ausloeser": "Phase geändert",
+   "from": "p-angebot",
+   "to": "wf-phase"
+  }
+ },
+ {
+  "id": "e15",
+  "data": {
+   "ausloeser": "Reserviert: setzt",
+   "from": "wf-phase",
+   "to": "t-res"
+  }
+ },
+ {
+  "id": "e16",
+  "data": {
+   "ausloeser": "Reise NICHT gebucht: setzt · Rückfrage: entfernt",
+   "from": "wf-phase",
+   "to": "t-nicht"
+  }
+ },
+ {
+  "id": "e17",
+  "data": {
+   "ausloeser": "Reserviert, gebucht, NICHT gebucht: entfernt · Rückfrage: setzt",
+   "from": "wf-phase",
+   "to": "t-angebot"
+  }
+ },
+ {
+  "id": "e18",
+  "data": {
+   "ausloeser": "Angebotsbesprechung gebucht, Rückfrage, Reservierungswunsch, Reserviert, gebucht, NICHT gebucht: aus Workflow entfernt",
+   "from": "wf-phase",
+   "to": "wf-mails"
+  }
+ },
+ {
+  "id": "e19",
+  "data": {
+   "ausloeser": "Link „Beratungstermin buchen“",
+   "from": "m2",
+   "to": "k-ab"
+  }
+ },
+ {
+  "id": "e2",
+  "data": {
+   "ausloeser": "nächster Werktag",
+   "from": "wf-mails",
+   "to": "m1"
+  }
+ },
+ {
+  "id": "e20",
+  "data": {
+   "ausloeser": "Formularfeld füllt es",
+   "from": "f-start",
+   "to": "cf-reiseziel"
+  }
+ },
+ {
+  "id": "e21",
+  "data": {
+   "ausloeser": "Name der Karte, Benachrichtigung „Kunde hat nicht reagiert“",
+   "from": "cf-reiseziel",
+   "to": "wf-mails"
+  }
+ },
+ {
+  "id": "e22",
+  "data": {
+   "ausloeser": "in allen Benachrichtigungen",
+   "from": "cf-reiseziel",
+   "to": "wf-antwort"
+  }
+ },
+ {
+  "id": "e23",
+  "data": {
+   "ausloeser": "Phase auf Rückfrage oder Reservierungswunsch: nach 7 Tagen in derselben Phase einmal Erinnerung an Kathrin",
+   "from": "p-angebot",
+   "to": "wf-erinnerung"
+  }
+ },
+ {
+  "id": "e24",
+  "data": {
+   "ausloeser": "in der Erinnerung",
+   "from": "cf-reiseziel",
+   "to": "wf-erinnerung"
+  }
+ },
+ {
+  "id": "e25",
+  "data": {
+   "ausloeser": "Angebotsbesprechung gebucht, Rückfrage, Reservierungswunsch: entfernt",
+   "from": "wf-phase",
+   "to": "t-aktiv"
+  }
+ },
+ {
+  "id": "e3",
+  "data": {
+   "ausloeser": "nach Wartezeit",
+   "from": "wf-mails",
+   "to": "m2"
+  }
+ },
+ {
+  "id": "e4",
+  "data": {
+   "ausloeser": "nach Wartezeit",
+   "from": "wf-mails",
+   "to": "m3"
+  }
+ },
+ {
+  "id": "e5",
+  "data": {
+   "ausloeser": "Start: setzt",
+   "from": "wf-mails",
+   "to": "t-angebot"
+  }
+ },
+ {
+  "id": "e6",
+  "data": {
+   "ausloeser": "Start: setzt · Ende/Goal: entfernt",
+   "from": "wf-mails",
+   "to": "t-aktiv"
+  }
+ },
+ {
+  "id": "e7",
+  "data": {
+   "ausloeser": "Start: Karte Angebot gesendet · Goal: Angebotsbesprechung gebucht · Ende ohne Reaktion: Reise NICHT gebucht",
+   "from": "wf-mails",
+   "to": "p-angebot"
+  }
+ },
+ {
+  "id": "e8",
+  "data": {
+   "ausloeser": "Link „Beratungstermin buchen“",
+   "from": "m1",
+   "to": "k-ab"
+  }
+ },
+ {
+  "id": "e9",
+  "data": {
+   "ausloeser": "Termin gebucht: Goal, Kette stoppt",
+   "from": "k-ab",
+   "to": "wf-mails"
+  }
+ },
+ {
+  "id": "rc-e-disq-kal",
+  "data": {
+   "ausloeser": "Redirect to URL",
+   "from": "rc-disq",
+   "to": "rc-k-beratung"
+  }
+ },
+ {
+  "id": "rc-e-survey-danke",
+  "data": {
+   "ausloeser": "Neukunden nach dem Absenden",
+   "from": "rc-survey",
+   "to": "rc-danke"
+  }
+ }
+]

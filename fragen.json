@@ -1,0 +1,3730 @@
+[
+ {
+  "id": "fb-q01",
+  "data": {
+   "antworten": [],
+   "feld": "fb_reiseziel",
+   "frage": "Wohin hat Sie Ihre Reise geführt?",
+   "geprueft": true,
+   "pflicht": "ja",
+   "pos": 1,
+   "sichtbar": "immer",
+   "slide": "Wie war Ihr Urlaub? Feedback zu Ihrer Reise",
+   "slide_pos": 1,
+   "survey": "fb-survey",
+   "typ": "Single line"
+  }
+ },
+ {
+  "id": "fb-q02",
+  "data": {
+   "antworten": [],
+   "feld": "fb_buchungsnummer",
+   "frage": "Ihre Buchungsnummer (falls zur Hand)",
+   "geprueft": true,
+   "pflicht": "nein",
+   "pos": 2,
+   "sichtbar": "immer",
+   "slide": "Wie war Ihr Urlaub? Feedback zu Ihrer Reise",
+   "slide_pos": 1,
+   "survey": "fb-survey",
+   "typ": "Single line"
+  }
+ },
+ {
+  "id": "fb-q03",
+  "data": {
+   "antworten": [
+    {
+     "text": "rundum zufrieden",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "positiv, zählt für Feedbackstatus GRÜN",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    },
+    {
+     "text": "sehr zufrieden",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "positiv, zählt für Feedbackstatus GRÜN",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    },
+    {
+     "text": "teils/teils",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Feedbackstatus GELB, wenn nichts ROT ist",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    },
+    {
+     "text": "eher unzufrieden",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Feedbackstatus ROT",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    },
+    {
+     "text": "sehr unzufrieden",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Feedbackstatus ROT",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    }
+   ],
+   "feld": "fb_zufriedenheit_reise",
+   "frage": "Wie zufrieden waren Sie insgesamt mit Ihrer Reise?",
+   "geprueft": true,
+   "pflicht": "ja",
+   "pos": 3,
+   "sichtbar": "immer",
+   "slide": "Wie war Ihre Reise?",
+   "slide_pos": 2,
+   "survey": "fb-survey",
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "fb-q04",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ja, vollständig",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "positiv, zählt für Feedbackstatus GRÜN",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    },
+    {
+     "text": "Ja, überwiegend",
+     "wirkung": [
+      {
+       "art": "zeigt",
+       "ziel": "fb-q05"
+      },
+      {
+       "art": "wert",
+       "wert": "positiv, zählt für Feedbackstatus GRÜN",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    },
+    {
+     "text": "Teilweise",
+     "wirkung": [
+      {
+       "art": "zeigt",
+       "ziel": "fb-q05"
+      },
+      {
+       "art": "wert",
+       "wert": "Feedbackstatus GELB, wenn nichts ROT ist",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    },
+    {
+     "text": "Eher nicht",
+     "wirkung": [
+      {
+       "art": "zeigt",
+       "ziel": "fb-q05"
+      },
+      {
+       "art": "wert",
+       "wert": "Feedbackstatus ROT",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    },
+    {
+     "text": "Nein",
+     "wirkung": [
+      {
+       "art": "zeigt",
+       "ziel": "fb-q05"
+      },
+      {
+       "art": "wert",
+       "wert": "Feedbackstatus ROT",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    }
+   ],
+   "feld": "fb_erwartungen_erfuellt",
+   "frage": "Hat Ihre Reise Ihre Erwartungen erfüllt?",
+   "geprueft": true,
+   "pflicht": "ja",
+   "pos": 4,
+   "sichtbar": "immer",
+   "slide": "Wie war Ihre Reise?",
+   "slide_pos": 2,
+   "survey": "fb-survey",
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "fb-q05",
+  "data": {
+   "antworten": [
+    {
+     "text": "Freitext",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "KI-Auswertung: #BESCHWERDE# = ROT, #VERBESSERUNG# = GELB, #UNKLAR# = Mail und Aufgabe zum Prüfen",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    }
+   ],
+   "feld": "fb_verbesserung_reise",
+   "frage": "Was hätte auf Ihrer Reise besser laufen können oder Ihren Erwartungen mehr entsprechen sollen?",
+   "geprueft": true,
+   "pflicht": "nein",
+   "pos": 5,
+   "sichtbar": "nur wenn „Hat Ihre Reise Ihre Erwartungen erfüllt?“ nicht „Ja, vollständig“ ist",
+   "slide": "Wie war Ihre Reise?",
+   "slide_pos": 2,
+   "survey": "fb-survey",
+   "typ": "Multi line"
+  }
+ },
+ {
+  "id": "fb-q06",
+  "data": {
+   "antworten": [
+    {
+     "text": "Freitext",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "KI-Auswertung: #BESCHWERDE# = ROT, #VERBESSERUNG# = GELB, #UNKLAR# = Mail und Aufgabe zum Prüfen",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    }
+   ],
+   "feld": "fb_highlight",
+   "frage": "Was hat Ihnen auf Ihrer Reise besonders gut gefallen?",
+   "geprueft": true,
+   "pflicht": "nein",
+   "pos": 6,
+   "sichtbar": "immer",
+   "slide": "Wie war Ihre Reise?",
+   "slide_pos": 2,
+   "survey": "fb-survey",
+   "typ": "Multi line"
+  }
+ },
+ {
+  "id": "fb-q07",
+  "data": {
+   "antworten": [
+    {
+     "text": "sehr unzufrieden",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Feedbackstatus ROT",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    },
+    {
+     "text": "eher unzufrieden",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Feedbackstatus ROT",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    },
+    {
+     "text": "teils/teils",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Feedbackstatus GELB, wenn nichts ROT ist",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    },
+    {
+     "text": "sehr zufrieden",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "positiv, zählt für Feedbackstatus GRÜN",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    },
+    {
+     "text": "rundum zufrieden",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "positiv, zählt für Feedbackstatus GRÜN",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    }
+   ],
+   "feld": "fb_zufriedenheit_betreuung",
+   "frage": "Wie zufrieden waren Sie mit unserer persönlichen Betreuung?",
+   "geprueft": true,
+   "pflicht": "ja",
+   "pos": 7,
+   "sichtbar": "immer",
+   "slide": "Ihre Erfahrung mit uns",
+   "slide_pos": 3,
+   "survey": "fb-survey",
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "fb-q08",
+  "data": {
+   "antworten": [
+    {
+     "text": "Freitext",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "KI-Auswertung: #BESCHWERDE# = ROT, #VERBESSERUNG# = GELB, #UNKLAR# = Mail und Aufgabe zum Prüfen",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    }
+   ],
+   "feld": "fb_hilfreich_planung",
+   "frage": "Was war für Sie bei der Reiseplanung mit uns besonders hilfreich?",
+   "geprueft": true,
+   "pflicht": "nein",
+   "pos": 8,
+   "sichtbar": "immer",
+   "slide": "Ihre Erfahrung mit uns",
+   "slide_pos": 3,
+   "survey": "fb-survey",
+   "typ": "Multi line"
+  }
+ },
+ {
+  "id": "fb-q09",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ja, auf jeden Fall",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "positiv, zählt für Feedbackstatus GRÜN",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    },
+    {
+     "text": "Wahrscheinlich",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "positiv, zählt für Feedbackstatus GRÜN",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    },
+    {
+     "text": "Vielleicht",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Feedbackstatus GELB, wenn nichts ROT ist",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    },
+    {
+     "text": "Eher nicht",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Feedbackstatus ROT",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    },
+    {
+     "text": "Nein",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Feedbackstatus ROT",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    }
+   ],
+   "feld": "fb_weiterempfehlung",
+   "frage": "Würden Sie unser Reisebüro weiterempfehlen?",
+   "geprueft": true,
+   "pflicht": "ja",
+   "pos": 9,
+   "sichtbar": "immer",
+   "slide": "Ihre persönliche Rückmeldung",
+   "slide_pos": 4,
+   "survey": "fb-survey",
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "fb-q10",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ja, auf jeden Fall",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "positiv, zählt für Feedbackstatus GRÜN",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    },
+    {
+     "text": "Wahrscheinlich ja",
+     "wirkung": [
+      {
+       "art": "zeigt",
+       "ziel": "fb-q11"
+      },
+      {
+       "art": "wert",
+       "wert": "positiv, zählt für Feedbackstatus GRÜN",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    },
+    {
+     "text": "Ich weiß es noch nicht",
+     "wirkung": [
+      {
+       "art": "zeigt",
+       "ziel": "fb-q11"
+      },
+      {
+       "art": "wert",
+       "wert": "Feedbackstatus GELB, wenn nichts ROT ist",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    },
+    {
+     "text": "Eher nicht",
+     "wirkung": [
+      {
+       "art": "zeigt",
+       "ziel": "fb-q11"
+      },
+      {
+       "art": "wert",
+       "wert": "Feedbackstatus ROT",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    },
+    {
+     "text": "Nein",
+     "wirkung": [
+      {
+       "art": "zeigt",
+       "ziel": "fb-q11"
+      },
+      {
+       "art": "wert",
+       "wert": "Feedbackstatus ROT",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    }
+   ],
+   "feld": "fb_wiederbuchung",
+   "frage": "Würden Sie Ihre nächste Reise wieder mit uns planen?",
+   "geprueft": true,
+   "pflicht": "ja",
+   "pos": 10,
+   "sichtbar": "immer",
+   "slide": "Ihre persönliche Rückmeldung",
+   "slide_pos": 4,
+   "survey": "fb-survey",
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "fb-q11",
+  "data": {
+   "antworten": [
+    {
+     "text": "Freitext",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "KI-Auswertung: #BESCHWERDE# = ROT, #VERBESSERUNG# = GELB, #UNKLAR# = Mail und Aufgabe zum Prüfen",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    }
+   ],
+   "feld": "fb_verbesserung_service",
+   "frage": "Was müsste sich aus Ihrer Sicht an unserer Beratung oder unserem Service verändern, damit Sie wieder mit uns planen würden?",
+   "geprueft": true,
+   "pflicht": "nein",
+   "pos": 11,
+   "sichtbar": "nur wenn „Würden Sie Ihre nächste Reise wieder mit uns planen?“ nicht „Ja, auf jeden Fall“ ist",
+   "slide": "Ihre persönliche Rückmeldung",
+   "slide_pos": 4,
+   "survey": "fb-survey",
+   "typ": "Multi line"
+  }
+ },
+ {
+  "id": "fb-q12",
+  "data": {
+   "antworten": [
+    {
+     "text": "Freitext",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "KI-Auswertung: #BESCHWERDE# = ROT, #VERBESSERUNG# = GELB, #UNKLAR# = Mail und Aufgabe zum Prüfen",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    }
+   ],
+   "feld": "fb_sonstiges",
+   "frage": "Möchten Sie uns noch etwas zu Ihrer Reise oder Ihrer Erfahrung mit unserem Reisebüro mitteilen?",
+   "geprueft": true,
+   "pflicht": "nein",
+   "pos": 12,
+   "sichtbar": "immer",
+   "slide": "Ihre persönliche Rückmeldung ",
+   "slide_pos": 5,
+   "survey": "fb-survey",
+   "typ": "Multi line"
+  }
+ },
+ {
+  "id": "fb-q13",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ja, gerne",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Kundenstimme-Potenzial bei GRÜN JA – persönlich prüfen, bei GELB oder ROT MANUELL PRÜFEN",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    },
+    {
+     "text": "Nein",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Kundenstimme-Potenzial NEIN",
+       "ziel": "fb-wf-auswertung"
+      }
+     ]
+    }
+   ],
+   "feld": "fb_kundenstimme_freigabe",
+   "frage": "Dürfen wir Ihre Rückmeldung als Kundenstimme verwenden?",
+   "geprueft": true,
+   "pflicht": "ja",
+   "pos": 13,
+   "sichtbar": "immer",
+   "slide": "Ihre persönliche Rückmeldung ",
+   "slide_pos": 5,
+   "survey": "fb-survey",
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "q1",
+  "data": {
+   "antworten": [],
+   "feld": "Standardfeld",
+   "frage": "Vorname",
+   "geprueft": false,
+   "pflicht": "nein",
+   "pos": 0,
+   "sichtbar": "immer",
+   "slide": "Persönliche Angaben",
+   "slide_pos": 0,
+   "typ": "Text"
+  }
+ },
+ {
+  "id": "q10",
+  "data": {
+   "antworten": [],
+   "feld": "vq_ausschlussziele",
+   "frage": "Gibt es Reiseziele die sie ausschließen möchten?",
+   "geprueft": false,
+   "pflicht": "nein",
+   "pos": 9,
+   "sichtbar": "ausgeblendet, wenn „Soll dieses Hotel die Grundlage unserer Planung sein?“ = „Ja bitte genau dieses Hotel prüfen“",
+   "slide": "Hotel und Anreise",
+   "slide_pos": 2,
+   "typ": "Single line"
+  }
+ },
+ {
+  "id": "q11",
+  "data": {
+   "antworten": [
+    {
+     "text": "Flugzeug",
+     "wirkung": [
+      {
+       "art": "zeigt",
+       "ziel": "q12"
+      },
+      {
+       "art": "zeigt",
+       "ziel": "q13"
+      }
+     ]
+    },
+    {
+     "text": "Auto",
+     "wirkung": []
+    },
+    {
+     "text": "Bahn",
+     "wirkung": []
+    },
+    {
+     "text": "Bus",
+     "wirkung": []
+    },
+    {
+     "text": "Schiff/Fähre",
+     "wirkung": []
+    },
+    {
+     "text": "Ich bin noch offen",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      }
+     ]
+    }
+   ],
+   "feld": "vq_anreiseart",
+   "frage": "Wie möchten sie anreisen?",
+   "geprueft": false,
+   "pflicht": "ja",
+   "pos": 10,
+   "sichtbar": "immer",
+   "slide": "Hotel und Anreise",
+   "slide_pos": 2,
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "q12",
+  "data": {
+   "antworten": [],
+   "feld": "vq_abflughafen",
+   "frage": "Von welchem Flughafen möchten sie bevorzugt starten?",
+   "geprueft": false,
+   "pflicht": "bedingt",
+   "pos": 11,
+   "sichtbar": "nur wenn „Wie möchten sie anreisen?“ = „Flugzeug“",
+   "slide": "Flughafen",
+   "slide_pos": 3,
+   "typ": "Single line"
+  }
+ },
+ {
+  "id": "q13",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ja",
+     "wirkung": [
+      {
+       "art": "zeigt",
+       "ziel": "q14"
+      },
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      }
+     ]
+    },
+    {
+     "text": "Nein",
+     "wirkung": []
+    }
+   ],
+   "feld": "vq_flughafen_flexibel",
+   "frage": "Sind sie beim Abflughafen flexibel?",
+   "geprueft": false,
+   "pflicht": "bedingt",
+   "pos": 12,
+   "sichtbar": "nur wenn „Wie möchten sie anreisen?“ = „Flugzeug“",
+   "slide": "Flughafen",
+   "slide_pos": 3,
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "q14",
+  "data": {
+   "antworten": [],
+   "feld": "vq_abflughafen_alternativ",
+   "frage": "Welche Abflughäfen kommen für sie alternativ in Frage?",
+   "geprueft": false,
+   "pflicht": "nein",
+   "pos": 13,
+   "sichtbar": "nur wenn „Sind sie beim Abflughafen flexibel?“ = „Ja“",
+   "slide": "Flughafen",
+   "slide_pos": 3,
+   "typ": "Single line"
+  }
+ },
+ {
+  "id": "q15",
+  "data": {
+   "antworten": [
+    {
+     "text": "Erholung",
+     "wirkung": []
+    },
+    {
+     "text": "Familienzeit",
+     "wirkung": []
+    },
+    {
+     "text": "Flitterwochen",
+     "wirkung": []
+    },
+    {
+     "text": "Hochzeitstag",
+     "wirkung": []
+    },
+    {
+     "text": "Geburtstag",
+     "wirkung": []
+    },
+    {
+     "text": "Geschäftsreise",
+     "wirkung": []
+    },
+    {
+     "text": "Auszeit vom Alltag",
+     "wirkung": []
+    },
+    {
+     "text": "Sonstiges",
+     "wirkung": []
+    }
+   ],
+   "feld": "vq_reiseanlass",
+   "frage": "Was ist der Anlass ihrer Reise?",
+   "geprueft": false,
+   "pflicht": "ja",
+   "pos": 14,
+   "sichtbar": "immer",
+   "slide": "Anlass und Reiseart",
+   "slide_pos": 4,
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "q16",
+  "data": {
+   "antworten": [
+    {
+     "text": "Badeurlaub",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      }
+     ]
+    },
+    {
+     "text": "Rundreise",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "3",
+       "ziel": "rc-wf-recherche"
+      },
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "3",
+       "ziel": "rc-wf-beratung"
+      }
+     ]
+    },
+    {
+     "text": "Kreuzfahrt",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "3",
+       "ziel": "rc-wf-recherche"
+      },
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "3",
+       "ziel": "rc-wf-beratung"
+      }
+     ]
+    },
+    {
+     "text": "Wellnessurlaub",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      }
+     ]
+    },
+    {
+     "text": "Städtereise",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      }
+     ]
+    },
+    {
+     "text": "Aktivurlaub",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      }
+     ]
+    },
+    {
+     "text": "Cluburlaub",
+     "wirkung": []
+    },
+    {
+     "text": "Fernreise",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "3",
+       "ziel": "rc-wf-recherche"
+      },
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "3",
+       "ziel": "rc-wf-beratung"
+      }
+     ]
+    },
+    {
+     "text": "Winterurlaub",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      }
+     ]
+    },
+    {
+     "text": "Natururlaub",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      }
+     ]
+    },
+    {
+     "text": "Sonstiges",
+     "wirkung": []
+    }
+   ],
+   "feld": "vq_reiseart",
+   "frage": "Welche Art von Reise möchten sie unternehmen?",
+   "geprueft": false,
+   "hinweis": "„Sonstiges“ und „Cluburlaub“ ohne Wirkung (O5 offen bei Kathrin).",
+   "pflicht": "nein",
+   "pos": 15,
+   "sichtbar": "immer",
+   "slide": "Anlass und Reiseart",
+   "slide_pos": 4,
+   "typ": "Checkbox (mehrfach)"
+  }
+ },
+ {
+  "id": "q17",
+  "data": {
+   "antworten": [
+    {
+     "text": "Hotel",
+     "wirkung": []
+    },
+    {
+     "text": "Boutiquehotel",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      }
+     ]
+    },
+    {
+     "text": "Resort",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      }
+     ]
+    },
+    {
+     "text": "Ferienwohnung",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      }
+     ]
+    },
+    {
+     "text": "Ferienhaus",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      }
+     ]
+    },
+    {
+     "text": "Villa",
+     "wirkung": []
+    },
+    {
+     "text": "Camping",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      }
+     ]
+    },
+    {
+     "text": "Ich bin noch offen",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "3",
+       "ziel": "rc-wf-recherche"
+      },
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "3",
+       "ziel": "rc-wf-beratung"
+      }
+     ]
+    }
+   ],
+   "feld": "vq_unterkunft",
+   "frage": "Welche Unterkunft wünschen sie?",
+   "geprueft": false,
+   "pflicht": "ja",
+   "pos": 16,
+   "sichtbar": "immer",
+   "slide": "Unterkunft",
+   "slide_pos": 5,
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "q18",
+  "data": {
+   "antworten": [
+    {
+     "text": "3 Sterne",
+     "wirkung": []
+    },
+    {
+     "text": "4 Sterne",
+     "wirkung": []
+    },
+    {
+     "text": "5 Sterne",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      }
+     ]
+    },
+    {
+     "text": "Sterne sind mir nicht wichtig",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      }
+     ]
+    }
+   ],
+   "feld": "vq_sterne",
+   "frage": "Welchen Komfort wünschen sie?",
+   "geprueft": false,
+   "pflicht": "ja",
+   "pos": 17,
+   "sichtbar": "immer",
+   "slide": "Unterkunft",
+   "slide_pos": 5,
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "q19",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ja, der Zeitraum steht bereits fest",
+     "wirkung": [
+      {
+       "art": "zeigt",
+       "ziel": "q20"
+      },
+      {
+       "art": "zeigt",
+       "ziel": "q21"
+      }
+     ]
+    },
+    {
+     "text": "Ich habe einen Wunschzeitraum",
+     "wirkung": [
+      {
+       "art": "zeigt",
+       "ziel": "q23"
+      },
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      },
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "2",
+       "ziel": "rc-wf-beratung"
+      }
+     ]
+    },
+    {
+     "text": "Ich bin zeitlich flexibel",
+     "wirkung": [
+      {
+       "art": "zeigt",
+       "ziel": "q23"
+      },
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      },
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "2",
+       "ziel": "rc-wf-beratung"
+      }
+     ]
+    }
+   ],
+   "feld": "vq_reisestatus",
+   "frage": "Steht ihr Reisezeitraum bereits fest?",
+   "geprueft": false,
+   "pflicht": "ja",
+   "pos": 18,
+   "sichtbar": "immer",
+   "slide": "Reisezeitraum",
+   "slide_pos": 6,
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "q2",
+  "data": {
+   "antworten": [],
+   "feld": "Standardfeld",
+   "frage": "Nachname",
+   "geprueft": false,
+   "pflicht": "nein",
+   "pos": 1,
+   "sichtbar": "immer",
+   "slide": "Persönliche Angaben",
+   "slide_pos": 0,
+   "typ": "Text"
+  }
+ },
+ {
+  "id": "q20",
+  "data": {
+   "antworten": [],
+   "feld": "vq_anreisedatum",
+   "frage": "Anreisedatum",
+   "geprueft": false,
+   "pflicht": "bedingt",
+   "pos": 19,
+   "sichtbar": "nur wenn „Steht ihr Reisezeitraum bereits fest?“ = „Ja, der Zeitraum steht bereits fest“",
+   "slide": "Daten und Verpflegung",
+   "slide_pos": 7,
+   "typ": "Date picker"
+  }
+ },
+ {
+  "id": "q21",
+  "data": {
+   "antworten": [],
+   "feld": "vq_abreisedatum",
+   "frage": "Abreisedatum",
+   "geprueft": false,
+   "pflicht": "bedingt",
+   "pos": 20,
+   "sichtbar": "nur wenn „Steht ihr Reisezeitraum bereits fest?“ = „Ja, der Zeitraum steht bereits fest“",
+   "slide": "Daten und Verpflegung",
+   "slide_pos": 7,
+   "typ": "Date picker"
+  }
+ },
+ {
+  "id": "q22",
+  "data": {
+   "antworten": [
+    {
+     "text": "Nur Unterkunft",
+     "wirkung": []
+    },
+    {
+     "text": "Frühstück",
+     "wirkung": []
+    },
+    {
+     "text": "Halbpension",
+     "wirkung": []
+    },
+    {
+     "text": "Vollpension",
+     "wirkung": []
+    },
+    {
+     "text": "All inklusive",
+     "wirkung": []
+    },
+    {
+     "text": "Ich freue mich auf ihre Empfehlung",
+     "wirkung": []
+    }
+   ],
+   "feld": "vq_verpflegung",
+   "frage": "Wie möchten sie sich im Urlaub verpflegen?",
+   "geprueft": false,
+   "pflicht": "ja",
+   "pos": 23,
+   "sichtbar": "immer",
+   "slide": "Daten und Verpflegung",
+   "slide_pos": 7,
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "q23",
+  "data": {
+   "antworten": [],
+   "feld": "vq_flexibler_zeitraum",
+   "frage": "In welchem Zeitraum möchten sie ungefähr verreisen?",
+   "geprueft": false,
+   "pflicht": "bedingt",
+   "pos": 21,
+   "sichtbar": "nur wenn „Steht ihr Reisezeitraum bereits fest?“ = „Ich habe einen Wunschzeitraum“ oder „Ich bin zeitlich flexibel“",
+   "slide": "Daten und Verpflegung",
+   "slide_pos": 7,
+   "typ": "Single line"
+  }
+ },
+ {
+  "id": "q24",
+  "data": {
+   "antworten": [],
+   "feld": "vq_uebernachtungen",
+   "frage": "Wieviele Übernachtungen wünschen Sie?",
+   "geprueft": false,
+   "hinweis": "In GHL nicht Pflicht, laut Fragenliste (00 Fragen aktuell) Pflicht.",
+   "pflicht": "nein",
+   "pos": 22,
+   "sichtbar": "immer",
+   "slide": "Daten und Verpflegung",
+   "slide_pos": 7,
+   "typ": "Number"
+  }
+ },
+ {
+  "id": "q25",
+  "data": {
+   "antworten": [
+    {
+     "text": "Zahl größer als 2",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "2",
+       "ziel": "rc-wf-beratung"
+      }
+     ]
+    }
+   ],
+   "feld": "vq_erwachsene",
+   "frage": "Wie viele Erwachsene reisen mit?",
+   "geprueft": false,
+   "hinweis": "Zahlenfeld. Bedingung im Workflow: größer als 2.",
+   "pflicht": "ja",
+   "pos": 24,
+   "sichtbar": "immer",
+   "slide": "Mitreisende",
+   "slide_pos": 8,
+   "typ": "Number"
+  }
+ },
+ {
+  "id": "q26",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ja",
+     "wirkung": [
+      {
+       "art": "zeigt",
+       "ziel": "q27"
+      },
+      {
+       "art": "zeigt",
+       "ziel": "q28"
+      },
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "2",
+       "ziel": "rc-wf-beratung"
+      }
+     ]
+    },
+    {
+     "text": "Nein",
+     "wirkung": []
+    }
+   ],
+   "feld": "vq_kinder",
+   "frage": "Reisen Kinder mit?",
+   "geprueft": false,
+   "pflicht": "ja",
+   "pos": 25,
+   "sichtbar": "immer",
+   "slide": "Mitreisende",
+   "slide_pos": 8,
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "q27",
+  "data": {
+   "antworten": [],
+   "feld": "vq_kinderanzahl",
+   "frage": "Wie viele Kinder reisen mit?",
+   "geprueft": false,
+   "pflicht": "bedingt",
+   "pos": 26,
+   "sichtbar": "nur wenn „Reisen Kinder mit?“ = „Ja“",
+   "slide": "Mitreisende",
+   "slide_pos": 8,
+   "typ": "Number"
+  }
+ },
+ {
+  "id": "q28",
+  "data": {
+   "antworten": [],
+   "feld": "vq_kinderalter",
+   "frage": "Wie alt sind die Kinder?",
+   "geprueft": false,
+   "pflicht": "bedingt",
+   "pos": 27,
+   "sichtbar": "nur wenn „Reisen Kinder mit?“ = „Ja“",
+   "slide": "Mitreisende",
+   "slide_pos": 8,
+   "typ": "Single line"
+  }
+ },
+ {
+  "id": "q29",
+  "data": {
+   "antworten": [
+    {
+     "text": "Nein",
+     "wirkung": []
+    },
+    {
+     "text": "Großeltern",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      },
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "2",
+       "ziel": "rc-wf-beratung"
+      }
+     ]
+    },
+    {
+     "text": "Freunde",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      },
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "2",
+       "ziel": "rc-wf-beratung"
+      }
+     ]
+    },
+    {
+     "text": "Weitere Familiemitglieder",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      },
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "2",
+       "ziel": "rc-wf-beratung"
+      }
+     ]
+    },
+    {
+     "text": "Mehrere Familien",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      },
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "3",
+       "ziel": "rc-wf-beratung"
+      },
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "2",
+       "ziel": "rc-wf-beratung"
+      }
+     ]
+    },
+    {
+     "text": "Sonstige z.B. Haustier",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      },
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "2",
+       "ziel": "rc-wf-beratung"
+      }
+     ]
+    }
+   ],
+   "feld": "vq_weitere_mitreisende",
+   "frage": "Reisen weitere Personen mit?",
+   "geprueft": false,
+   "hinweis": "Im Workflow als „Is not Nein“ gebaut – trifft alle Antworten außer Nein.",
+   "pflicht": "ja",
+   "pos": 28,
+   "sichtbar": "immer",
+   "slide": "Mitreisende",
+   "slide_pos": 8,
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "q3",
+  "data": {
+   "antworten": [],
+   "feld": "Standardfeld",
+   "frage": "Telefonnummer",
+   "geprueft": false,
+   "pflicht": "nein",
+   "pos": 2,
+   "sichtbar": "immer",
+   "slide": "Persönliche Angaben",
+   "slide_pos": 0,
+   "typ": "Text"
+  }
+ },
+ {
+  "id": "q30",
+  "data": {
+   "antworten": [
+    {
+     "text": "bis 1.500 Euro",
+     "wirkung": []
+    },
+    {
+     "text": "1.500 Euro bis 2.500 Euro",
+     "wirkung": []
+    },
+    {
+     "text": "2.500 Euro bis 4.000 Euro",
+     "wirkung": []
+    },
+    {
+     "text": "4.000 Euro bis 7.000 Euro",
+     "wirkung": []
+    },
+    {
+     "text": "über 7.000 Euro",
+     "wirkung": []
+    },
+    {
+     "text": "Ich habe meinen Preisrahmen noch nicht festgelegt",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "3",
+       "ziel": "rc-wf-recherche"
+      },
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "3",
+       "ziel": "rc-wf-beratung"
+      }
+     ]
+    }
+   ],
+   "feld": "vq_budget",
+   "frage": "Welchen Preisrahmen planen sie ungefähr pro Person ein?",
+   "geprueft": false,
+   "pflicht": "ja",
+   "pos": 29,
+   "sichtbar": "immer",
+   "slide": "Budget",
+   "slide_pos": 9,
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "q31",
+  "data": {
+   "antworten": [],
+   "feld": "vq_reisewuensche",
+   "frage": "Was würde diese Reise für sie persönlich zu etwas ganz Besonderem machen?",
+   "geprueft": false,
+   "pflicht": "nein",
+   "pos": 30,
+   "sichtbar": "immer",
+   "slide": "Budget",
+   "slide_pos": 9,
+   "typ": "Multi line"
+  }
+ },
+ {
+  "id": "q32",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ja",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Entscheidungsreife",
+       "stufe": "Wert 3",
+       "ziel": "rc-wf-entscheidung"
+      }
+     ]
+    },
+    {
+     "text": "Teilweise",
+     "wirkung": [
+      {
+       "art": "zeigt",
+       "ziel": "q33"
+      },
+      {
+       "art": "score",
+       "score": "Entscheidungsreife",
+       "stufe": "Sperre max. 2",
+       "ziel": "rc-wf-entscheidung"
+      }
+     ]
+    },
+    {
+     "text": "Nein",
+     "wirkung": [
+      {
+       "art": "zeigt",
+       "ziel": "q33"
+      },
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "3",
+       "ziel": "rc-wf-beratung"
+      },
+      {
+       "art": "score",
+       "score": "Entscheidungsreife",
+       "stufe": "Sperre max. 1",
+       "ziel": "rc-wf-entscheidung"
+      }
+     ]
+    }
+   ],
+   "feld": "vq_einigkeit",
+   "frage": "Sind sich alle Mitreisenden bereits über die Reise einig?",
+   "geprueft": false,
+   "pflicht": "ja",
+   "pos": 31,
+   "sichtbar": "immer",
+   "slide": "Einigkeit und offene Punkte",
+   "slide_pos": 10,
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "q33",
+  "data": {
+   "antworten": [
+    {
+     "text": "Reiseziel",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "3",
+       "ziel": "rc-wf-beratung"
+      },
+      {
+       "art": "score",
+       "score": "Entscheidungsreife",
+       "stufe": "Wert 2",
+       "ziel": "rc-wf-entscheidung"
+      }
+     ]
+    },
+    {
+     "text": "Hotel",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Entscheidungsreife",
+       "stufe": "Wert 2",
+       "ziel": "rc-wf-entscheidung"
+      }
+     ]
+    },
+    {
+     "text": "Reisezeit",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "2",
+       "ziel": "rc-wf-beratung"
+      },
+      {
+       "art": "score",
+       "score": "Entscheidungsreife",
+       "stufe": "Wert 2",
+       "ziel": "rc-wf-entscheidung"
+      }
+     ]
+    },
+    {
+     "text": "Budget",
+     "wirkung": []
+    },
+    {
+     "text": "Urlaubsgenehmigung",
+     "wirkung": []
+    },
+    {
+     "text": "Mitreisende",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "3",
+       "ziel": "rc-wf-beratung"
+      }
+     ]
+    },
+    {
+     "text": "Sonstiges",
+     "wirkung": []
+    }
+   ],
+   "feld": "vq_offene_punkte",
+   "frage": "Welche Punkte sind für ihre Reiseplanung aktuell noch offen?",
+   "geprueft": false,
+   "hinweis": "Budget, Urlaubsgenehmigung, Sonstiges: bewusst ohne Wirkung bei Entscheidungsreife (Deckel liegt schon an). Bei Beratung offen (O6).",
+   "pflicht": "bedingt",
+   "pos": 32,
+   "sichtbar": "nur wenn „Sind sich alle Mitreisenden bereits über die Reise einig?“ = „Teilweise“ oder „Nein“",
+   "slide": "Einigkeit und offene Punkte",
+   "slide_pos": 10,
+   "typ": "Checkbox (mehrfach)"
+  }
+ },
+ {
+  "id": "q34",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ich entscheide alleine",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Entscheidungsreife",
+       "stufe": "Wert 3",
+       "ziel": "rc-wf-entscheidung"
+      }
+     ]
+    },
+    {
+     "text": "Wir entscheiden gemeinsam",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "2",
+       "ziel": "rc-wf-beratung"
+      },
+      {
+       "art": "score",
+       "score": "Entscheidungsreife",
+       "stufe": "Wert 3",
+       "ziel": "rc-wf-entscheidung"
+      }
+     ]
+    },
+    {
+     "text": "Eine andere Person entscheidet",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "3",
+       "ziel": "rc-wf-beratung"
+      },
+      {
+       "art": "score",
+       "score": "Entscheidungsreife",
+       "stufe": "Sperre max. 2",
+       "ziel": "rc-wf-entscheidung"
+      }
+     ]
+    },
+    {
+     "text": "Ich / wir beziehen andere Personen mit ein",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Entscheidungsreife",
+       "stufe": "Sperre max. 2",
+       "ziel": "rc-wf-entscheidung"
+      }
+     ]
+    },
+    {
+     "text": "Das weiß ich / das wissen wir noch nicht",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "3",
+       "ziel": "rc-wf-beratung"
+      },
+      {
+       "art": "score",
+       "score": "Entscheidungsreife",
+       "stufe": "Sperre max. 1",
+       "ziel": "rc-wf-entscheidung"
+      }
+     ]
+    }
+   ],
+   "feld": "vq_entscheidungsweg",
+   "frage": "Wie treffen sie ihre endgültige Reiseentscheidung?",
+   "geprueft": false,
+   "pflicht": "ja",
+   "pos": 33,
+   "sichtbar": "immer",
+   "slide": "Entscheidung",
+   "slide_pos": 11,
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "q35",
+  "data": {
+   "antworten": [
+    {
+     "text": "Wir möchten zuerst passende Angebote vergleichen",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Entscheidungsreife",
+       "stufe": "Wert 2",
+       "ziel": "rc-wf-entscheidung"
+      }
+     ]
+    },
+    {
+     "text": "Es müssen noch offene Fragen geklärt werden",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "3",
+       "ziel": "rc-wf-beratung"
+      },
+      {
+       "art": "score",
+       "score": "Entscheidungsreife",
+       "stufe": "Wert 2",
+       "ziel": "rc-wf-entscheidung"
+      }
+     ]
+    },
+    {
+     "text": "Wir warten noch auf eine Urlaubsgenehmigung",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Entscheidungsreife",
+       "stufe": "Sperre max. 2",
+       "ziel": "rc-wf-entscheidung"
+      }
+     ]
+    },
+    {
+     "text": "Wir müssen unser Budget noch festlegen",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Entscheidungsreife",
+       "stufe": "Sperre max. 2",
+       "ziel": "rc-wf-entscheidung"
+      }
+     ]
+    },
+    {
+     "text": "Wir möchten noch gemeinsam entscheiden",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "3",
+       "ziel": "rc-wf-beratung"
+      },
+      {
+       "art": "score",
+       "score": "Entscheidungsreife",
+       "stufe": "Sperre max. 2",
+       "ziel": "rc-wf-entscheidung"
+      }
+     ]
+    },
+    {
+     "text": "Im Moment steht einer Buchung nichts mehr im Weg",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Entscheidungsreife",
+       "stufe": "Wert 3",
+       "ziel": "rc-wf-entscheidung"
+      }
+     ]
+    }
+   ],
+   "feld": "vq_buchungshindernis",
+   "frage": "Was hält sie aktuell noch von einer Buchung ab?",
+   "geprueft": false,
+   "pflicht": "ja",
+   "pos": 34,
+   "sichtbar": "immer",
+   "slide": "Entscheidung",
+   "slide_pos": 11,
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "q36",
+  "data": {
+   "antworten": [
+    {
+     "text": "Innerhalb der nächsten Woche",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Entscheidungsreife",
+       "stufe": "Wert 3",
+       "ziel": "rc-wf-entscheidung"
+      }
+     ]
+    },
+    {
+     "text": "Innerhalb des nächsten Monats",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Entscheidungsreife",
+       "stufe": "Wert 2",
+       "ziel": "rc-wf-entscheidung"
+      }
+     ]
+    },
+    {
+     "text": "In den nächsten Monaten",
+     "wirkung": []
+    },
+    {
+     "text": "Ich möchte mich zunächst informieren",
+     "wirkung": []
+    },
+    {
+     "text": "Sobald alle offenen Punkte geklärt sind",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Entscheidungsreife",
+       "stufe": "Wert 2",
+       "ziel": "rc-wf-entscheidung"
+      }
+     ]
+    }
+   ],
+   "feld": "vq_buchungszeitpunkt",
+   "frage": "Wann möchten sie ihre Reise voraussichtlich buchen?",
+   "geprueft": false,
+   "pflicht": "ja",
+   "pos": 35,
+   "sichtbar": "immer",
+   "slide": "Buchungszeitpunkt und Planungsstand",
+   "slide_pos": 12,
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "q37",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ich habe noch nicht recherchiert",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "3",
+       "ziel": "rc-wf-recherche"
+      },
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "3",
+       "ziel": "rc-wf-beratung"
+      }
+     ]
+    },
+    {
+     "text": "Ich habe erste Informationen gesammelt",
+     "wirkung": []
+    },
+    {
+     "text": "Ich habe bereits Angebote erhalten",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Entscheidungsreife",
+       "stufe": "Wert 2",
+       "ziel": "rc-wf-entscheidung"
+      }
+     ]
+    },
+    {
+     "text": "Ich bin kurz vor meiner Entscheidung",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Entscheidungsreife",
+       "stufe": "Wert 3",
+       "ziel": "rc-wf-entscheidung"
+      }
+     ]
+    }
+   ],
+   "feld": "vq_planungsstand",
+   "frage": "Wie weit sind sie aktuell mit ihrer Reiseplanung?",
+   "geprueft": false,
+   "pflicht": "ja",
+   "pos": 36,
+   "sichtbar": "immer",
+   "slide": "Buchungszeitpunkt und Planungsstand",
+   "slide_pos": 12,
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "q38",
+  "data": {
+   "antworten": [
+    {
+     "text": "Persönliche Beratung",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "3",
+       "ziel": "rc-wf-beratung"
+      }
+     ]
+    },
+    {
+     "text": "Preisvergleich",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "3",
+       "ziel": "rc-wf-recherche"
+      },
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "2",
+       "ziel": "rc-wf-beratung"
+      }
+     ]
+    },
+    {
+     "text": "Weitere Hotelvorschläge",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "3",
+       "ziel": "rc-wf-recherche"
+      },
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "2",
+       "ziel": "rc-wf-beratung"
+      }
+     ]
+    },
+    {
+     "text": "Insider-Empfehlungen",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      },
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "2",
+       "ziel": "rc-wf-beratung"
+      }
+     ]
+    },
+    {
+     "text": "Qualitätsprüfung meines Wunsch-Hotels",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "2",
+       "ziel": "rc-wf-beratung"
+      }
+     ]
+    },
+    {
+     "text": "Übernahme der kompletten Reiseplanung",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "3",
+       "ziel": "rc-wf-recherche"
+      },
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "3",
+       "ziel": "rc-wf-beratung"
+      }
+     ]
+    }
+   ],
+   "feld": "vq_beratungswuensche",
+   "frage": "Was wünschen sie sich zusätzlich von uns?",
+   "geprueft": false,
+   "pflicht": "ja (wird laut Kathrin optional)",
+   "pos": 37,
+   "sichtbar": "immer",
+   "slide": "Wünsche",
+   "slide_pos": 13,
+   "typ": "Checkbox (mehrfach)"
+  }
+ },
+ {
+  "id": "q39",
+  "data": {
+   "antworten": [],
+   "feld": "vq_hotel_angebot",
+   "frage": "Haben sie bereits ein Hotel oder konkrete Reise im Blick?",
+   "geprueft": false,
+   "pflicht": "nein",
+   "pos": 39,
+   "sichtbar": "ausgeblendet, wenn „Wie konkret ist ihr Reiseziel bereits?“ = „Ich habe bereits ein konkretes Hotel gefunden“, sonst sichtbar",
+   "slide": "Hotel oder Angebot im Blick",
+   "slide_pos": 14,
+   "typ": "Multi line"
+  }
+ },
+ {
+  "id": "q4",
+  "data": {
+   "antworten": [],
+   "feld": "Standardfeld",
+   "frage": "E-Mail Adresse",
+   "geprueft": false,
+   "pflicht": "nein",
+   "pos": 3,
+   "sichtbar": "immer",
+   "slide": "Persönliche Angaben",
+   "slide_pos": 0,
+   "typ": "E-Mail"
+  }
+ },
+ {
+  "id": "q40",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ja",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Buchungsbereitschaft",
+       "stufe": "3",
+       "ziel": "rc-wf-buchung"
+      }
+     ]
+    },
+    {
+     "text": "Wahrscheinlich ja",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Buchungsbereitschaft",
+       "stufe": "3",
+       "ziel": "rc-wf-buchung"
+      }
+     ]
+    },
+    {
+     "text": "Das hängt vom Angebot ab",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Buchungsbereitschaft",
+       "stufe": "2",
+       "ziel": "rc-wf-buchung"
+      }
+     ]
+    },
+    {
+     "text": "Ich bin noch unentschlossen",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Buchungsbereitschaft",
+       "stufe": "1",
+       "ziel": "rc-wf-buchung"
+      }
+     ]
+    }
+   ],
+   "feld": "vq_buchungsabsicht",
+   "frage": "Gehen sie derzeit davon aus, ihre Reise bei einem passenden Angebot über Reisebüro Eisenstein zu buchen?",
+   "geprueft": false,
+   "pflicht": "ja",
+   "pos": 40,
+   "sichtbar": "immer",
+   "slide": "Buchungsabsicht",
+   "slide_pos": 15,
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "q41",
+  "data": {
+   "antworten": [],
+   "feld": "vq_weitere_hinweise",
+   "frage": "Gibt es noch etwas, das wir über ihre Wunschreise wissen sollten?",
+   "geprueft": false,
+   "pflicht": "nein",
+   "pos": 38,
+   "sichtbar": "immer",
+   "slide": "Wünsche",
+   "slide_pos": 13,
+   "typ": "Multi line"
+  }
+ },
+ {
+  "id": "q5",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ja, ich buche regelmäßig bei ihnen",
+     "wirkung": []
+    },
+    {
+     "text": "Ja, ich habe bereits einmal über sie gebucht",
+     "wirkung": []
+    },
+    {
+     "text": "Nein, ich bin neu",
+     "wirkung": []
+    }
+   ],
+   "feld": "vq_bestandskunde_bekannt",
+   "frage": "Kennen sie unser Reisebüro bereits?",
+   "geprueft": false,
+   "pflicht": "ja",
+   "pos": 4,
+   "sichtbar": "immer",
+   "slide": "Persönliche Angaben",
+   "slide_pos": 0,
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "q6",
+  "data": {
+   "antworten": [],
+   "feld": "vq_reiseziel",
+   "frage": "Welches Reiseziel haben sie aktuell im Kopf?",
+   "geprueft": false,
+   "pflicht": "ja",
+   "pos": 5,
+   "sichtbar": "immer",
+   "slide": "Reiseziel",
+   "slide_pos": 1,
+   "typ": "Single line"
+  }
+ },
+ {
+  "id": "q7",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ich habe bereits ein konkretes Hotel gefunden",
+     "wirkung": [
+      {
+       "art": "zeigt",
+       "ziel": "q9"
+      },
+      {
+       "art": "zeigt",
+       "ziel": "q8"
+      },
+      {
+       "art": "blendet aus",
+       "ziel": "q39"
+      }
+     ]
+    },
+    {
+     "text": "Ich kenne den Urlaubsort bzw. die Region",
+     "wirkung": [
+      {
+       "art": "zeigt",
+       "ziel": "q39"
+      },
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      }
+     ]
+    },
+    {
+     "text": "Ich habe mich bereits für ein Land entschieden",
+     "wirkung": [
+      {
+       "art": "zeigt",
+       "ziel": "q39"
+      },
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "2",
+       "ziel": "rc-wf-recherche"
+      }
+     ]
+    },
+    {
+     "text": "Ich wünsche mir ihre Empfehlungen",
+     "wirkung": [
+      {
+       "art": "zeigt",
+       "ziel": "q39"
+      },
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "3",
+       "ziel": "rc-wf-recherche"
+      },
+      {
+       "art": "score",
+       "score": "Beratung",
+       "stufe": "3",
+       "ziel": "rc-wf-beratung"
+      }
+     ]
+    }
+   ],
+   "feld": "vq_zielstatus",
+   "frage": "Wie konkret ist ihr Reiseziel bereits?",
+   "geprueft": false,
+   "pflicht": "ja",
+   "pos": 6,
+   "sichtbar": "immer",
+   "slide": "Reiseziel",
+   "slide_pos": 1,
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "q8",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ja bitte genau dieses Hotel prüfen",
+     "wirkung": [
+      {
+       "art": "blendet aus",
+       "ziel": "q10"
+      }
+     ]
+    },
+    {
+     "text": "Ja, aber zeigen sie mir gerne vergleichbare Alternativen",
+     "wirkung": []
+    },
+    {
+     "text": "Nein, ich suche etwas Ähnliches",
+     "wirkung": [
+      {
+       "art": "score",
+       "score": "Recherche",
+       "stufe": "3",
+       "ziel": "rc-wf-recherche"
+      }
+     ]
+    }
+   ],
+   "feld": "vq_hotel_basis",
+   "frage": "Soll dieses Hotel die Grundlage unserer Planung sein?",
+   "geprueft": false,
+   "pflicht": "bedingt",
+   "pos": 8,
+   "sichtbar": "nur wenn „Wie konkret ist ihr Reiseziel bereits?“ = „Ich habe bereits ein konkretes Hotel gefunden“",
+   "slide": "Hotel und Anreise",
+   "slide_pos": 2,
+   "typ": "Radio select"
+  }
+ },
+ {
+  "id": "q9",
+  "data": {
+   "antworten": [],
+   "feld": "vq_hotelname",
+   "frage": "Wie heißt das Hotel?",
+   "geprueft": false,
+   "pflicht": "bedingt",
+   "pos": 7,
+   "sichtbar": "nur wenn „Wie konkret ist ihr Reiseziel bereits?“ = „Ich habe bereits ein konkretes Hotel gefunden“",
+   "slide": "Hotel und Anreise",
+   "slide_pos": 2,
+   "typ": "Single line"
+  }
+ },
+ {
+  "id": "rs-q01",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ich freue mich einfach und bin entspannt",
+     "wirkung": []
+    },
+    {
+     "text": "Ich habe viel organisatorischen Stress",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Ich bin oft erschöpft und urlaubsreif",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Ich bin unsicher, ob ich das richtige Reiseziel gewählt habe",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reiseprofil"
+      },
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisezielcoaching"
+      }
+     ]
+    },
+    {
+     "text": "Ich habe oft das Gefühl, noch an tausend Dinge denken zu müssen",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Sonstiges",
+     "wirkung": []
+    }
+   ],
+   "feld": "rs_vorreise_gefuehl",
+   "frage": "Wie fühlen sie sich meistens kurz vor dem Urlaub?",
+   "pflicht": "nein",
+   "pos": 0,
+   "sichtbar": "immer",
+   "slide": "Vor der Reise",
+   "slide_pos": 0,
+   "survey": "rs-survey",
+   "typ": "Checkbox"
+  }
+ },
+ {
+  "id": "rs-q02",
+  "data": {
+   "antworten": [
+    {
+     "text": "Planung und Organisation",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Koffer packen",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Dokumente/Einreise/Versicherungen",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Entscheidungen treffen",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      },
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reiseprofil"
+      }
+     ]
+    },
+    {
+     "text": "Erwartung anderer erfüllen",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Budget",
+     "wirkung": []
+    },
+    {
+     "text": "Angst etwas zu vergessen",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Die Reise selbst (Flug, Transfer, etc.)",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Eigentlich nichts",
+     "wirkung": []
+    },
+    {
+     "text": "Sonstiges",
+     "wirkung": []
+    }
+   ],
+   "feld": "rs_vorreise_stressoren",
+   "frage": "Was stresst sie vor einer Reise am meisten?",
+   "pflicht": "nein",
+   "pos": 1,
+   "sichtbar": "immer",
+   "slide": "Vor der Reise",
+   "slide_pos": 0,
+   "survey": "rs-survey",
+   "typ": "Checkbox"
+  }
+ },
+ {
+  "id": "rs-q03",
+  "data": {
+   "antworten": [
+    {
+     "text": "Klarheit",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reiseprofil"
+      },
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisezielcoaching"
+      }
+     ]
+    },
+    {
+     "text": "Sicherheit",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Vorfreude",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Struktur",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Entlastung",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Inspiration",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reiseprofil"
+      },
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisezielcoaching"
+      }
+     ]
+    },
+    {
+     "text": "Mehr Ruhe",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Sonstiges",
+     "wirkung": []
+    }
+   ],
+   "feld": "rs_vorreise_wunsch",
+   "frage": "Was wünschen sie sich vor einer Reise am meisten?",
+   "pflicht": "nein",
+   "pos": 2,
+   "sichtbar": "immer",
+   "slide": "Vor der Reise",
+   "slide_pos": 0,
+   "survey": "rs-survey",
+   "typ": "Radio"
+  }
+ },
+ {
+  "id": "rs-q04",
+  "data": {
+   "antworten": [
+    {
+     "text": "Menschenmengen",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Zeitdruck",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Zu viele Programmpunkte",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Schlechte Organisation",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Ortswechsel",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Lautstärke",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      },
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-farblicht"
+      }
+     ]
+    },
+    {
+     "text": "Familienorganisation",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Zu wenig Rückzug",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Eigentlich nichts",
+     "wirkung": []
+    },
+    {
+     "text": "Sonstiges",
+     "wirkung": []
+    }
+   ],
+   "feld": "rs_reise_energieraeuber",
+   "frage": "Was raubt ihnen unterwegs am meisten Energie?",
+   "pflicht": "nein",
+   "pos": 0,
+   "sichtbar": "immer",
+   "slide": "Während der Reise",
+   "slide_pos": 1,
+   "survey": "rs-survey",
+   "typ": "Radio"
+  }
+ },
+ {
+  "id": "rs-q05",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ich brauche Ruhe und wenig Programm",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Ich brauche Abwechslung und Erlebnisse",
+     "wirkung": []
+    },
+    {
+     "text": "Ich brauche eine gute Mischung",
+     "wirkung": []
+    },
+    {
+     "text": "Ich weiß oft gar nicht genau was ich brauche",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reiseprofil"
+      },
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisezielcoaching"
+      }
+     ]
+    },
+    {
+     "text": "Sonstiges",
+     "wirkung": []
+    }
+   ],
+   "feld": "rs_reise_beduerfnis",
+   "frage": "Welche Aussage trifft am ehesten auf sie zu?",
+   "pflicht": "nein",
+   "pos": 1,
+   "sichtbar": "immer",
+   "slide": "Während der Reise",
+   "slide_pos": 1,
+   "survey": "rs-survey",
+   "typ": "Radio"
+  }
+ },
+ {
+  "id": "rs-q06",
+  "data": {
+   "antworten": [
+    {
+     "text": "Sofort",
+     "wirkung": []
+    },
+    {
+     "text": "Nach 2-3 Tagen",
+     "wirkung": []
+    },
+    {
+     "text": "Nach 4-5 Tagen",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Erst gegen Ende",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Ehrlich gesagt oft gar nicht",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Sonstiges",
+     "wirkung": []
+    }
+   ],
+   "feld": "rs_ankommen_tage",
+   "frage": "Nach wie vielen Tagen fühlen sie sich im Urlaub wirklich angekommen?",
+   "pflicht": "nein",
+   "pos": 2,
+   "sichtbar": "immer",
+   "slide": "Während der Reise",
+   "slide_pos": 1,
+   "survey": "rs-survey",
+   "typ": "Radio"
+  }
+ },
+ {
+  "id": "rs-q07",
+  "data": {
+   "antworten": [
+    {
+     "text": "Erholt und voller Energie",
+     "wirkung": []
+    },
+    {
+     "text": "Ich brauche erstmal wieder Urlaub",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Körperlich zurück - mental noch unterwegs",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Es war schön aber anstrengend",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Sehr unterschiedlich",
+     "wirkung": []
+    }
+   ],
+   "feld": "rs_nachreise_gefuehl",
+   "frage": "Wie fühlen sie sich nach dem Urlaub meistens?",
+   "pflicht": "nein",
+   "pos": 0,
+   "sichtbar": "immer",
+   "slide": "Nach der Reise",
+   "slide_pos": 2,
+   "survey": "rs-survey",
+   "typ": "Radio"
+  }
+ },
+ {
+  "id": "rs-q08",
+  "data": {
+   "antworten": [
+    {
+     "text": "Wäsche/Haushalt",
+     "wirkung": []
+    },
+    {
+     "text": "Arbeit/Emails",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Wiedereinstieg in den Alltag",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Zu wenig Erholung",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Jetlag",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Familienorganisation",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Eigentlich nichts",
+     "wirkung": []
+    }
+   ],
+   "feld": "rs_nachreise_belastung",
+   "frage": "Was belastet sie nach dem Urlaub meistens?",
+   "pflicht": "nein",
+   "pos": 1,
+   "sichtbar": "immer",
+   "slide": "Nach der Reise",
+   "slide_pos": 2,
+   "survey": "rs-survey",
+   "typ": "Checkbox"
+  }
+ },
+ {
+  "id": "rs-q09",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ruhe",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Kraft",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Verbindung",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      },
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reiseprofil"
+      }
+     ]
+    },
+    {
+     "text": "Abenteuer",
+     "wirkung": []
+    },
+    {
+     "text": "Regeneration",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Leichtigkeit",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Inspiration",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reiseprofil"
+      },
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisezielcoaching"
+      }
+     ]
+    },
+    {
+     "text": "Familienzeit",
+     "wirkung": []
+    },
+    {
+     "text": "Freiheit",
+     "wirkung": []
+    },
+    {
+     "text": "Natur",
+     "wirkung": []
+    },
+    {
+     "text": "Luxus",
+     "wirkung": []
+    },
+    {
+     "text": "Entdeckung",
+     "wirkung": []
+    }
+   ],
+   "feld": "rs_reise_wunschwerte",
+   "frage": "Was soll ihnen eine Reise vor allem geben?",
+   "pflicht": "nein",
+   "pos": 0,
+   "sichtbar": "immer",
+   "slide": "Deine Reiseenergie",
+   "slide_pos": 3,
+   "survey": "rs-survey",
+   "typ": "Checkbox"
+  }
+ },
+ {
+  "id": "rs-q10",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ich achte auf ausreichend Schlaf und Erholung",
+     "wirkung": []
+    },
+    {
+     "text": "Ich achte auf meine Ernährung",
+     "wirkung": []
+    },
+    {
+     "text": "Ich nehme Nahrungsergänzungsmittel",
+     "wirkung": []
+    },
+    {
+     "text": "Ich achte besonders auf Bewegung und Fitness",
+     "wirkung": []
+    },
+    {
+     "text": "Ich habe bestimmte Routinen und Rituale für mich",
+     "wirkung": []
+    },
+    {
+     "text": "Ich mache bisher eigentlich nichts besonderes",
+     "wirkung": []
+    },
+    {
+     "text": "Das ist für mich bisher kein Thema",
+     "wirkung": []
+    },
+    {
+     "text": "Sonstiges",
+     "wirkung": []
+    }
+   ],
+   "feld": "rs_eigene_vorbereitung",
+   "frage": "Was tun Sie heute schon, um sich auf eine Reise körperlich und persönlich gut vorzubereiten?",
+   "pflicht": "nein",
+   "pos": 1,
+   "sichtbar": "immer",
+   "slide": "Deine Reiseenergie",
+   "slide_pos": 3,
+   "survey": "rs-survey",
+   "typ": "Checkbox"
+  }
+ },
+ {
+  "id": "rs-q11",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ich kenne meine Werte bereits",
+     "wirkung": []
+    },
+    {
+     "text": "Ich würde das gerne einmal genauer wissen",
+     "wirkung": []
+    },
+    {
+     "text": "Darüber habe ich bisher noch nicht nachgedacht",
+     "wirkung": []
+    },
+    {
+     "text": "Das interessiert mich momentan nicht",
+     "wirkung": []
+    }
+   ],
+   "feld": "rs_nahrungsergaenzung",
+   "frage": "Wenn Sie bereits Nahrungsergänzungsmittel einnehmen: Wissen Sie, wie Ihre persönliche Versorgung aktuell aussieht, oder würden Sie das grundsätzlich einmal genauer wissen wollen?",
+   "pflicht": "nein",
+   "pos": 2,
+   "sichtbar": "immer",
+   "slide": "Deine Reiseenergie",
+   "slide_pos": 3,
+   "survey": "rs-survey",
+   "typ": "Radio"
+  }
+ },
+ {
+  "id": "rs-q12",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ja - sehr",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Hoch",
+       "ziel": "rs-wf-interesse-energetisch"
+      }
+     ]
+    },
+    {
+     "text": "Vielleicht",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Mittel",
+       "ziel": "rs-wf-interesse-energetisch"
+      }
+     ]
+    },
+    {
+     "text": "Ich bin neugierig",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Mittel",
+       "ziel": "rs-wf-interesse-energetisch"
+      }
+     ]
+    },
+    {
+     "text": "Nein -  ich buche rein nach Ziel und Preis",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Kein",
+       "ziel": "rs-wf-interesse-energetisch"
+      }
+     ]
+    }
+   ],
+   "feld": "rs_interesse_bewusst_reisen",
+   "frage": "Interessieren sie sich dafür, künftig noch bewusster und passender zu reisen?",
+   "pflicht": "nein",
+   "pos": 3,
+   "sichtbar": "immer",
+   "slide": "Deine Reiseenergie",
+   "slide_pos": 3,
+   "survey": "rs-survey",
+   "typ": "Radio"
+  }
+ },
+ {
+  "id": "rs-q13",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ja, auf jeden Fall",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reiseprofil"
+      },
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisezielcoaching"
+      }
+     ]
+    },
+    {
+     "text": "Wahrscheinlich",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reiseprofil"
+      },
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisezielcoaching"
+      }
+     ]
+    },
+    {
+     "text": "Vielleicht",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reiseprofil"
+      },
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisezielcoaching"
+      }
+     ]
+    },
+    {
+     "text": "Eher nicht",
+     "wirkung": []
+    },
+    {
+     "text": "Nein",
+     "wirkung": []
+    }
+   ],
+   "feld": "rs_reiseziel_wohlbefinden",
+   "frage": "Glauben sie, dass das richtige Reiseziel ihr Wohlbefinden beeinflussen kann?",
+   "pflicht": "nein",
+   "pos": 0,
+   "sichtbar": "immer",
+   "slide": "Reisen & Wohlbefinden",
+   "slide_pos": 4,
+   "survey": "rs-survey",
+   "typ": "Radio"
+  }
+ },
+ {
+  "id": "rs-q14",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ja",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reiseprofil"
+      },
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisezielcoaching"
+      }
+     ]
+    },
+    {
+     "text": "Nein",
+     "wirkung": []
+    },
+    {
+     "text": "Weiß nicht",
+     "wirkung": []
+    }
+   ],
+   "feld": "rs_urlaubsort_wohlfuehlen",
+   "frage": "Haben sie schon einmal erlebt, dass sie sich an einem Urlaubsort sofort wohlgefühlt haben, ohne genau zu wissen warum?",
+   "pflicht": "nein",
+   "pos": 1,
+   "sichtbar": "immer",
+   "slide": "Reisen & Wohlbefinden",
+   "slide_pos": 4,
+   "survey": "rs-survey",
+   "typ": "Radio"
+  }
+ },
+ {
+  "id": "rs-q15",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ja, davon bin ich überzeugt",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reiseprofil"
+      },
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reisezielcoaching"
+      }
+     ]
+    },
+    {
+     "text": "Das könnte ich mir gut vorstellen",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-bedarf-reiseprofil"
+      }
+     ]
+    },
+    {
+     "text": "Darüber habe ich noch nie nachgedacht",
+     "wirkung": []
+    },
+    {
+     "text": "Eher nicht",
+     "wirkung": []
+    },
+    {
+     "text": "Nein",
+     "wirkung": []
+    }
+   ],
+   "feld": "rs_reiseziel_unterschiedlich_wirkung",
+   "frage": "Glauben sie, dass unterschiedliche Reiseziele unterschiedlich auf unser Wohlbefinden wirken können - und dass manche Orte besser zu einem Menschen passen als andere?",
+   "pflicht": "nein",
+   "pos": 2,
+   "sichtbar": "immer",
+   "slide": "Reisen & Wohlbefinden",
+   "slide_pos": 4,
+   "survey": "rs-survey",
+   "typ": "Radio"
+  }
+ },
+ {
+  "id": "rs-q16",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ja, das interessiert mich sehr",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Hoch",
+       "ziel": "rs-wf-interesse-reiseprofil"
+      },
+      {
+       "art": "wert",
+       "wert": "Hoch",
+       "ziel": "rs-wf-interesse-reisezielcoaching"
+      }
+     ]
+    },
+    {
+     "text": "Ja, das klingt spannend",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Hoch",
+       "ziel": "rs-wf-interesse-reiseprofil"
+      }
+     ]
+    },
+    {
+     "text": "Vielleicht",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Mittel",
+       "ziel": "rs-wf-interesse-reiseprofil"
+      },
+      {
+       "art": "wert",
+       "wert": "Mittel",
+       "ziel": "rs-wf-interesse-reisezielcoaching"
+      }
+     ]
+    },
+    {
+     "text": "Eher nicht",
+     "wirkung": []
+    },
+    {
+     "text": "Nein",
+     "wirkung": []
+    }
+   ],
+   "feld": "rs_interesse_reiseprofil",
+   "frage": "Würden sie gerne erfahren, wie sie Reiseziele auswählen können, die besser zu ihren persönlichen Bedürfnissen, ihrer aktuellen Lebenssituation und ihrem Wohlbefinden passen?",
+   "pflicht": "nein",
+   "pos": 3,
+   "sichtbar": "immer",
+   "slide": "Reisen & Wohlbefinden",
+   "slide_pos": 4,
+   "survey": "rs-survey",
+   "typ": "Radio"
+  }
+ },
+ {
+  "id": "rs-q17",
+  "data": {
+   "antworten": [
+    {
+     "text": "Stressfreier reisen und entspannter ankommen",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Hoch",
+       "ziel": "rs-wf-interesse-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Ein Reiseziel finden, das wirklich zu mir passt",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Hoch",
+       "ziel": "rs-wf-interesse-reiseprofil"
+      },
+      {
+       "art": "wert",
+       "wert": "Hoch",
+       "ziel": "rs-wf-interesse-reisezielcoaching"
+      }
+     ]
+    },
+    {
+     "text": "Im Urlaub schneller abschalten und regenerieren",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Hoch",
+       "ziel": "rs-wf-interesse-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Mehr Energie aus dem Urlaub mit nach Hause nehmen",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Hoch",
+       "ziel": "rs-wf-interesse-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Die Wirkung von Farben, Licht oder Umgebung auf mein Wohlbefinden kennenlernen",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Hoch",
+       "ziel": "rs-wf-interesse-farblicht"
+      }
+     ]
+    },
+    {
+     "text": "Eine Reise die zu meiner aktuellen Lebensphase passt",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Hoch",
+       "ziel": "rs-wf-interesse-reiseprofil"
+      },
+      {
+       "art": "wert",
+       "wert": "Hoch",
+       "ziel": "rs-wf-interesse-reisezielcoaching"
+      }
+     ]
+    },
+    {
+     "text": "Ich interessiere mich aktuell für keines dieser Themen",
+     "wirkung": []
+    }
+   ],
+   "feld": "rs_interesse_themen",
+   "frage": "Welches dieser Themen würde sie persönlich am meisten interessieren?",
+   "pflicht": "nein",
+   "pos": 4,
+   "sichtbar": "immer",
+   "slide": "Reisen & Wohlbefinden",
+   "slide_pos": 4,
+   "survey": "rs-survey",
+   "typ": "Checkbox"
+  }
+ },
+ {
+  "id": "rs-q18",
+  "data": {
+   "antworten": [
+    {
+     "text": "Kostenloser Reisekompass",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Hoch",
+       "ziel": "rs-wf-interesse-reisekompass"
+      },
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-wunsch-reisekompass"
+      }
+     ]
+    },
+    {
+     "text": "Persönliches Reiseprofil",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Hoch",
+       "ziel": "rs-wf-interesse-reiseprofil"
+      }
+     ]
+    },
+    {
+     "text": "Individuelles Reiseziel-Coaching",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Hoch",
+       "ziel": "rs-wf-interesse-reisezielcoaching"
+      }
+     ]
+    },
+    {
+     "text": "ReiseBalance-Programm",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Hoch",
+       "ziel": "rs-wf-interesse-reisebalance"
+      }
+     ]
+    },
+    {
+     "text": "Farblicht-/Entspannungsanwendungen",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Hoch",
+       "ziel": "rs-wf-interesse-farblicht"
+      }
+     ]
+    },
+    {
+     "text": "Ich weiß es noch nicht",
+     "wirkung": []
+    }
+   ],
+   "feld": "rs_angebote_nutzung",
+   "frage": "Welche dieser Angebote würden sie wahrscheinlich nutzen?",
+   "pflicht": "nein",
+   "pos": 5,
+   "sichtbar": "immer",
+   "slide": "Reisen & Wohlbefinden",
+   "slide_pos": 4,
+   "survey": "rs-survey",
+   "typ": "Radio"
+  }
+ },
+ {
+  "id": "rs-q19",
+  "data": {
+   "antworten": [],
+   "feld": "rs_motive",
+   "frage": "Was wünschen Sie sich von einer Reise am meisten?",
+   "pflicht": "nein",
+   "pos": 6,
+   "sichtbar": "immer",
+   "slide": "Reisen & Wohlbefinden",
+   "slide_pos": 4,
+   "survey": "rs-survey",
+   "typ": "Freitext"
+  }
+ },
+ {
+  "id": "rs-q20",
+  "data": {
+   "antworten": [],
+   "feld": "Standardfeld",
+   "frage": "Name",
+   "pflicht": "nein",
+   "pos": 7,
+   "sichtbar": "immer",
+   "slide": "Reisen & Wohlbefinden",
+   "slide_pos": 4,
+   "survey": "rs-survey",
+   "typ": "Text"
+  }
+ },
+ {
+  "id": "rs-q21",
+  "data": {
+   "antworten": [],
+   "feld": "Standardfeld",
+   "frage": "E-Mail",
+   "pflicht": "nein",
+   "pos": 8,
+   "sichtbar": "immer",
+   "slide": "Reisen & Wohlbefinden",
+   "slide_pos": 4,
+   "survey": "rs-survey",
+   "typ": "E-Mail"
+  }
+ },
+ {
+  "id": "rs-q22",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ja",
+     "wirkung": []
+    },
+    {
+     "text": "Nein",
+     "wirkung": []
+    }
+   ],
+   "feld": "rs_infos_angebote",
+   "frage": "Ich möchte Informationen zu Reiseprofil und Reiseziel-Coaching erhalten",
+   "pflicht": "nein",
+   "pos": 9,
+   "sichtbar": "immer",
+   "slide": "Reisen & Wohlbefinden",
+   "slide_pos": 4,
+   "survey": "rs-survey",
+   "typ": "Checkbox"
+  }
+ },
+ {
+  "id": "rs-q23",
+  "data": {
+   "antworten": [
+    {
+     "text": "Ja",
+     "wirkung": [
+      {
+       "art": "wert",
+       "wert": "Ja",
+       "ziel": "rs-wf-wunsch-reisekompass"
+      }
+     ]
+    },
+    {
+     "text": "Nein",
+     "wirkung": []
+    }
+   ],
+   "feld": "rs_reisekompass",
+   "frage": "Ich möchte den kostenlosen energetischen Reisekompass erhalten",
+   "pflicht": "nein",
+   "pos": 10,
+   "sichtbar": "immer",
+   "slide": "Reisen & Wohlbefinden",
+   "slide_pos": 4,
+   "survey": "rs-survey",
+   "typ": "Checkbox"
+  }
+ }
+]

@@ -1,0 +1,1556 @@
+[
+ {
+  "id": "cf-reiseziel",
+  "data": {
+   "fehlt": false,
+   "key": "reiseziel_aus_dem_angebot",
+   "name": "Reiseziel aus dem Angebot",
+   "ordner": "Nachfassprozess",
+   "typ": "Custom Field",
+   "wo": "{{contact.reiseziel_aus_dem_angebot}}"
+  }
+ },
+ {
+  "id": "f-start",
+  "data": {
+   "fehlt": false,
+   "name": "Nachfassprozess starten",
+   "notiz": "Kathrin füllt dieses Formular aus, direkt nachdem sie ein Reiseangebot verschickt hat. Damit startet der Nachfassprozess für diese KundIn.",
+   "ordner": "Nachfassprozess",
+   "typ": "Formular",
+   "wo": "https://link.reisebuero-eisenstein.de/widget/form/I8BYT0lNpXo3hgQJMiHe"
+  }
+ },
+ {
+  "id": "fb-cf-buchungsnummer",
+  "data": {
+   "fehlt": false,
+   "key": "fb_buchungsnummer",
+   "name": "Ihre Buchungsnummer (falls zur Hand)",
+   "ordner": "Reise-Feedback",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisefeedback“ · {{contact.fb_buchungsnummer}} · Single line"
+  }
+ },
+ {
+  "id": "fb-cf-erwartungen",
+  "data": {
+   "fehlt": false,
+   "key": "fb_erwartungen_erfuellt",
+   "name": "Hat Ihre Reise Ihre Erwartungen erfüllt?",
+   "ordner": "Reise-Feedback",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisefeedback“ · {{contact.fb_erwartungen_erfuellt}} · Radio: Ja, vollständig / Ja, überwiegend / Teilweise / Eher nicht / Nein"
+  }
+ },
+ {
+  "id": "fb-cf-feedbackstatus",
+  "data": {
+   "fehlt": false,
+   "key": "fb_feedbackstatus",
+   "name": "Feedbackstatus",
+   "ordner": "Reise-Feedback",
+   "typ": "Custom Field",
+   "wo": "Ordner „Feedback intern“ · {{contact.fb_feedbackstatus}} · Dropdown: ROT / GELB / GRÜN"
+  }
+ },
+ {
+  "id": "fb-cf-highlight",
+  "data": {
+   "fehlt": false,
+   "key": "fb_highlight",
+   "name": "Was hat Ihnen auf Ihrer Reise besonders gut gefallen?",
+   "ordner": "Reise-Feedback",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisefeedback“ · {{contact.fb_highlight}} · Multi line"
+  }
+ },
+ {
+  "id": "fb-cf-hilfreich",
+  "data": {
+   "fehlt": false,
+   "key": "fb_hilfreich_planung",
+   "name": "Was war für Sie bei der Reiseplanung mit uns besonders hilfreich?",
+   "ordner": "Reise-Feedback",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisefeedback“ · {{contact.fb_hilfreich_planung}} · Multi line"
+  }
+ },
+ {
+  "id": "fb-cf-kundenstimme-freigabe",
+  "data": {
+   "fehlt": false,
+   "key": "fb_kundenstimme_freigabe",
+   "name": "Dürfen wir Ihre Rückmeldung als Kundenstimme verwenden?",
+   "ordner": "Reise-Feedback",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisefeedback“ · {{contact.fb_kundenstimme_freigabe}} · Radio: Ja, gerne / Nein"
+  }
+ },
+ {
+  "id": "fb-cf-kundenstimme-potential",
+  "data": {
+   "fehlt": false,
+   "key": "fb_kundenstimme_potential",
+   "name": "Kundenstimme-Potenzial",
+   "ordner": "Reise-Feedback",
+   "typ": "Custom Field",
+   "wo": "Ordner „Feedback intern“ · {{contact.fb_kundenstimme_potential}} · Dropdown: JA – persönlich prüfen / NEIN / MANUELL PRÜFEN"
+  }
+ },
+ {
+  "id": "fb-cf-reiseziel",
+  "data": {
+   "fehlt": false,
+   "key": "fb_reiseziel",
+   "name": "Wohin hat Sie Ihre Reise geführt?",
+   "ordner": "Reise-Feedback",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisefeedback“ · {{contact.fb_reiseziel}} · Single line"
+  }
+ },
+ {
+  "id": "fb-cf-sonstiges",
+  "data": {
+   "fehlt": false,
+   "key": "fb_sonstiges",
+   "name": "Möchten Sie uns noch etwas zu Ihrer Reise oder Ihrer Erfahrung mit unserem Reisebüro mitteilen?",
+   "ordner": "Reise-Feedback",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisefeedback“ · {{contact.fb_sonstiges}} · Multi line"
+  }
+ },
+ {
+  "id": "fb-cf-verbesserung-reise",
+  "data": {
+   "fehlt": false,
+   "key": "fb_verbesserung_reise",
+   "name": "Was hätte auf Ihrer Reise besser laufen können oder Ihren Erwartungen mehr entsprechen sollen?",
+   "notiz": "Im Survey nur sichtbar, wenn bei „Hat Ihre Reise Ihre Erwartungen erfüllt?“ nicht „Ja, vollständig“ gewählt ist.",
+   "ordner": "Reise-Feedback",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisefeedback“ · {{contact.fb_verbesserung_reise}} · Multi line"
+  }
+ },
+ {
+  "id": "fb-cf-verbesserung-service",
+  "data": {
+   "fehlt": false,
+   "key": "fb_verbesserung_service",
+   "name": "Was müsste sich aus Ihrer Sicht an unserer Beratung oder unserem Service verändern, damit Sie wieder mit uns planen würden?",
+   "notiz": "Im Survey nur sichtbar, wenn bei „Würden Sie Ihre nächste Reise wieder mit uns planen?“ nicht „Ja, auf jeden Fall“ gewählt ist.",
+   "ordner": "Reise-Feedback",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisefeedback“ · {{contact.fb_verbesserung_service}} · Multi line"
+  }
+ },
+ {
+  "id": "fb-cf-weiterempfehlung",
+  "data": {
+   "fehlt": false,
+   "key": "fb_weiterempfehlung",
+   "name": "Würden Sie unser Reisebüro weiterempfehlen?",
+   "ordner": "Reise-Feedback",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisefeedback“ · {{contact.fb_weiterempfehlung}} · Radio: Ja, auf jeden Fall / Wahrscheinlich / Vielleicht / Eher nicht / Nein"
+  }
+ },
+ {
+  "id": "fb-cf-wiederbuchung",
+  "data": {
+   "fehlt": false,
+   "key": "fb_wiederbuchung",
+   "name": "Würden Sie Ihre nächste Reise wieder mit uns planen?",
+   "ordner": "Reise-Feedback",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisefeedback“ · {{contact.fb_wiederbuchung}} · Radio: Ja, auf jeden Fall / Wahrscheinlich ja / Ich weiß es noch nicht / Eher nicht / Nein"
+  }
+ },
+ {
+  "id": "fb-cf-zufriedenheit-betreuung",
+  "data": {
+   "fehlt": false,
+   "key": "fb_zufriedenheit_betreuung",
+   "name": "Wie zufrieden waren Sie mit unserer persönlichen Betreuung?",
+   "ordner": "Reise-Feedback",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisefeedback“ · {{contact.fb_zufriedenheit_betreuung}} · Radio: sehr unzufrieden / eher unzufrieden / teils/teils / sehr zufrieden / rundum zufrieden"
+  }
+ },
+ {
+  "id": "fb-cf-zufriedenheit-reise",
+  "data": {
+   "fehlt": false,
+   "key": "fb_zufriedenheit_reise",
+   "name": "Wie zufrieden waren Sie insgesamt mit Ihrer Reise?",
+   "ordner": "Reise-Feedback",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisefeedback“ · {{contact.fb_zufriedenheit_reise}} · Radio: sehr unzufrieden / eher unzufrieden / teils/teils / sehr zufrieden / rundum zufrieden"
+  }
+ },
+ {
+  "id": "fb-danke",
+  "data": {
+   "fehlt": false,
+   "name": "Vielen Dank für Ihr Feedback! (Danke-Nachricht)",
+   "ordner": "Reise-Feedback",
+   "typ": "Danke-Nachricht",
+   "wo": "im Survey Reise-Feedback: „Ihre Rückmeldung hilft uns, noch besser auf Ihre Wünsche einzugehen. Wir freuen uns schon darauf, Ihre nächste Reise mit Ihnen zu planen.“"
+  }
+ },
+ {
+  "id": "fb-fragen",
+  "data": {
+   "fehlt": false,
+   "name": "Fragen Reise-Feedback",
+   "ordner": "Reise-Feedback",
+   "survey": "fb-survey",
+   "typ": "Fragen"
+  }
+ },
+ {
+  "id": "fb-n-kundenstimme",
+  "data": {
+   "fehlt": false,
+   "name": "Mögliche Kundenstimme",
+   "notiz": "Interne Mail, wenn Feedbackstatus GRÜN und Kundenstimme-Potenzial „JA – persönlich prüfen“ ist. Hinweis, dass nichts automatisch veröffentlicht wird. Enthält Name, E-Mail, Reiseziel und die Antworten auf „Was hat Ihnen auf Ihrer Reise besonders gut gefallen?“, „Was war für Sie bei der Reiseplanung mit uns besonders hilfreich?“ und „Möchten Sie uns noch etwas zu Ihrer Reise oder Ihrer Erfahrung mit unserem Reisebüro mitteilen?“.",
+   "ordner": "Reise-Feedback",
+   "typ": "Benachrichtigung",
+   "wo": "im Workflow „Reise-Feedback – Auswertung“ · an Kathrin und Eliane"
+  }
+ },
+ {
+  "id": "fb-n-kundenstimme-pruefen",
+  "data": {
+   "fehlt": false,
+   "name": "Kundenstimme bitte prüfen",
+   "notiz": "Interne Mail, wenn der Kunde der Kundenstimme zustimmt, das Feedback aber GELB oder ROT ist (Kundenstimme-Potenzial MANUELL PRÜFEN). Enthält Name, E-Mail, Reiseziel, Feedbackstatus, die Einschätzung der KI und alle fünf Freitext-Antworten mit Fragetext.",
+   "ordner": "Reise-Feedback",
+   "typ": "Benachrichtigung",
+   "wo": "im Workflow „Reise-Feedback – Auswertung“, Zweig MANUELL PRÜFEN, Schritt „Email an Kathrin: Kundenstimme prüfen“ · an Kathrin und Eliane"
+  }
+ },
+ {
+  "id": "fb-n-pruefen",
+  "data": {
+   "fehlt": false,
+   "name": "Reise-Feedback bitte prüfen",
+   "notiz": "Interne Mail im Zweig „Unklar“ (KI-Zusatz #UNKLAR#), direkt nach der Freitext-Auswertung und vor dem Feedbackstatus. Hinweis, dass die Ampel trotzdem automatisch gesetzt wird und eine Aufgabe am Kontakt hängt. Enthält Name, E-Mail, Reiseziel, die Einschätzung der KI und alle fünf Freitext-Antworten mit Fragetext (Fragen fett).",
+   "ordner": "Reise-Feedback",
+   "typ": "Benachrichtigung",
+   "wo": "im Workflow „Reise-Feedback – Auswertung“, Zweig Unklar · an Kathrin und Eliane"
+  }
+ },
+ {
+  "id": "fb-n-rot",
+  "data": {
+   "fehlt": false,
+   "name": "Reise-Feedback ROT",
+   "notiz": "Interne Mail, wenn Feedbackstatus ROT ist. Enthält Name, E-Mail, Reiseziel, Buchungsnummer, Feedbackstatus, die Einschätzung der KI (Kategorie und jeder auffällige Punkt mit Bereich Reise oder Reisebüro) und alle Antworten mit Fragetext.",
+   "ordner": "Reise-Feedback",
+   "typ": "Benachrichtigung",
+   "wo": "im Workflow „Reise-Feedback – Auswertung“ · Betreff: Reise-Feedback ROT: Vorname Nachname · an Kathrin und Eliane"
+  }
+ },
+ {
+  "id": "fb-survey",
+  "data": {
+   "fehlt": false,
+   "name": "Reise-Feedback",
+   "notiz": "Feedback-Umfrage nach der Reise. Kathrin fügt den Link selbst in ihre Welcome-Back-Mail aus Best Connect ein. Slides: Wie war Ihr Urlaub? Feedback zu Ihrer Reise · Wie war Ihre Reise? · Ihre Erfahrung mit uns · Ihre persönliche Rückmeldung · Ihre persönliche Rückmeldung.",
+   "ordner": "Reise-Feedback",
+   "typ": "Survey",
+   "wo": "https://link.reisebuero-eisenstein.de/widget/survey/UjttzeqNBh8D2AThMjQL"
+  }
+ },
+ {
+  "id": "fb-task-kundenstimme",
+  "data": {
+   "fehlt": false,
+   "name": "Aufgabe: Kundenstimme prüfen",
+   "notiz": "Aufgabe am Kontakt bei Kundenstimme-Potenzial MANUELL PRÜFEN. Titel „Kundenstimme prüfen: Name“. Fällig nach 5 Tagen um 11:00, Wochenenden übersprungen. Wird nach der Prüfung abgehakt.",
+   "ordner": "Reise-Feedback",
+   "typ": "Aufgabe",
+   "wo": "im Workflow „Reise-Feedback – Auswertung“, Zweig MANUELL PRÜFEN, Schritt „#2 Aufgabe: Kundenstimme prüfen“ · zugewiesen an Kathrin"
+  }
+ },
+ {
+  "id": "fb-task-pruefen",
+  "data": {
+   "fehlt": false,
+   "name": "Aufgabe: Reise-Feedback prüfen",
+   "notiz": "Aufgabe am Kontakt, wenn die KI #UNKLAR# setzt. Titel „Reise-Feedback prüfen: Name“. Fällig nach 5 Tagen um 11:00, Wochenenden übersprungen. Wird nach der Prüfung abgehakt.",
+   "ordner": "Reise-Feedback",
+   "typ": "Aufgabe",
+   "wo": "im Workflow „Reise-Feedback – Auswertung“, Zweig Unklar · zugewiesen an Kathrin"
+  }
+ },
+ {
+  "id": "fb-wf-auswertung",
+  "data": {
+   "fehlt": false,
+   "name": "Reise-Feedback – Auswertung",
+   "notiz": "Startet, wenn der Survey „Reise-Feedback“ abgeschickt wird. ChatGPT-Aktion „Freitext-Auswertung“ (GPT Sol) ordnet die Freitexte ein: #BESCHWERDE#, #VERBESSERUNG# oder #OK#, bei unsicherer Einordnung zusätzlich #UNKLAR#. Halbe Zufriedenheit wie „Das Hotel war okay, aber naja“ = #VERBESSERUNG# plus #UNKLAR#, nie Beschwerde. Zweig Unklar: Mail „Reise-Feedback bitte prüfen“ und Aufgabe „Reise-Feedback prüfen“, die Ampel ändert sich dadurch nicht. Danach Feedbackstatus: ROT bei einem kritischen Wert in den geschlossenen Fragen oder #BESCHWERDE#; sonst GRÜN, wenn alle fünf geschlossenen Fragen positiv sind und kein #VERBESSERUNG#; sonst GELB. Dann Kundenstimme-Potenzial: Freigabe „Nein“ → NEIN; „Ja, gerne“ und GRÜN → JA – persönlich prüfen (Mail „Mögliche Kundenstimme“); „Ja, gerne“ und GELB oder ROT → MANUELL PRÜFEN (Mail „Kundenstimme bitte prüfen“ und Aufgabe „Kundenstimme prüfen“). Bei ROT Mail „Reise-Feedback ROT“.",
+   "ordner": "Reise-Feedback",
+   "typ": "Workflow",
+   "wo": "veröffentlicht (18.11.2026) · Allow re-entry an"
+  }
+ },
+ {
+  "id": "k-ab",
+  "data": {
+   "fehlt": false,
+   "name": "Angebots-Besprechung",
+   "notiz": "Kalender für die Besprechung nach dem Angebot, die KundIn wählt Zoom, vor Ort oder Anruf. Der Link steht in NF 1 und NF 2, eine Buchung stoppt die Nachfass-Mails.",
+   "ordner": "Nachfassprozess",
+   "typ": "Kalender",
+   "wo": "https://link.reisebuero-eisenstein.de/widget/booking/Xaouaa3ykfuATk9D4uN0"
+  }
+ },
+ {
+  "id": "k-service",
+  "data": {
+   "fehlt": false,
+   "name": "Service-Termine",
+   "notiz": "Service-Menü mit sechs Terminarten, alle 0 €: Unterlagen abholen (20 Min.), Sitzplatzreservierungen (20 Min.), Reiseschutz (20 Min.), Umbuchungen (30 Min.), Fragen rund um Ihre Reise (20 Min.), Einreiseformulare (45 Min.).",
+   "ordner": "Service-Termine",
+   "typ": "Kalender",
+   "wo": "https://link.reisebuero-eisenstein.de/booking/reisebuero-eisenstein/sv/6a6988f7d18f1d67c1945fc8"
+  }
+ },
+ {
+  "id": "m1",
+  "data": {
+   "fehlt": false,
+   "name": "NF 1 Angebot angekommen?",
+   "ordner": "Nachfassprozess",
+   "typ": "Mailvorlage",
+   "wo": "in Nachfassprozess Mails"
+  }
+ },
+ {
+  "id": "m2",
+  "data": {
+   "fehlt": false,
+   "name": "NF 2 Wie gefällt Ihnen Ihr Reiseangebot?",
+   "ordner": "Nachfassprozess",
+   "typ": "Mailvorlage",
+   "wo": "in Nachfassprozess Mails"
+  }
+ },
+ {
+  "id": "m3",
+  "data": {
+   "fehlt": false,
+   "name": "NF 3 Unverbindlich reservieren?",
+   "ordner": "Nachfassprozess",
+   "typ": "Mailvorlage",
+   "wo": "in Nachfassprozess Mails"
+  }
+ },
+ {
+  "id": "p-angebot",
+  "data": {
+   "fehlt": false,
+   "name": "Angebot + Nachfassprozess",
+   "notiz": "Zeigt für jedes Angebot, wo es gerade steht. Kathrin schiebt die Karten selbst auf Reserviert, Reise gebucht oder Reise NICHT gebucht, den Rest erledigen die Workflows.",
+   "ordner": "Nachfassprozess",
+   "typ": "Pipeline",
+   "wo": "Phasen: Angebot gesendet · Angebotsbesprechung gebucht · Rückfrage / persönliche Bearbeitung · Reservierungswunsch / Reservierung in Bearbeitung · Reserviert · Reise gebucht · Reise NICHT gebucht"
+  }
+ },
+ {
+  "id": "rc-cf-abflughafen",
+  "data": {
+   "fehlt": false,
+   "key": "vq_abflughafen",
+   "name": "Von welchem Flughafen möchten sie bevorzugt starten?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_abflughafen}} · Single line"
+  }
+ },
+ {
+  "id": "rc-cf-abflughafen-alternativ",
+  "data": {
+   "fehlt": false,
+   "key": "vq_abflughafen_alternativ",
+   "name": "Welche Abflughäfen kommen für sie alternativ in Frage?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_abflughafen_alternativ}} · Single line"
+  }
+ },
+ {
+  "id": "rc-cf-abreisedatum",
+  "data": {
+   "fehlt": false,
+   "key": "vq_abreisedatum",
+   "name": "Abreisedatum",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_abreisedatum}} · Date"
+  }
+ },
+ {
+  "id": "rc-cf-ampel",
+  "data": {
+   "fehlt": false,
+   "key": "ampel",
+   "name": "Ampel",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reise-Check Scores“ · Dropdown Rot/Orange/Gelb/Grün"
+  }
+ },
+ {
+  "id": "rc-cf-anreiseart",
+  "data": {
+   "fehlt": false,
+   "key": "vq_anreiseart",
+   "name": "Wie möchten sie anreisen?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_anreiseart}} · Radio: Flugzeug / Auto / Bahn / Bus / Schiff/Fähre / Ich bin noch offen"
+  }
+ },
+ {
+  "id": "rc-cf-anreisedatum",
+  "data": {
+   "fehlt": false,
+   "key": "vq_anreisedatum",
+   "name": "Anreisedatum",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_anreisedatum}} · Date"
+  }
+ },
+ {
+  "id": "rc-cf-ausschlussziele",
+  "data": {
+   "fehlt": false,
+   "key": "vq_ausschlussziele",
+   "name": "Gibt es Reiseziele die sie ausschließen möchten?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_ausschlussziele}} · Single line"
+  }
+ },
+ {
+  "id": "rc-cf-beratung",
+  "data": {
+   "fehlt": false,
+   "key": "score_beratung",
+   "name": "Score Beratung",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reise-Check Scores“ · Number 1/2/3"
+  }
+ },
+ {
+  "id": "rc-cf-beratungswuensche",
+  "data": {
+   "fehlt": false,
+   "key": "vq_beratungswuensche",
+   "name": "Was wünschen sie sich zusätzlich von uns?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_beratungswuensche}} · Checkbox: Persönliche Beratung / Preisvergleich / Weitere Hotelvorschläge / Insider-Empfehlungen / Qualitätsprüfung meines Wunsch-Hotels / Übernahme der kompletten Reiseplanung"
+  }
+ },
+ {
+  "id": "rc-cf-bestandskunde-bekannt",
+  "data": {
+   "fehlt": false,
+   "key": "vq_bestandskunde_bekannt",
+   "name": "Kennen sie unser Reisebüro bereits?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_bestandskunde_bekannt}} · Radio: Ja, ich buche regelmäßig bei ihnen / Ja, ich habe bereits einmal über sie gebucht / Nein, ich bin neu"
+  }
+ },
+ {
+  "id": "rc-cf-buchung",
+  "data": {
+   "fehlt": false,
+   "key": "score_buchungsbereitschaft",
+   "name": "Score Buchungsbereitschaft",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reise-Check Scores“ · Number 1/2/3"
+  }
+ },
+ {
+  "id": "rc-cf-buchungsabsicht",
+  "data": {
+   "fehlt": false,
+   "key": "vq_buchungsabsicht",
+   "name": "Unser Anspruch ist es, die passende Reise für sie zu finden. Dafür investieren wir viel Zeit und Erfahrung in die individuelle Ausarbeitung ihrer Reise. Gehen sie derzeit davon aus, ihre Reise bei einem passenden Angebot über Reisebüro Eisenstein zu buchen?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_buchungsabsicht}} · Radio: Ja / Wahrscheinlich ja / Das hängt vom Angebot ab / Ich bin noch unentschlossen"
+  }
+ },
+ {
+  "id": "rc-cf-buchungshindernis",
+  "data": {
+   "fehlt": false,
+   "key": "vq_buchungshindernis",
+   "name": "Was hält sie aktuell noch von einer Buchung ab?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_buchungshindernis}} · Radio: Wir möchten zuerst passende Angebote vergleichen / Es müssen noch offene Fragen geklärt werden / Wir warten noch auf eine Urlaubsgenehmigung / Wir müssen unser Budget noch festlegen / Wir möchten noch gemeinsam entscheiden / Im Moment steht einer Buchung nichts mehr im Weg"
+  }
+ },
+ {
+  "id": "rc-cf-buchungszeitpunkt",
+  "data": {
+   "fehlt": false,
+   "key": "vq_buchungszeitpunkt",
+   "name": "Wann möchten sie ihre Reise voraussichtlich buchen?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_buchungszeitpunkt}} · Radio: Innerhalb der nächsten Woche / Innerhalb des nächsten Monats / In den nächsten Monaten / Ich möchte mich zunächst informieren / Sobald alle offenen Punkte geklärt sind"
+  }
+ },
+ {
+  "id": "rc-cf-budget",
+  "data": {
+   "fehlt": false,
+   "key": "vq_budget",
+   "name": "Welchen Preisrahmen planen sie ungefähr pro Person ein?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_budget}} · Radio: bis 1.500 Euro / 1.500 Euro bis 2.500 Euro / 2.500 Euro bis 4.000 Euro / 4.000 Euro bis 7.000 Euro / über 7.000 Euro / Ich habe meinen Preisrahmen noch nicht festgelegt"
+  }
+ },
+ {
+  "id": "rc-cf-einigkeit",
+  "data": {
+   "fehlt": false,
+   "key": "vq_einigkeit",
+   "name": "Sind sich alle Mitreisenden bereits über die Reise einig?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_einigkeit}} · Radio: Ja / Teilweise / Nein"
+  }
+ },
+ {
+  "id": "rc-cf-entscheidung",
+  "data": {
+   "fehlt": false,
+   "key": "score_entscheidungsreife",
+   "name": "Score Entscheidungsreife",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reise-Check Scores“ · Number 1/2/3"
+  }
+ },
+ {
+  "id": "rc-cf-entscheidungsweg",
+  "data": {
+   "fehlt": false,
+   "key": "vq_entscheidungsweg",
+   "name": "Wie treffen sie ihre endgültige Reiseentscheidung?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_entscheidungsweg}} · Radio: Ich entscheide alleine / Wir entscheiden gemeinsam / Eine andere Person entscheidet / Ich / wir beziehen andere Personen mit ein / Das weiß ich / das wissen wir noch nicht"
+  }
+ },
+ {
+  "id": "rc-cf-erwachsene",
+  "data": {
+   "fehlt": false,
+   "key": "vq_erwachsene",
+   "name": "Wie viele Erwachsene reisen mit?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_erwachsene}} · Number"
+  }
+ },
+ {
+  "id": "rc-cf-flexibler-zeitraum",
+  "data": {
+   "fehlt": false,
+   "key": "vq_flexibler_zeitraum",
+   "name": "In welchem Zeitraum möchten sie ungefähr verreisen?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_flexibler_zeitraum}} · Single line"
+  }
+ },
+ {
+  "id": "rc-cf-flughafen-flexibel",
+  "data": {
+   "fehlt": false,
+   "key": "vq_flughafen_flexibel",
+   "name": "Sind sie beim Abflughafen flexibel?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_flughafen_flexibel}} · Radio: Ja / Nein"
+  }
+ },
+ {
+  "id": "rc-cf-hotel-angebot",
+  "data": {
+   "fehlt": false,
+   "key": "vq_hotel_angebot",
+   "name": "Haben sie bereits ein Hotel oder eine konkrete Reise im Blick?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_hotel_angebot}} · Multi line"
+  }
+ },
+ {
+  "id": "rc-cf-hotel-basis",
+  "data": {
+   "fehlt": false,
+   "key": "vq_hotel_basis",
+   "name": "Soll dieses Hotel die Grundlage unserer Planung sein?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_hotel_basis}} · Radio: Ja bitte genau dieses Hotel prüfen / Ja, aber zeigen sie mir gerne vergleichbare Alternativen / Nein, ich suche etwas Ähnliches"
+  }
+ },
+ {
+  "id": "rc-cf-hotelname",
+  "data": {
+   "fehlt": false,
+   "key": "vq_hotelname",
+   "name": "Wie heißt das Hotel?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_hotelname}} · Single line"
+  }
+ },
+ {
+  "id": "rc-cf-kinder",
+  "data": {
+   "fehlt": false,
+   "key": "vq_kinder",
+   "name": "Reisen Kinder mit?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_kinder}} · Radio: Ja / Nein"
+  }
+ },
+ {
+  "id": "rc-cf-kinderalter",
+  "data": {
+   "fehlt": false,
+   "key": "vq_kinderalter",
+   "name": "Wie alt sind die Kinder?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_kinderalter}} · Single line"
+  }
+ },
+ {
+  "id": "rc-cf-kinderanzahl",
+  "data": {
+   "fehlt": false,
+   "key": "vq_kinderanzahl",
+   "name": "Wie viele Kinder reisen mit?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_kinderanzahl}} · Number"
+  }
+ },
+ {
+  "id": "rc-cf-offene-punkte",
+  "data": {
+   "fehlt": false,
+   "key": "vq_offene_punkte",
+   "name": "Welche Punkte sind für ihre Reiseplanung aktuell noch offen?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_offene_punkte}} · Checkbox: Reiseziel / Hotel / Reisezeit / Budget / Urlaubsgenehmigung / Mitreisende / Sonstiges"
+  }
+ },
+ {
+  "id": "rc-cf-planungsstand",
+  "data": {
+   "fehlt": false,
+   "key": "vq_planungsstand",
+   "name": "Wie weit sind sie aktuell mit ihrer Reiseplanung?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_planungsstand}} · Radio: Ich habe noch nicht recherchiert / Ich habe erste Informationen gesammelt / Ich habe bereits Angebote erhalten / Ich bin kurz vor meiner Entscheidung"
+  }
+ },
+ {
+  "id": "rc-cf-recherche",
+  "data": {
+   "fehlt": false,
+   "key": "score_recherche",
+   "name": "Score Recherche",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reise-Check Scores“ · Number 1/2/3"
+  }
+ },
+ {
+  "id": "rc-cf-reiseanlass",
+  "data": {
+   "fehlt": false,
+   "key": "vq_reiseanlass",
+   "name": "Was ist der Anlass ihrer Reise?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_reiseanlass}} · Radio: Erholung / Familienzeit / Flitterwochen / Hochzeitstag / Geburtstag / Geschäftsreise / Auszeit vom Alltag / Sonstiges"
+  }
+ },
+ {
+  "id": "rc-cf-reiseart",
+  "data": {
+   "fehlt": false,
+   "key": "vq_reiseart",
+   "name": "Welche Art von Reise möchten sie unternehmen?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_reiseart}} · Checkbox: Badeurlaub / Rundreise / Kreuzfahrt / Wellnessurlaub / Städtereise / Aktivurlaub / Cluburlaub / Fernreise / Winterurlaub / Natururlaub / Sonstiges"
+  }
+ },
+ {
+  "id": "rc-cf-reisestatus",
+  "data": {
+   "fehlt": false,
+   "key": "vq_reisestatus",
+   "name": "Steht ihr Reisezeitraum bereits fest?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_reisestatus}} · Radio: Ja, der Zeitraum steht bereits fest / Ich habe einen Wunschzeitraum / Ich bin zeitlich flexibel"
+  }
+ },
+ {
+  "id": "rc-cf-reisewuensche",
+  "data": {
+   "fehlt": false,
+   "key": "vq_reisewuensche",
+   "name": "Was würde diese Reise für sie persönliche zu etwas ganz Besonderem machen?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_reisewuensche}} · Multi line"
+  }
+ },
+ {
+  "id": "rc-cf-reiseziel",
+  "data": {
+   "fehlt": false,
+   "key": "vq_reiseziel",
+   "name": "Welches Reiseziel haben sie aktuell im Kopf?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_reiseziel}} · Single line"
+  }
+ },
+ {
+  "id": "rc-cf-sterne",
+  "data": {
+   "fehlt": false,
+   "key": "vq_sterne",
+   "name": "Welchen Komfort wünschen sie?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_sterne}} · Radio: 3 Sterne / 4 Sterne / 5 Sterne / Sterne sind mir nicht wichtig"
+  }
+ },
+ {
+  "id": "rc-cf-uebernachtungen",
+  "data": {
+   "fehlt": false,
+   "key": "vq_uebernachtungen",
+   "name": "Wieviele Übernachtungen wünschen Sie ungefähr?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_uebernachtungen}} · Number"
+  }
+ },
+ {
+  "id": "rc-cf-unterkunft",
+  "data": {
+   "fehlt": false,
+   "key": "vq_unterkunft",
+   "name": "Welche Unterkunft wünschen sie?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_unterkunft}} · Radio: Hotel / Boutiquehotel / Resort / Ferienwohnung / Ferienhaus / Villa / Camping / Ich bin noch offen"
+  }
+ },
+ {
+  "id": "rc-cf-verpflegung",
+  "data": {
+   "fehlt": false,
+   "key": "vq_verpflegung",
+   "name": "Wie möchten sie sich im Urlaub verpflegen?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_verpflegung}} · Radio: Nur Unterkunft / Frühstück / Halbpension / Vollpension / All inklusive / Ich freue mich auf ihre Empfehlung"
+  }
+ },
+ {
+  "id": "rc-cf-weitere-hinweise",
+  "data": {
+   "fehlt": false,
+   "key": "vq_weitere_hinweise",
+   "name": "Gibt es noch etwas, das wir über ihre Wunschreise wissen sollten?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_weitere_hinweise}} · Multi line"
+  }
+ },
+ {
+  "id": "rc-cf-weitere-mitreisende",
+  "data": {
+   "fehlt": false,
+   "key": "vq_weitere_mitreisende",
+   "name": "Reisen weitere Personen mit?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_weitere_mitreisende}} · Radio: Nein / Großeltern / Freunde / Weitere Familiemitglieder / Mehrere Familien / Sonstige z.B. Haustier"
+  }
+ },
+ {
+  "id": "rc-cf-zielstatus",
+  "data": {
+   "fehlt": false,
+   "key": "vq_zielstatus",
+   "name": "Wie konkret ist ihr Reiseziel bereits?",
+   "ordner": "Reise-Check",
+   "typ": "Custom Field",
+   "wo": "{{contact.vq_zielstatus}} · Radio: Ich habe bereits ein konkretes Hotel gefunden / Ich kenne den Urlaubsort bzw. die Region / Ich habe mich bereits für ein Land entschieden / Ich wünsche mir ihre Empfehlungen"
+  }
+ },
+ {
+  "id": "rc-danke",
+  "data": {
+   "fehlt": false,
+   "name": "Vielen Dank! (Danke-Nachricht)",
+   "ordner": "Reise-Check",
+   "typ": "Danke-Nachricht",
+   "wo": "im Survey Vorqualifizierung: „Wir haben Ihren Reise-Check erhalten und schauen uns Ihre Wünsche in Ruhe an. Wir melden uns in Kürze persönlich bei Ihnen.“"
+  }
+ },
+ {
+  "id": "rc-fragen",
+  "data": {
+   "fehlt": false,
+   "name": "Fragen Reise-Check",
+   "ordner": "Reise-Check",
+   "survey": "rc-survey",
+   "typ": "Fragen"
+  }
+ },
+ {
+  "id": "rc-k-beratung",
+  "data": {
+   "fehlt": false,
+   "name": "Reise-Beratung",
+   "ordner": "Reise-Check",
+   "typ": "Kalender",
+   "wo": "https://link.reisebuero-eisenstein.de/widget/booking/66jyBhryUJGjekHaRV7Q · Website: https://link.reisebuero-eisenstein.de/widget/bookings/reise-beratung"
+  }
+ },
+ {
+  "id": "rc-k-klarheit",
+  "data": {
+   "fehlt": false,
+   "name": "Reiseklarheitsgespräch",
+   "notiz": "Nicht öffentlich. Kathrin schickt den Link selbst an ausgewählte Kund:innen nach dem Reise-Check. 49 €, werden bei Buchung einer Reise angerechnet.",
+   "ordner": "Reise-Check",
+   "typ": "Kalender",
+   "wo": "https://link.reisebuero-eisenstein.de/widget/booking/fojctZDgpXoBpsNnZFUy"
+  }
+ },
+ {
+  "id": "rc-survey",
+  "data": {
+   "fehlt": false,
+   "name": "Vorqualifizierung",
+   "ordner": "Reise-Check",
+   "typ": "Survey",
+   "wo": "https://link.reisebuero-eisenstein.de/widget/survey/PWs7DwcsPQ2jpof5MNk4"
+  }
+ },
+ {
+  "id": "rc-wf-ampel",
+  "data": {
+   "fehlt": false,
+   "name": "Ampel",
+   "ordner": "Reise-Check",
+   "typ": "Workflow",
+   "wo": "GHL-Ordner „Reise-Check Scoring“"
+  }
+ },
+ {
+  "id": "rc-wf-beratung",
+  "data": {
+   "fehlt": false,
+   "name": "Score Beratung",
+   "ordner": "Reise-Check",
+   "typ": "Workflow",
+   "wo": "GHL-Ordner „Reise-Check Scoring“"
+  }
+ },
+ {
+  "id": "rc-wf-bestaetigung",
+  "data": {
+   "fehlt": false,
+   "name": "Bestätigungsmail und Interne Notiz",
+   "notiz": "Eingangsbestätigung an die Person, die den Reise-Check ausgefüllt hat, und interne Benachrichtigung.",
+   "ordner": "Reise-Check",
+   "typ": "Workflow",
+   "wo": "Interne Benachrichtigung an Kathrin und Eliane"
+  }
+ },
+ {
+  "id": "rc-wf-buchung",
+  "data": {
+   "fehlt": false,
+   "name": "Score Buchungsbereitschaft",
+   "ordner": "Reise-Check",
+   "typ": "Workflow",
+   "wo": "GHL-Ordner „Reise-Check Scoring“"
+  }
+ },
+ {
+  "id": "rc-wf-entscheidung",
+  "data": {
+   "fehlt": false,
+   "name": "Score Entscheidungsreife",
+   "ordner": "Reise-Check",
+   "typ": "Workflow",
+   "wo": "GHL-Ordner „Reise-Check Scoring“"
+  }
+ },
+ {
+  "id": "rc-wf-recherche",
+  "data": {
+   "fehlt": false,
+   "name": "Score Recherche",
+   "ordner": "Reise-Check",
+   "typ": "Workflow",
+   "wo": "GHL-Ordner „Reise-Check Scoring“"
+  }
+ },
+ {
+  "id": "rs-cf-angebote-nutzung",
+  "data": {
+   "fehlt": false,
+   "key": "rs_angebote_nutzung",
+   "name": "Welche dieser Angebote würden sie wahrscheinlich nutzen?",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_angebote_nutzung}} · Radio: Kostenloser Reisekompass / Persönliches Reiseprofil / Individuelles Reiseziel-Coaching / ReiseBalance-Programm / Farblicht-/Entspannungsanwendungen / Ich weiß es noch nicht"
+  }
+ },
+ {
+  "id": "rs-cf-ankommen-tage",
+  "data": {
+   "fehlt": false,
+   "key": "rs_ankommen_tage",
+   "name": "Nach wie vielen Tagen fühlen sie sich im Urlaub wirklich angekommen?",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_ankommen_tage}} · Radio: Sofort / Nach 2-3 Tagen / Nach 4-5 Tagen / Erst gegen Ende / Ehrlich gesagt oft gar nicht"
+  }
+ },
+ {
+  "id": "rs-cf-eigene-vorbereitung",
+  "data": {
+   "fehlt": false,
+   "key": "rs_eigene_vorbereitung",
+   "name": "Was tun Sie heute schon, um sich auf eine Reise körperlich und persönlich gut vorzubereiten?",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_eigene_vorbereitung}} · Checkbox: Ich achte auf ausreichend Schlaf und Erholung / Ich achte auf meine Ernährung / Ich nehme Nahrungsergänzungsmittel / Ich achte besonders auf Bewegung und Fitness / Ich habe bestimmte Routinen und Rituale für mich / Ich mache bisher eigentlich nichts besonderes / Das ist für mich bisher kein Thema"
+  }
+ },
+ {
+  "id": "rs-cf-infos-angebote",
+  "data": {
+   "fehlt": false,
+   "key": "rs_infos_angebote",
+   "name": "Ich möchte Informationen zu Reiseprofil und Reiseziel-Coaching erhalten",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_infos_angebote}} · Checkbox: Ja / Nein"
+  }
+ },
+ {
+  "id": "rs-cf-interesse-bewusst-reisen",
+  "data": {
+   "fehlt": false,
+   "key": "rs_interesse_bewusst_reisen",
+   "name": "Interessieren sie sich dafür, künftig noch bewusster und passender zu reisen?",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_interesse_bewusst_reisen}} · Radio: Ja - sehr / Vielleicht / Ich bin neugierig / Nein -  ich buche rein nach Ziel und Preis"
+  }
+ },
+ {
+  "id": "rs-cf-interesse-reiseprofil",
+  "data": {
+   "fehlt": false,
+   "key": "rs_interesse_reiseprofil",
+   "name": "Würden sie gerne erfahren, wie sie Reiseziele auswählen können, die besser zu ihren persönlichen Bedürfnissen, ihrer aktuellen Lebenssituation und ihrem Wohlbefinden passen?",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_interesse_reiseprofil}} · Radio: Ja, das interessiert mich sehr / Ja, das klingt spannend / Vielleicht / Eher nicht / Nein"
+  }
+ },
+ {
+  "id": "rs-cf-interesse-themen",
+  "data": {
+   "fehlt": false,
+   "key": "rs_interesse_themen",
+   "name": "Welches dieser Themen würde sie persönlich am meisten interessieren?",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_interesse_themen}} · Checkbox: Stressfreier reisen und entspannter ankommen / Ein Reiseziel finden, das wirklich zu mir passt / Im Urlaub schneller abschalten und regenerieren / Mehr Energie aus dem Urlaub mit nach Hause nehmen / Die Wirkung von Farben, Licht oder Umgebung auf mein Wohlbefinden kennenlernen / Eine Reise die zu meiner aktuellen Lebensphase passt / Ich interessiere mich aktuell für keines dieser Themen"
+  }
+ },
+ {
+  "id": "rs-cf-motive",
+  "data": {
+   "fehlt": false,
+   "key": "rs_motive",
+   "name": "Was wünschen Sie sich von einer Reise am meisten?",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_motive}} · Multi line"
+  }
+ },
+ {
+  "id": "rs-cf-nachreise-belastung",
+  "data": {
+   "fehlt": false,
+   "key": "rs_nachreise_belastung",
+   "name": "Was belastet sie nach dem Urlaub meistens?",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_nachreise_belastung}} · Checkbox: Wäsche/Haushalt / Arbeit/Emails / Wiedereinstieg in den Alltag / Zu wenig Erholung / Jetlag / Familienorganisation / Eigentlich nichts"
+  }
+ },
+ {
+  "id": "rs-cf-nachreise-gefuehl",
+  "data": {
+   "fehlt": false,
+   "key": "rs_nachreise_gefuehl",
+   "name": "Wie fühlen sie sich nach dem Urlaub meistens?",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_nachreise_gefuehl}} · Radio: Erholt und voller Energie / Ich brauche erstmal wieder Urlaub / Körperlich zurück - mental noch unterwegs / Es war schön aber anstrengend / Sehr unterschiedlich"
+  }
+ },
+ {
+  "id": "rs-cf-nahrungsergaenzung",
+  "data": {
+   "fehlt": false,
+   "key": "rs_nahrungsergaenzung",
+   "name": "Wenn Sie bereits Nahrungsergänzungsmittel einnehmen: Wissen Sie, wie Ihre persönliche Versorgung aktuell aussieht, oder würden Sie das grundsätzlich einmal genauer wissen wollen?",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_nahrungsergaenzung}} · Radio: Ich kenne meine Werte bereits / Ich würde das gerne einmal genauer wissen / Darüber habe ich bisher noch nicht nachgedacht / Das interessiert mich momentan nicht"
+  }
+ },
+ {
+  "id": "rs-cf-reise-beduerfnis",
+  "data": {
+   "fehlt": false,
+   "key": "rs_reise_beduerfnis",
+   "name": "Welche Aussage trifft am ehesten auf sie zu?",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_reise_beduerfnis}} · Radio: Ich brauche Ruhe und wenig Programm / Ich brauche Abwechslung und Erlebnisse / Ich brauche eine gute Mischung / Ich weiß oft gar nicht genau was ich brauche"
+  }
+ },
+ {
+  "id": "rs-cf-reise-energieraeuber",
+  "data": {
+   "fehlt": false,
+   "key": "rs_reise_energieraeuber",
+   "name": "Was raubt ihnen unterwegs am meisten Energie?",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_reise_energieraeuber}} · Radio: Menschenmengen / Zeitdruck / Zu viele Programmpunkte / Schlechte Organisation / Ortswechsel / Lautstärke / Familienorganisation / Zu wenig Rückzug / Eigentlich nichts"
+  }
+ },
+ {
+  "id": "rs-cf-reise-wunschwerte",
+  "data": {
+   "fehlt": false,
+   "key": "rs_reise_wunschwerte",
+   "name": "Was soll ihnen eine Reise vor allem geben?",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_reise_wunschwerte}} · Checkbox: Ruhe / Kraft / Verbindung / Abenteuer / Regeneration / Leichtigkeit / Inspiration / Familienzeit / Freiheit / Natur / Luxus / Entdeckung"
+  }
+ },
+ {
+  "id": "rs-cf-reisekompass",
+  "data": {
+   "fehlt": false,
+   "key": "rs_reisekompass",
+   "name": "Ich möchte den kostenlosen energetischen Reisekompass erhalten",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_reisekompass}} · Checkbox: Ja / Nein"
+  }
+ },
+ {
+  "id": "rs-cf-reiseziel-unterschiedlich-wirkung",
+  "data": {
+   "fehlt": false,
+   "key": "rs_reiseziel_unterschiedlich_wirkung",
+   "name": "Glauben sie, dass unterschiedliche Reiseziele unterschiedlich auf unser Wohlbefinden wirken können - und dass manche Orte besser zu einem Menschen passen als andere?",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_reiseziel_unterschiedlich_wirkung}} · Radio: Ja, davon bin ich überzeugt / Das könnte ich mir gut vorstellen / Darüber habe ich noch nie nachgedacht / Eher nicht / Nein"
+  }
+ },
+ {
+  "id": "rs-cf-reiseziel-wohlbefinden",
+  "data": {
+   "fehlt": false,
+   "key": "rs_reiseziel_wohlbefinden",
+   "name": "Glauben sie, dass das richtige Reiseziel ihr Wohlbefinden beeinflussen kann?",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_reiseziel_wohlbefinden}} · Radio: Ja, auf jeden Fall / Wahrscheinlich / Vielleicht / Eher nicht / Nein"
+  }
+ },
+ {
+  "id": "rs-cf-urlaubsort-wohlfuehlen",
+  "data": {
+   "fehlt": false,
+   "key": "rs_urlaubsort_wohlfuehlen",
+   "name": "Haben sie schon einmal erlebt, dass sie sich an einem Urlaubsort sofort wohlgefühlt haben, ohne genau zu wissen warum?",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_urlaubsort_wohlfuehlen}} · Radio: Ja / Nein / Weiß nicht"
+  }
+ },
+ {
+  "id": "rs-cf-vorreise-gefuehl",
+  "data": {
+   "fehlt": false,
+   "key": "rs_vorreise_gefuehl",
+   "name": "Wie fühlen sie sich meistens kurz vor dem Urlaub?",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_vorreise_gefuehl}} · Checkbox: Ich freue mich einfach und bin entspannt / Ich habe viel organisatorischen Stress / Ich bin oft erschöpft und urlaubsreif / Ich bin unsicher, ob ich das richtige Reiseziel gewählt habe / Ich habe oft das Gefühl, noch an tausend Dinge denken zu müssen"
+  }
+ },
+ {
+  "id": "rs-cf-vorreise-stressoren",
+  "data": {
+   "fehlt": false,
+   "key": "rs_vorreise_stressoren",
+   "name": "Was stresst sie vor einer Reise am meisten?",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_vorreise_stressoren}} · Checkbox: Planung und Organisation / Koffer packen / Dokumente/Einreise/Versicherungen / Entscheidungen treffen / Erwartung anderer erfüllen / Budget / Angst etwas zu vergessen / Die Reise selbst (Flug, Transfer, etc.) / Eigentlich nichts"
+  }
+ },
+ {
+  "id": "rs-cf-vorreise-wunsch",
+  "data": {
+   "fehlt": false,
+   "key": "rs_vorreise_wunsch",
+   "name": "Was wünschen sie sich vor einer Reise am meisten?",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_vorreise_wunsch}} · Radio: Klarheit / Sicherheit / Vorfreude / Struktur / Entlastung / Inspiration / Mehr Ruhe"
+  }
+ },
+ {
+  "id": "rs-fragen",
+  "data": {
+   "fehlt": false,
+   "name": "Fragen Reisestressoren",
+   "ordner": "Reisestressoren",
+   "survey": "rs-survey",
+   "typ": "Fragen"
+  }
+ },
+ {
+  "id": "rs-survey",
+  "data": {
+   "fehlt": false,
+   "name": "Reise-Stressoren",
+   "notiz": "Slides: Vor der Reise · Während der Reise · Nach der Reise · Deine Reiseenergie · Reisen & Wohlbefinden (mit Name, E-Mail und den beiden Einwilligungen). Custom CSS zeigt die Option „Other“ als „Sonstiges“. Hinweis „(Bitte wählen Sie maximal 2 Antworten aus)“ bei „Wie fühlen sie sich meistens kurz vor dem Urlaub?“ und „Welches dieser Themen würde sie persönlich am meisten interessieren?“. Nach dem Absenden: Danke-Seite mit Kathrins Text „Danke, dass du dir Zeit genommen hast! …“ (keine Bestätigungsmail).",
+   "ordner": "Reisestressoren",
+   "typ": "Survey",
+   "wo": "https://link.reisebuero-eisenstein.de/widget/survey/YhvdOGOTPHKw7KVfl4MM"
+  }
+ },
+ {
+  "id": "rs-wert-bedarf-farblicht",
+  "data": {
+   "fehlt": false,
+   "key": "rs_wert_bedarf_farblicht",
+   "name": "Bedarf Farblicht",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_wert_bedarf_farblicht}} · Radio: Ja / Nein"
+  }
+ },
+ {
+  "id": "rs-wert-bedarf-reisebalance",
+  "data": {
+   "fehlt": false,
+   "key": "rs_wert_bedarf_reisebalance",
+   "name": "Bedarf ReiseBalance",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_wert_bedarf_reisebalance}} · Radio: Ja / Nein"
+  }
+ },
+ {
+  "id": "rs-wert-bedarf-reisekompass",
+  "data": {
+   "fehlt": false,
+   "key": "rs_wert_bedarf_reisekompass",
+   "name": "Bedarf Reisekompass",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_wert_bedarf_reisekompass}} · Radio: Ja / Nein"
+  }
+ },
+ {
+  "id": "rs-wert-bedarf-reiseprofil",
+  "data": {
+   "fehlt": false,
+   "key": "rs_wert_bedarf_reiseprofil",
+   "name": "Bedarf Reiseprofil",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_wert_bedarf_reiseprofil}} · Radio: Ja / Nein"
+  }
+ },
+ {
+  "id": "rs-wert-bedarf-reisezielcoaching",
+  "data": {
+   "fehlt": false,
+   "key": "rs_wert_bedarf_reisezielcoaching",
+   "name": "Bedarf Reiseziel-Coaching",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_wert_bedarf_reisezielcoaching}} · Radio: Ja / Nein"
+  }
+ },
+ {
+  "id": "rs-wert-interesse-energetisch",
+  "data": {
+   "fehlt": false,
+   "key": "rs_wert_interesse_energetisch",
+   "name": "Interesse energetisches Reisen",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_wert_interesse_energetisch}} · Radio: Hoch / Mittel / Kein"
+  }
+ },
+ {
+  "id": "rs-wert-interesse-farblicht",
+  "data": {
+   "fehlt": false,
+   "key": "rs_wert_interesse_farblicht",
+   "name": "Interesse Farblicht",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_wert_interesse_farblicht}} · Radio: Hoch / Mittel / Kein"
+  }
+ },
+ {
+  "id": "rs-wert-interesse-reisebalance",
+  "data": {
+   "fehlt": false,
+   "key": "rs_wert_interesse_reisebalance",
+   "name": "Interesse ReiseBalance",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_wert_interesse_reisebalance}} · Radio: Hoch / Mittel / Kein"
+  }
+ },
+ {
+  "id": "rs-wert-interesse-reisekompass",
+  "data": {
+   "fehlt": false,
+   "key": "rs_wert_interesse_reisekompass",
+   "name": "Interesse Reisekompass",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_wert_interesse_reisekompass}} · Radio: Hoch / Mittel / Kein"
+  }
+ },
+ {
+  "id": "rs-wert-interesse-reiseprofil",
+  "data": {
+   "fehlt": false,
+   "key": "rs_wert_interesse_reiseprofil",
+   "name": "Interesse Reiseprofil",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_wert_interesse_reiseprofil}} · Radio: Hoch / Mittel / Kein"
+  }
+ },
+ {
+  "id": "rs-wert-interesse-reisezielcoaching",
+  "data": {
+   "fehlt": false,
+   "key": "rs_wert_interesse_reisezielcoaching",
+   "name": "Interesse Reiseziel-Coaching",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_wert_interesse_reisezielcoaching}} · Radio: Hoch / Mittel / Kein"
+  }
+ },
+ {
+  "id": "rs-wert-wunsch-reisekompass",
+  "data": {
+   "fehlt": false,
+   "key": "rs_wert_wunsch_reisekompass",
+   "name": "Wunsch Reisekompass",
+   "ordner": "Reisestressoren",
+   "typ": "Custom Field",
+   "wo": "Ordner „Reisestressoren“ · {{contact.rs_wert_wunsch_reisekompass}} · Radio: Ja / Nein"
+  }
+ },
+ {
+  "id": "rs-wf-bedarf-farblicht",
+  "data": {
+   "fehlt": false,
+   "name": "Bedarf Farblicht",
+   "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Ja, wenn bei „Was raubt ihnen unterwegs am meisten Energie?“ Lautstärke gewählt ist, sonst Nein.",
+   "ordner": "Reisestressoren",
+   "typ": "Workflow",
+   "wo": "Entwurf"
+  }
+ },
+ {
+  "id": "rs-wf-bedarf-reisebalance",
+  "data": {
+   "fehlt": false,
+   "name": "Bedarf ReiseBalance",
+   "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Ja, wenn eine der ReiseBalance-Antworten aus der Matrix gewählt ist (9 Fragen, 40 Bedingungen, ODER), sonst Nein.",
+   "ordner": "Reisestressoren",
+   "typ": "Workflow",
+   "wo": "Entwurf"
+  }
+ },
+ {
+  "id": "rs-wf-bedarf-reiseprofil",
+  "data": {
+   "fehlt": false,
+   "name": "Bedarf Reiseprofil",
+   "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Ja bei: unsicher, ob richtiges Reiseziel · Entscheidungen treffen · Klarheit · Inspiration (Wunsch) · „Ich weiß oft gar nicht genau was ich brauche“ · Verbindung · Inspiration (Reise soll geben) · „Glauben sie, dass das richtige Reiseziel ihr Wohlbefinden beeinflussen kann?“: Ja, auf jeden Fall / Wahrscheinlich / Vielleicht · „Haben sie schon einmal erlebt, dass sie sich an einem Urlaubsort sofort wohlgefühlt haben …?“: Ja · „Glauben sie, dass unterschiedliche Reiseziele unterschiedlich auf unser Wohlbefinden wirken können …?“: Ja, davon bin ich überzeugt / Das könnte ich mir gut vorstellen. Sonst Nein.",
+   "ordner": "Reisestressoren",
+   "typ": "Workflow",
+   "wo": "Entwurf"
+  }
+ },
+ {
+  "id": "rs-wf-bedarf-reisezielcoaching",
+  "data": {
+   "fehlt": false,
+   "name": "Bedarf Reiseziel-Coaching",
+   "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Ja bei: unsicher, ob richtiges Reiseziel · Klarheit · Inspiration (Wunsch) · „Ich weiß oft gar nicht genau was ich brauche“ · Inspiration (Reise soll geben) · „Glauben sie, dass das richtige Reiseziel ihr Wohlbefinden beeinflussen kann?“: Ja, auf jeden Fall / Wahrscheinlich / Vielleicht · „Haben sie schon einmal erlebt, dass sie sich an einem Urlaubsort sofort wohlgefühlt haben …?“: Ja · „Glauben sie, dass unterschiedliche Reiseziele unterschiedlich auf unser Wohlbefinden wirken können …?“: Ja, davon bin ich überzeugt. Sonst Nein.",
+   "ordner": "Reisestressoren",
+   "typ": "Workflow",
+   "wo": "Entwurf"
+  }
+ },
+ {
+  "id": "rs-wf-interesse-energetisch",
+  "data": {
+   "fehlt": false,
+   "name": "Interesse energetisches Reisen",
+   "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. „Interessieren sie sich dafür, künftig noch bewusster…“: „Ja - sehr“ → Hoch · „Vielleicht“ oder „Ich bin neugierig“ → Mittel · „Nein - ich buche rein nach Ziel und Preis“ oder keine Antwort → Kein.",
+   "ordner": "Reisestressoren",
+   "typ": "Workflow",
+   "wo": "Entwurf"
+  }
+ },
+ {
+  "id": "rs-wf-interesse-farblicht",
+  "data": {
+   "fehlt": false,
+   "name": "Interesse Farblicht",
+   "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Hoch bei „Welches dieser Themen würde sie persönlich am meisten interessieren?“: Die Wirkung von Farben, Licht oder Umgebung auf mein Wohlbefinden kennenlernen, oder bei „Welche dieser Angebote würden sie wahrscheinlich nutzen?“: Farblicht-/Entspannungsanwendungen. Sonst Kein.",
+   "ordner": "Reisestressoren",
+   "typ": "Workflow",
+   "wo": "Entwurf"
+  }
+ },
+ {
+  "id": "rs-wf-interesse-reisebalance",
+  "data": {
+   "fehlt": false,
+   "name": "Interesse ReiseBalance",
+   "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Hoch bei „Welches dieser Themen würde sie persönlich am meisten interessieren?“: Stressfreier reisen und entspannter ankommen · Im Urlaub schneller abschalten und regenerieren · Mehr Energie aus dem Urlaub mit nach Hause nehmen, oder bei „Welche dieser Angebote würden sie wahrscheinlich nutzen?“: ReiseBalance-Programm. Sonst Kein.",
+   "ordner": "Reisestressoren",
+   "typ": "Workflow",
+   "wo": "Entwurf"
+  }
+ },
+ {
+  "id": "rs-wf-interesse-reisekompass",
+  "data": {
+   "fehlt": false,
+   "name": "Interesse Reisekompass",
+   "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Hoch bei „Welche dieser Angebote würden sie wahrscheinlich nutzen?“: Kostenloser Reisekompass. Sonst Kein.",
+   "ordner": "Reisestressoren",
+   "typ": "Workflow",
+   "wo": "Entwurf"
+  }
+ },
+ {
+  "id": "rs-wf-interesse-reiseprofil",
+  "data": {
+   "fehlt": false,
+   "name": "Interesse Reiseprofil",
+   "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Hoch bei „Welches dieser Themen würde sie persönlich am meisten interessieren?“: Ein Reiseziel finden, das wirklich zu mir passt · Eine Reise die zu meiner aktuellen Lebensphase passt, bei „Welche dieser Angebote würden sie wahrscheinlich nutzen?“: Persönliches Reiseprofil, oder bei „Würden sie gerne erfahren, wie sie Reiseziele auswählen können …?“: Ja, das interessiert mich sehr · Ja, das klingt spannend. Mittel bei „Würden sie gerne erfahren, wie sie Reiseziele auswählen können …?“: Vielleicht. Sonst Kein.",
+   "ordner": "Reisestressoren",
+   "typ": "Workflow",
+   "wo": "Entwurf"
+  }
+ },
+ {
+  "id": "rs-wf-interesse-reisezielcoaching",
+  "data": {
+   "fehlt": false,
+   "name": "Interesse Reiseziel-Coaching",
+   "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Hoch bei „Welches dieser Themen würde sie persönlich am meisten interessieren?“: Ein Reiseziel finden, das wirklich zu mir passt · Eine Reise die zu meiner aktuellen Lebensphase passt, bei „Welche dieser Angebote würden sie wahrscheinlich nutzen?“: Individuelles Reiseziel-Coaching, oder bei „Würden sie gerne erfahren, wie sie Reiseziele auswählen können …?“: Ja, das interessiert mich sehr. Mittel bei „Würden sie gerne erfahren, wie sie Reiseziele auswählen können …?“: Vielleicht. Sonst Kein.",
+   "ordner": "Reisestressoren",
+   "typ": "Workflow",
+   "wo": "Entwurf"
+  }
+ },
+ {
+  "id": "rs-wf-wunsch-reisekompass",
+  "data": {
+   "fehlt": false,
+   "name": "Wunsch Reisekompass",
+   "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Ja bei „Welche dieser Angebote würden sie wahrscheinlich nutzen?“: Kostenloser Reisekompass, oder bei „Ich möchte den kostenlosen energetischen Reisekompass erhalten“: Ja. Sonst Nein.",
+   "ordner": "Reisestressoren",
+   "typ": "Workflow",
+   "wo": "Entwurf"
+  }
+ },
+ {
+  "id": "sl-alle",
+  "data": {
+   "fehlt": false,
+   "name": "alle",
+   "ordner": "Nachfassprozess",
+   "typ": "Smartlist",
+   "wo": "Opportunities"
+  }
+ },
+ {
+  "id": "sl-offen",
+  "data": {
+   "fehlt": false,
+   "name": "nur offen",
+   "ordner": "Nachfassprozess",
+   "typ": "Smartlist",
+   "wo": "Opportunities"
+  }
+ },
+ {
+  "id": "t-aktiv",
+  "data": {
+   "fehlt": false,
+   "name": "nachfass_aktiv",
+   "ordner": "Nachfassprozess",
+   "typ": "Tag",
+   "wo": ""
+  }
+ },
+ {
+  "id": "t-angebot",
+  "data": {
+   "fehlt": false,
+   "name": "angebot",
+   "ordner": "Nachfassprozess",
+   "typ": "Tag",
+   "wo": ""
+  }
+ },
+ {
+  "id": "t-nicht",
+  "data": {
+   "fehlt": false,
+   "name": "nicht gebucht",
+   "ordner": "Nachfassprozess",
+   "typ": "Tag",
+   "wo": ""
+  }
+ },
+ {
+  "id": "t-res",
+  "data": {
+   "fehlt": false,
+   "name": "reserviert",
+   "ordner": "Nachfassprozess",
+   "typ": "Tag",
+   "wo": ""
+  }
+ },
+ {
+  "id": "wf-antwort",
+  "data": {
+   "fehlt": false,
+   "name": "Nachfassprozess – Antwortauswertung",
+   "notiz": "Liest jede Antwort der KundIn auf eine NF-Mail mit ChatGPT und ordnet sie ein: nur Empfang, Inhalt, Reservierung, Absage oder unklar. Je nachdem verschiebt er die Karte, stoppt die Mails und informiert Kathrin.",
+   "ordner": "Nachfassprozess",
+   "typ": "Workflow",
+   "wo": "Benachrichtigungen an Kathrin und Eliane"
+  }
+ },
+ {
+  "id": "wf-erinnerung",
+  "data": {
+   "fehlt": false,
+   "name": "Nachfassprozess – Erinnerung",
+   "notiz": "Erinnert Kathrin einmal, wenn eine Karte 7 Tage auf „Rückfrage“ oder „Reservierungswunsch“ liegt und nicht weitergeschoben wurde.",
+   "ordner": "Nachfassprozess",
+   "typ": "Workflow",
+   "wo": "Benachrichtigung an Kathrin und Eliane"
+  }
+ },
+ {
+  "id": "wf-mails",
+  "data": {
+   "fehlt": false,
+   "name": "Nachfassprozess Mails",
+   "notiz": "Legt die Karte in der Pipeline an und schickt der KundIn bis zu drei Nachfass-Mails (NF 1 bis NF 3), nur Montag bis Freitag. Bucht die KundIn eine Angebotsbesprechung, stoppt er; reagiert sie gar nicht, setzt er die Karte am Ende auf „Reise NICHT gebucht“.",
+   "ordner": "Nachfassprozess",
+   "typ": "Workflow",
+   "wo": "Benachrichtigung „Kunde hat nicht reagiert“ an Kathrin und Eliane"
+  }
+ },
+ {
+  "id": "wf-phase",
+  "data": {
+   "fehlt": false,
+   "name": "Nachfassprozess – Phasenwechsel",
+   "notiz": "Springt an, sobald eine Karte in der Pipeline verschoben wird, egal ob von Kathrin oder automatisch. Er setzt die passenden Tags, markiert die Karte als gewonnen oder verloren und stoppt die NF-Mails.",
+   "ordner": "Nachfassprozess",
+   "typ": "Workflow",
+   "wo": ""
+  }
+ },
+ {
+  "id": "wf-storno",
+  "data": {
+   "fehlt": false,
+   "name": "Nachfassprozess – Termin storniert",
+   "notiz": "Startet, wenn ein Termin im Kalender Angebots-Besprechung storniert wird. Schiebt die Karte auf „Rückfrage / persönliche Bearbeitung“ und schickt die Benachrichtigung „Angebotsbesprechung storniert“. Danach greift die Erinnerung nach 7 Tagen. Ein Umbuchen ändert nichts an der Karte.",
+   "ordner": "Nachfassprozess",
+   "typ": "Workflow",
+   "wo": "Benachrichtigung an Kathrin und Eliane"
+  }
+ }
+]
