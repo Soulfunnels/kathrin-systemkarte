@@ -1602,7 +1602,6 @@
    "name": "Nachfassprozess – Antwortauswertung",
    "notiz": "Liest jede Antwort auf eine NF-Mail mit ChatGPT und ordnet sie ein: nur Empfang, Inhalt, Reservierung, Absage oder unklar. Je nachdem verschiebt er die Karte, stoppt die Mails und informiert Kathrin.",
    "ordner": "Nachfassprozess",
-   "testmodus": "Benachrichtigungen in allen Zweigen gehen an Kathrin und Eliane, Eliane danach rausnehmen.",
    "typ": "Workflow",
    "wo": "Benachrichtigungen an Kathrin und Eliane"
   }
@@ -1614,7 +1613,7 @@
    "name": "Nachfassprozess – Erinnerung",
    "notiz": "Erinnert Kathrin einmal, wenn eine Karte 7 Tage auf „Rückfrage“ oder „Reservierungswunsch“ liegt und nicht weitergeschoben wurde.",
    "ordner": "Nachfassprozess",
-   "testmodus": "Wartezeit steht auf 7 Minuten („7 Tage warten“). Umstellen auf 7 Tage. Benachrichtigungen gehen an Kathrin und Eliane, Eliane danach rausnehmen.",
+   "testmodus": "Wartezeit steht auf 7 Minuten („7 Tage warten“). Umstellen auf 7 Tage.",
    "typ": "Workflow",
    "wo": "Benachrichtigung an Kathrin und Eliane"
   }
@@ -1626,7 +1625,7 @@
    "name": "Nachfassprozess Mails",
    "notiz": "Legt die Karte in der Pipeline an und schickt bis zu drei Nachfass-Mails (NF 1 bis NF 3), nur Montag bis Freitag. Wird eine Angebotsbesprechung gebucht, stoppt er; kommt gar keine Reaktion, setzt er die Karte am Ende auf „Reise NICHT gebucht“.",
    "ordner": "Nachfassprozess",
-   "testmodus": "Wartezeiten stehen auf Minuten: „Wait 1d“ 1 Min., „Wait 3 days“ 3 Min., „Wait 1 day“ 1 Min., „Wait 2 days“ 2 Min. Umstellen auf 1, 3, 1 und 2 Tage. Benachrichtigung „Kunde hat NICHT REAGIERT“ geht an Kathrin und Eliane, Eliane danach rausnehmen.",
+   "testmodus": "Wartezeiten stehen auf Minuten: „Wait 1d“ 1 Min., „Wait 3 days“ 3 Min., „Wait 1 day“ 1 Min., „Wait 2 days“ 2 Min. Umstellen auf 1, 3, 1 und 2 Tage.",
    "typ": "Workflow",
    "wo": "Benachrichtigung „Kunde hat nicht reagiert“ an Kathrin und Eliane"
   }
@@ -1649,7 +1648,6 @@
    "name": "Nachfassprozess – Termin storniert",
    "notiz": "Startet, wenn ein Termin im Kalender Angebots-Besprechung storniert wird. Schiebt die Karte auf „Rückfrage / persönliche Bearbeitung“ und schickt die Benachrichtigung „Angebotsbesprechung storniert“. Danach greift die Erinnerung nach 7 Tagen. Ein Umbuchen ändert nichts an der Karte.",
    "ordner": "Nachfassprozess",
-   "testmodus": "Benachrichtigung „Angebotsbesprechung storniert“ geht an Kathrin und Eliane, Eliane danach rausnehmen.",
    "typ": "Workflow",
    "wo": "Benachrichtigung an Kathrin und Eliane"
   }
