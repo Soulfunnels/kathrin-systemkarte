@@ -923,7 +923,7 @@
   "id": "rc-t-vorquali",
   "data": {
    "fehlt": false,
-   "name": "did-vorqialifizierung",
+   "name": "did-vorqualifizierung",
    "ordner": "Reise-Check",
    "typ": "Tag"
   }
