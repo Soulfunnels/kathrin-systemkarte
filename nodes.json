@@ -334,8 +334,8 @@
   "data": {
    "fehlt": false,
    "name": "Terminbestätigung allgemein",
-   "typ": "Mailvorlage",
    "ordner": "Service-Termine",
+   "typ": "Mailvorlage",
    "wo": "Betreff: Ihre Terminbuchung wurde bestätigt"
   }
  },
@@ -344,8 +344,8 @@
   "data": {
    "fehlt": false,
    "name": "Terminerinnerung allgemein 1 Stunde",
-   "typ": "Mailvorlage",
-   "ordner": "Service-Termine"
+   "ordner": "Service-Termine",
+   "typ": "Mailvorlage"
   }
  },
  {
@@ -897,8 +897,8 @@
   "data": {
    "fehlt": false,
    "name": "Bestätigungsmail Reise-Check",
-   "typ": "Mailvorlage",
    "ordner": "Reise-Check",
+   "typ": "Mailvorlage",
    "wo": "Betreff: Ihre Reiseanfrage ist bei uns eingegangen"
   }
  },
@@ -1264,8 +1264,9 @@
   "data": {
    "fehlt": false,
    "name": "Reise-Stressoren",
-   "notiz": "Testmodus: keine Frage Pflicht, auch Name und E-Mail nicht, bis der Survey getestet ist. Slides: Vor der Reise · Während der Reise · Nach der Reise · Deine Reiseenergie · Reisen & Wohlbefinden (mit Name, E-Mail und den beiden Einwilligungen). Custom CSS zeigt die Option „Other“ als „Sonstiges“. Hinweis „(Bitte wählen Sie maximal 2 Antworten aus)“ bei „Wie fühlen sie sich meistens kurz vor dem Urlaub?“ und „Welches dieser Themen würde sie persönlich am meisten interessieren?“. Nach dem Absenden: Danke-Seite mit Kathrins Text „Danke, dass du dir Zeit genommen hast! …“ (keine Bestätigungsmail).",
+   "notiz": "Slides: Vor der Reise · Während der Reise · Nach der Reise · Deine Reiseenergie · Reisen & Wohlbefinden (mit Name, E-Mail und den beiden Einwilligungen). Custom CSS zeigt die Option „Other“ als „Sonstiges“. Hinweis „(Bitte wählen Sie maximal 2 Antworten aus)“ bei „Wie fühlen sie sich meistens kurz vor dem Urlaub?“ und „Welches dieser Themen würde sie persönlich am meisten interessieren?“. Nach dem Absenden: Danke-Seite mit Kathrins Text „Danke, dass du dir Zeit genommen hast! …“ (keine Bestätigungsmail).",
    "ordner": "Reisestressoren",
+   "testmodus": "Keine Frage ist Pflicht, auch Name und E-Mail nicht. Nach dem Test festlegen, was Pflicht wird.",
    "typ": "Survey",
    "wo": "https://link.reisebuero-eisenstein.de/widget/survey/YhvdOGOTPHKw7KVfl4MM"
   }
@@ -1409,6 +1410,7 @@
    "name": "Bedarf Farblicht",
    "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Ja, wenn bei „Was raubt ihnen unterwegs am meisten Energie?“ Lautstärke gewählt ist, sonst Nein.",
    "ordner": "Reisestressoren",
+   "testmodus": "Entwurf, noch nicht veröffentlicht und nicht getestet.",
    "typ": "Workflow",
    "wo": "Entwurf"
   }
@@ -1420,6 +1422,7 @@
    "name": "Bedarf ReiseBalance",
    "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Ja, wenn eine der ReiseBalance-Antworten aus der Matrix gewählt ist (9 Fragen, 40 Bedingungen, ODER), sonst Nein.",
    "ordner": "Reisestressoren",
+   "testmodus": "Entwurf, noch nicht veröffentlicht und nicht getestet.",
    "typ": "Workflow",
    "wo": "Entwurf"
   }
@@ -1431,6 +1434,7 @@
    "name": "Bedarf Reiseprofil",
    "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Ja bei: unsicher, ob richtiges Reiseziel · Entscheidungen treffen · Klarheit · Inspiration (Wunsch) · „Ich weiß oft gar nicht genau was ich brauche“ · Verbindung · Inspiration (Reise soll geben) · „Glauben sie, dass das richtige Reiseziel ihr Wohlbefinden beeinflussen kann?“: Ja, auf jeden Fall / Wahrscheinlich / Vielleicht · „Haben sie schon einmal erlebt, dass sie sich an einem Urlaubsort sofort wohlgefühlt haben …?“: Ja · „Glauben sie, dass unterschiedliche Reiseziele unterschiedlich auf unser Wohlbefinden wirken können …?“: Ja, davon bin ich überzeugt / Das könnte ich mir gut vorstellen. Sonst Nein.",
    "ordner": "Reisestressoren",
+   "testmodus": "Entwurf, noch nicht veröffentlicht und nicht getestet.",
    "typ": "Workflow",
    "wo": "Entwurf"
   }
@@ -1442,6 +1446,7 @@
    "name": "Bedarf Reiseziel-Coaching",
    "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Ja bei: unsicher, ob richtiges Reiseziel · Klarheit · Inspiration (Wunsch) · „Ich weiß oft gar nicht genau was ich brauche“ · Inspiration (Reise soll geben) · „Glauben sie, dass das richtige Reiseziel ihr Wohlbefinden beeinflussen kann?“: Ja, auf jeden Fall / Wahrscheinlich / Vielleicht · „Haben sie schon einmal erlebt, dass sie sich an einem Urlaubsort sofort wohlgefühlt haben …?“: Ja · „Glauben sie, dass unterschiedliche Reiseziele unterschiedlich auf unser Wohlbefinden wirken können …?“: Ja, davon bin ich überzeugt. Sonst Nein.",
    "ordner": "Reisestressoren",
+   "testmodus": "Entwurf, noch nicht veröffentlicht und nicht getestet.",
    "typ": "Workflow",
    "wo": "Entwurf"
   }
@@ -1453,6 +1458,7 @@
    "name": "Interesse energetisches Reisen",
    "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. „Interessieren sie sich dafür, künftig noch bewusster…“: „Ja - sehr“ → Hoch · „Vielleicht“ oder „Ich bin neugierig“ → Mittel · „Nein - ich buche rein nach Ziel und Preis“ oder keine Antwort → Kein.",
    "ordner": "Reisestressoren",
+   "testmodus": "Entwurf, noch nicht veröffentlicht und nicht getestet.",
    "typ": "Workflow",
    "wo": "Entwurf"
   }
@@ -1464,6 +1470,7 @@
    "name": "Interesse Farblicht",
    "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Hoch bei „Welches dieser Themen würde sie persönlich am meisten interessieren?“: Die Wirkung von Farben, Licht oder Umgebung auf mein Wohlbefinden kennenlernen, oder bei „Welche dieser Angebote würden sie wahrscheinlich nutzen?“: Farblicht-/Entspannungsanwendungen. Sonst Kein.",
    "ordner": "Reisestressoren",
+   "testmodus": "Entwurf, noch nicht veröffentlicht und nicht getestet.",
    "typ": "Workflow",
    "wo": "Entwurf"
   }
@@ -1475,6 +1482,7 @@
    "name": "Interesse ReiseBalance",
    "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Hoch bei „Welches dieser Themen würde sie persönlich am meisten interessieren?“: Stressfreier reisen und entspannter ankommen · Im Urlaub schneller abschalten und regenerieren · Mehr Energie aus dem Urlaub mit nach Hause nehmen, oder bei „Welche dieser Angebote würden sie wahrscheinlich nutzen?“: ReiseBalance-Programm. Sonst Kein.",
    "ordner": "Reisestressoren",
+   "testmodus": "Entwurf, noch nicht veröffentlicht und nicht getestet.",
    "typ": "Workflow",
    "wo": "Entwurf"
   }
@@ -1486,6 +1494,7 @@
    "name": "Interesse Reisekompass",
    "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Hoch bei „Welche dieser Angebote würden sie wahrscheinlich nutzen?“: Kostenloser Reisekompass. Sonst Kein.",
    "ordner": "Reisestressoren",
+   "testmodus": "Entwurf, noch nicht veröffentlicht und nicht getestet.",
    "typ": "Workflow",
    "wo": "Entwurf"
   }
@@ -1497,6 +1506,7 @@
    "name": "Interesse Reiseprofil",
    "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Hoch bei „Welches dieser Themen würde sie persönlich am meisten interessieren?“: Ein Reiseziel finden, das wirklich zu mir passt · Eine Reise die zu meiner aktuellen Lebensphase passt, bei „Welche dieser Angebote würden sie wahrscheinlich nutzen?“: Persönliches Reiseprofil, oder bei „Würden sie gerne erfahren, wie sie Reiseziele auswählen können …?“: Ja, das interessiert mich sehr · Ja, das klingt spannend. Mittel bei „Würden sie gerne erfahren, wie sie Reiseziele auswählen können …?“: Vielleicht. Sonst Kein.",
    "ordner": "Reisestressoren",
+   "testmodus": "Entwurf, noch nicht veröffentlicht und nicht getestet.",
    "typ": "Workflow",
    "wo": "Entwurf"
   }
@@ -1508,6 +1518,7 @@
    "name": "Interesse Reiseziel-Coaching",
    "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Hoch bei „Welches dieser Themen würde sie persönlich am meisten interessieren?“: Ein Reiseziel finden, das wirklich zu mir passt · Eine Reise die zu meiner aktuellen Lebensphase passt, bei „Welche dieser Angebote würden sie wahrscheinlich nutzen?“: Individuelles Reiseziel-Coaching, oder bei „Würden sie gerne erfahren, wie sie Reiseziele auswählen können …?“: Ja, das interessiert mich sehr. Mittel bei „Würden sie gerne erfahren, wie sie Reiseziele auswählen können …?“: Vielleicht. Sonst Kein.",
    "ordner": "Reisestressoren",
+   "testmodus": "Entwurf, noch nicht veröffentlicht und nicht getestet.",
    "typ": "Workflow",
    "wo": "Entwurf"
   }
@@ -1519,6 +1530,7 @@
    "name": "Wunsch Reisekompass",
    "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Ja bei „Welche dieser Angebote würden sie wahrscheinlich nutzen?“: Kostenloser Reisekompass, oder bei „Ich möchte den kostenlosen energetischen Reisekompass erhalten“: Ja. Sonst Nein.",
    "ordner": "Reisestressoren",
+   "testmodus": "Entwurf, noch nicht veröffentlicht und nicht getestet.",
    "typ": "Workflow",
    "wo": "Entwurf"
   }
@@ -1590,6 +1602,7 @@
    "name": "Nachfassprozess – Antwortauswertung",
    "notiz": "Liest jede Antwort der KundIn auf eine NF-Mail mit ChatGPT und ordnet sie ein: nur Empfang, Inhalt, Reservierung, Absage oder unklar. Je nachdem verschiebt er die Karte, stoppt die Mails und informiert Kathrin.",
    "ordner": "Nachfassprozess",
+   "testmodus": "Benachrichtigungen in allen Zweigen gehen an Kathrin und Eliane, Eliane danach rausnehmen.",
    "typ": "Workflow",
    "wo": "Benachrichtigungen an Kathrin und Eliane"
   }
@@ -1601,6 +1614,7 @@
    "name": "Nachfassprozess – Erinnerung",
    "notiz": "Erinnert Kathrin einmal, wenn eine Karte 7 Tage auf „Rückfrage“ oder „Reservierungswunsch“ liegt und nicht weitergeschoben wurde.",
    "ordner": "Nachfassprozess",
+   "testmodus": "Wartezeit steht auf 7 Minuten („7 Tage warten“). Umstellen auf 7 Tage. Benachrichtigungen gehen an Kathrin und Eliane, Eliane danach rausnehmen.",
    "typ": "Workflow",
    "wo": "Benachrichtigung an Kathrin und Eliane"
   }
@@ -1612,6 +1626,7 @@
    "name": "Nachfassprozess Mails",
    "notiz": "Legt die Karte in der Pipeline an und schickt der KundIn bis zu drei Nachfass-Mails (NF 1 bis NF 3), nur Montag bis Freitag. Bucht die KundIn eine Angebotsbesprechung, stoppt er; reagiert sie gar nicht, setzt er die Karte am Ende auf „Reise NICHT gebucht“.",
    "ordner": "Nachfassprozess",
+   "testmodus": "Wartezeiten stehen auf Minuten: „Wait 1d“ 1 Min., „Wait 3 days“ 3 Min., „Wait 1 day“ 1 Min., „Wait 2 days“ 2 Min. Umstellen auf 1, 3, 1 und 2 Tage. Benachrichtigung „Kunde hat NICHT REAGIERT“ geht an Kathrin und Eliane, Eliane danach rausnehmen.",
    "typ": "Workflow",
    "wo": "Benachrichtigung „Kunde hat nicht reagiert“ an Kathrin und Eliane"
   }
@@ -1634,6 +1649,7 @@
    "name": "Nachfassprozess – Termin storniert",
    "notiz": "Startet, wenn ein Termin im Kalender Angebots-Besprechung storniert wird. Schiebt die Karte auf „Rückfrage / persönliche Bearbeitung“ und schickt die Benachrichtigung „Angebotsbesprechung storniert“. Danach greift die Erinnerung nach 7 Tagen. Ein Umbuchen ändert nichts an der Karte.",
    "ordner": "Nachfassprozess",
+   "testmodus": "Benachrichtigung „Angebotsbesprechung storniert“ geht an Kathrin und Eliane, Eliane danach rausnehmen.",
    "typ": "Workflow",
    "wo": "Benachrichtigung an Kathrin und Eliane"
   }

@@ -100,6 +100,9 @@ button.ghost:hover{color:var(--ink)}
 .item .pz{font-size:11px;color:var(--faint);flex:none}
 .item.fehlt{outline:1.5px dashed var(--line-strong);outline-offset:-4px;color:var(--muted)}
 .item.fehlt .dot{background:transparent!important;border:1.5px dashed var(--faint)}
+.test-tag{font-size:10.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:2px 7px;border-radius:5px;background:#f5c26b;color:#3a2a00;margin-left:6px}
+.testbox{margin:12px 0;padding:10px 12px;border-radius:8px;background:rgba(245,194,107,.15);border:1.5px solid #f5c26b;font-size:14px;line-height:1.5}
+.testbox b{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
 .fehlt-tag{font-size:10.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:2px 7px;border-radius:5px;border:1.5px dashed var(--faint);color:var(--muted);margin-left:6px}
 .pr-tag{font-size:10.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:2px 7px;border-radius:5px;margin-left:6px}
 .pr-tag.no{color:var(--warn);background:var(--warn-bg)}
@@ -180,7 +183,7 @@ details.ampel summary{cursor:pointer;font-size:11.5px;letter-spacing:.08em;text-
 const TYPEN = ["Seite","Survey","Fragen","Survey-Regel","Danke-Nachricht","Formular","Workflow","Mailvorlage","Trigger-Link","Kalender","Pipeline","Smartlist","Tag","Custom Field","Custom Value"];
 const KEY = {"Seite":"seite","Survey":"formular","Fragen":"seite","Survey-Regel":"tl","Danke-Nachricht":"seite","Formular":"formular","Workflow":"workflow","Mailvorlage":"mail","Trigger-Link":"tl","Kalender":"kalender","Tag":"tag","Pipeline":"pipeline","Smartlist":"pipeline","Custom Field":"feld","Custom Value":"feld"};
 const tk = t => KEY[t] || "feld";
-let DB=null, nodes=new Map(), edges=new Map(), fragen=new Map(), sel=null, selQ=null, view="b", filter="", typFilter=null, pzFilter=null, fehltFilter=false, ready=false, readyF=false, pendingQ=null;
+let DB=null, nodes=new Map(), edges=new Map(), fragen=new Map(), sel=null, selQ=null, view="b", filter="", typFilter=null, pzFilter=null, fehltFilter=false, testFilter=false, ready=false, readyF=false, pendingQ=null;
 const el = (t,c,x)=>{const n=document.createElement(t); if(c)n.className=c; if(x!=null)n.textContent=x; return n;};
 const lbl = n=> n.typ==="Custom Field" && n.key ? n.key : n.name;
 const byName = (a,b)=> lbl(a).localeCompare(lbl(b),"de");
@@ -223,9 +226,12 @@ function chipsRender(){
   fb.setAttribute("aria-pressed", String(fehltFilter));
   fb.onclick=()=>{fehltFilter=!fehltFilter; render();};
   c.append(fb);
+  if([...nodes.values()].some(n=>n.testmodus)){ const tb=el("button","chip","Testmodus"); tb.type="button";
+    tb.setAttribute("aria-pressed", String(testFilter)); tb.onclick=()=>{testFilter=!testFilter; render();}; c.append(tb); }
 }
 function matches(n){
   if(fehltFilter && !n.fehlt) return false;
+  if(testFilter && !n.testmodus) return false;
   if(typFilter && n.typ!==typFilter) return false;
   if(pzFilter && (n.ordner||"ohne Prozess")!==pzFilter) return false;
   if(!filter) return true;
@@ -250,6 +256,7 @@ function renderB(){
       b.setAttribute("aria-current", String(sel===n.id));
       const d=el("span","dot"); d.style.background="var(--t-"+tk(n.typ)+")";
       b.append(d, el("span","nm",lbl(n)));
+      if(n.testmodus) b.append(el("span","test-tag","Test"));
       if(!pzFilter && n.ordner) b.append(el("span","pz",n.ordner));
       b.onclick=()=>{sel = sel===n.id ? null : n.id; render(); detail(); if(sel) scrollDetail();};
       list.append(b);
@@ -303,7 +310,9 @@ function detailB(){
   d.append(badge);
   if(n.ordner) d.append(el("span","pzbadge",n.ordner));
   if(n.fehlt) d.append(el("span","fehlt-tag","Fehlt noch"));
+  if(n.testmodus) d.append(el("span","test-tag","Testmodus"));
   d.append(el("h2",null,lbl(n)));
+  if(n.testmodus){ const tb=el("div","testbox"); tb.append(el("b",null,"Testmodus, vor dem Echtbetrieb umstellen"), document.createTextNode(n.testmodus)); d.append(tb); }
   if(lbl(n)!==n.name) d.append(el("div","qname",n.name));
   if(n.wo){
     if(/^https?:\/\//.test(n.wo)){ const a=el("a","wo",n.wo); a.href=n.wo; a.target="_blank"; a.rel="noopener"; a.style.display="block"; d.append(a); }
