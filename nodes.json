@@ -1264,7 +1264,7 @@
   "data": {
    "fehlt": false,
    "name": "Reise-Stressoren",
-   "notiz": "Slides: Vor der Reise · Während der Reise · Nach der Reise · Deine Reiseenergie · Reisen & Wohlbefinden (mit Name, E-Mail und den beiden Einwilligungen). Custom CSS zeigt die Option „Other“ als „Sonstiges“. Hinweis „(Bitte wählen Sie maximal 2 Antworten aus)“ bei „Wie fühlen sie sich meistens kurz vor dem Urlaub?“ und „Welches dieser Themen würde sie persönlich am meisten interessieren?“. Nach dem Absenden: Danke-Seite mit Kathrins Text „Danke, dass du dir Zeit genommen hast! …“ (keine Bestätigungsmail).",
+   "notiz": "Testmodus: keine Frage Pflicht, auch Name und E-Mail nicht, bis der Survey getestet ist. Slides: Vor der Reise · Während der Reise · Nach der Reise · Deine Reiseenergie · Reisen & Wohlbefinden (mit Name, E-Mail und den beiden Einwilligungen). Custom CSS zeigt die Option „Other“ als „Sonstiges“. Hinweis „(Bitte wählen Sie maximal 2 Antworten aus)“ bei „Wie fühlen sie sich meistens kurz vor dem Urlaub?“ und „Welches dieser Themen würde sie persönlich am meisten interessieren?“. Nach dem Absenden: Danke-Seite mit Kathrins Text „Danke, dass du dir Zeit genommen hast! …“ (keine Bestätigungsmail).",
    "ordner": "Reisestressoren",
    "typ": "Survey",
    "wo": "https://link.reisebuero-eisenstein.de/widget/survey/YhvdOGOTPHKw7KVfl4MM"
