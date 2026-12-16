@@ -600,6 +600,22 @@
   }
  },
  {
+  "id": "e-tg-m-best",
+  "data": {
+   "ausloeser": "direkt nach der Buchung",
+   "from": "wf-termin-gebucht",
+   "to": "m-termin-bestaetigung"
+  }
+ },
+ {
+  "id": "e-tg-m-erin",
+  "data": {
+   "ausloeser": "1 Stunde vor dem Termin",
+   "from": "wf-termin-gebucht",
+   "to": "m-termin-erinnerung"
+  }
+ },
+ {
   "id": "e-tg-service",
   "data": {
    "ausloeser": "Termin gebucht",

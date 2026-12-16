@@ -330,6 +330,25 @@
   }
  },
  {
+  "id": "m-termin-bestaetigung",
+  "data": {
+   "fehlt": false,
+   "name": "Terminbestätigung allgemein",
+   "typ": "Mailvorlage",
+   "ordner": "Service-Termine",
+   "wo": "Betreff: Ihre Terminbuchung wurde bestätigt"
+  }
+ },
+ {
+  "id": "m-termin-erinnerung",
+  "data": {
+   "fehlt": false,
+   "name": "Terminerinnerung allgemein 1 Stunde",
+   "typ": "Mailvorlage",
+   "ordner": "Service-Termine"
+  }
+ },
+ {
   "id": "m1",
   "data": {
    "fehlt": false,
