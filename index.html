@@ -195,7 +195,9 @@ const scrollDetail = ()=>{ if(window.matchMedia("(max-width:820px)").matches) sc
 
 function surveyOf(q){ return q.survey || "rc-survey"; }
 function fragenNodeFor(sid){ return [...nodes.values()].find(x=>x.typ==="Fragen" && x.survey===sid); }
-function goNode(id){ view="b"; sel=id; render(); detail(); scrollDetail();
+function goNode(id){ view="b";
+  const tn=nodes.get(id); if(tn && !matches(tn)){ pzFilter=null; typFilter=null; fehltFilter=false; testFilter=false; filter=""; const qi=document.getElementById("q"); if(qi) qi.value=""; }
+  sel=id; render(); detail(); scrollDetail();
   if(pendingQ){ const e=document.getElementById("q-"+pendingQ); pendingQ=null;
     if(e){ scrollToEl(e); e.classList.remove("flash"); void e.offsetWidth; e.classList.add("flash"); } } }
 function goQ(id){ const q=fragen.get(id); const fn=q && fragenNodeFor(surveyOf(q)); if(!fn) return; pendingQ=id; goNode(fn.id); }
@@ -315,8 +317,12 @@ function detailB(){
   if(n.testmodus){ const tb=el("div","testbox"); tb.append(el("b",null,"Testmodus, vor dem Echtbetrieb umstellen"), document.createTextNode(n.testmodus)); d.append(tb); }
   if(lbl(n)!==n.name) d.append(el("div","qname",n.name));
   if(n.wo){
-    if(/^https?:\/\//.test(n.wo)){ const a=el("a","wo",n.wo); a.href=n.wo; a.target="_blank"; a.rel="noopener"; a.style.display="block"; d.append(a); }
-    else d.append(el("div","wo",n.wo));
+    const w=el("div","wo");
+    n.wo.split(/(https?:\/\/[^\s]+)/).forEach(part=>{
+      if(/^https?:\/\//.test(part)){ const a=el("a",null,part); a.href=part; a.target="_blank"; a.rel="noopener"; w.append(a); }
+      else if(part) w.append(document.createTextNode(part));
+    });
+    d.append(w);
   }
   if(n.notiz) d.append(el("div","notiz",n.notiz));
   if(n.typ==="Custom Field" && n.key){
@@ -463,6 +469,7 @@ function detailF(){
 }
 document.addEventListener("click", e=>{
   if(view!=="b" || !sel) return;
+  if(!e.target.isConnected) return;
   if(e.target.closest("#detailPanel,.item,#addBtn")) return;
   sel=null; render(); detail();
 });

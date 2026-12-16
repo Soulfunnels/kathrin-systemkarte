@@ -536,11 +536,43 @@
   }
  },
  {
+  "id": "e-rs-wf-interesse-farblicht-feld",
+  "data": {
+   "ausloeser": "setzt Hoch / Kein",
+   "from": "rs-wf-interesse-farblicht",
+   "to": "rs-wert-interesse-farblicht"
+  }
+ },
+ {
+  "id": "e-rs-wf-interesse-reisebalance-feld",
+  "data": {
+   "ausloeser": "setzt Hoch / Kein",
+   "from": "rs-wf-interesse-reisebalance",
+   "to": "rs-wert-interesse-reisebalance"
+  }
+ },
+ {
   "id": "e-rs-wf-interesse-reisekompass-feld",
   "data": {
-   "ausloeser": "setzt Hoch / Mittel / Kein",
+   "ausloeser": "setzt Hoch / Kein",
    "from": "rs-wf-interesse-reisekompass",
    "to": "rs-wert-interesse-reisekompass"
+  }
+ },
+ {
+  "id": "e-rs-wf-interesse-reiseprofil-feld",
+  "data": {
+   "ausloeser": "setzt Hoch / Mittel / Kein",
+   "from": "rs-wf-interesse-reiseprofil",
+   "to": "rs-wert-interesse-reiseprofil"
+  }
+ },
+ {
+  "id": "e-rs-wf-interesse-reisezielcoaching-feld",
+  "data": {
+   "ausloeser": "setzt Hoch / Mittel / Kein",
+   "from": "rs-wf-interesse-reisezielcoaching",
+   "to": "rs-wert-interesse-reisezielcoaching"
   }
  },
  {
@@ -834,7 +866,7 @@
  {
   "id": "rc-e-survey-danke",
   "data": {
-   "ausloeser": "Neukunden nach dem Absenden",
+   "ausloeser": "nach dem Absenden",
    "from": "rc-survey",
    "to": "rc-danke"
   }

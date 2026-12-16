@@ -26,7 +26,7 @@
   "data": {
    "fehlt": false,
    "name": "Nachfassprozess starten",
-   "notiz": "Kathrin füllt dieses Formular aus, direkt nachdem sie ein Reiseangebot verschickt hat. Damit startet der Nachfassprozess für diese KundIn.",
+   "notiz": "Kathrin füllt dieses Formular aus, direkt nachdem sie ein Reiseangebot verschickt hat. Damit startet der Nachfassprozess für diesen Kontakt.",
    "ordner": "Nachfassprozess",
    "typ": "Formular",
    "wo": "https://link.reisebuero-eisenstein.de/widget/form/I8BYT0lNpXo3hgQJMiHe"
@@ -235,7 +235,7 @@
   "data": {
    "fehlt": false,
    "name": "Kundenstimme bitte prüfen",
-   "notiz": "Interne Mail, wenn der Kunde der Kundenstimme zustimmt, das Feedback aber GELB oder ROT ist (Kundenstimme-Potenzial MANUELL PRÜFEN). Enthält Name, E-Mail, Reiseziel, Feedbackstatus, die Einschätzung der KI und alle fünf Freitext-Antworten mit Fragetext.",
+   "notiz": "Interne Mail, wenn die Person der Kundenstimme zustimmt, das Feedback aber GELB oder ROT ist (Kundenstimme-Potenzial MANUELL PRÜFEN). Enthält Name, E-Mail, Reiseziel, Feedbackstatus, die Einschätzung der KI und alle fünf Freitext-Antworten mit Fragetext.",
    "ordner": "Reise-Feedback",
    "typ": "Benachrichtigung",
    "wo": "im Workflow „Reise-Feedback – Auswertung“, Zweig MANUELL PRÜFEN, Schritt „Email an Kathrin: Kundenstimme prüfen“ · an Kathrin und Eliane"
@@ -312,7 +312,7 @@
   "data": {
    "fehlt": false,
    "name": "Angebots-Besprechung",
-   "notiz": "Kalender für die Besprechung nach dem Angebot, die KundIn wählt Zoom, vor Ort oder Anruf. Der Link steht in NF 1 und NF 2, eine Buchung stoppt die Nachfass-Mails.",
+   "notiz": "Kalender für die Besprechung nach dem Angebot, wählbar sind Zoom, vor Ort oder Anruf. Der Link steht in NF 1 und NF 2, eine Buchung stoppt die Nachfass-Mails.",
    "ordner": "Nachfassprozess",
    "typ": "Kalender",
    "wo": "https://link.reisebuero-eisenstein.de/widget/booking/Xaouaa3ykfuATk9D4uN0"
@@ -909,7 +909,7 @@
    "name": "Vorqualifizierung",
    "ordner": "Reise-Check",
    "typ": "Survey",
-   "wo": "https://link.reisebuero-eisenstein.de/widget/survey/PWs7DwcsPQ2jpof5MNk4"
+   "wo": "https://link.reisebuero-eisenstein.de/widget/survey/PWs7DwcsPQ2jpof5MNk4 · Kurzlink: https://go.reisebuero-eisenstein.de/reise-check"
   }
  },
  {
@@ -1600,7 +1600,7 @@
   "data": {
    "fehlt": false,
    "name": "Nachfassprozess – Antwortauswertung",
-   "notiz": "Liest jede Antwort der KundIn auf eine NF-Mail mit ChatGPT und ordnet sie ein: nur Empfang, Inhalt, Reservierung, Absage oder unklar. Je nachdem verschiebt er die Karte, stoppt die Mails und informiert Kathrin.",
+   "notiz": "Liest jede Antwort auf eine NF-Mail mit ChatGPT und ordnet sie ein: nur Empfang, Inhalt, Reservierung, Absage oder unklar. Je nachdem verschiebt er die Karte, stoppt die Mails und informiert Kathrin.",
    "ordner": "Nachfassprozess",
    "testmodus": "Benachrichtigungen in allen Zweigen gehen an Kathrin und Eliane, Eliane danach rausnehmen.",
    "typ": "Workflow",
@@ -1624,7 +1624,7 @@
   "data": {
    "fehlt": false,
    "name": "Nachfassprozess Mails",
-   "notiz": "Legt die Karte in der Pipeline an und schickt der KundIn bis zu drei Nachfass-Mails (NF 1 bis NF 3), nur Montag bis Freitag. Bucht die KundIn eine Angebotsbesprechung, stoppt er; reagiert sie gar nicht, setzt er die Karte am Ende auf „Reise NICHT gebucht“.",
+   "notiz": "Legt die Karte in der Pipeline an und schickt bis zu drei Nachfass-Mails (NF 1 bis NF 3), nur Montag bis Freitag. Wird eine Angebotsbesprechung gebucht, stoppt er; kommt gar keine Reaktion, setzt er die Karte am Ende auf „Reise NICHT gebucht“.",
    "ordner": "Nachfassprozess",
    "testmodus": "Wartezeiten stehen auf Minuten: „Wait 1d“ 1 Min., „Wait 3 days“ 3 Min., „Wait 1 day“ 1 Min., „Wait 2 days“ 2 Min. Umstellen auf 1, 3, 1 und 2 Tage. Benachrichtigung „Kunde hat NICHT REAGIERT“ geht an Kathrin und Eliane, Eliane danach rausnehmen.",
    "typ": "Workflow",
