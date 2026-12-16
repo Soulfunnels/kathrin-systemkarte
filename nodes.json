@@ -884,6 +884,51 @@
   }
  },
  {
+  "id": "rc-t-gelb",
+  "data": {
+   "fehlt": false,
+   "name": "🟡 gelb",
+   "ordner": "Reise-Check",
+   "typ": "Tag"
+  }
+ },
+ {
+  "id": "rc-t-gruen",
+  "data": {
+   "fehlt": false,
+   "name": "🟢 grün",
+   "ordner": "Reise-Check",
+   "typ": "Tag"
+  }
+ },
+ {
+  "id": "rc-t-orange",
+  "data": {
+   "fehlt": false,
+   "name": "orange 🟠",
+   "ordner": "Reise-Check",
+   "typ": "Tag"
+  }
+ },
+ {
+  "id": "rc-t-rot",
+  "data": {
+   "fehlt": false,
+   "name": "🔴 rot",
+   "ordner": "Reise-Check",
+   "typ": "Tag"
+  }
+ },
+ {
+  "id": "rc-t-vorquali",
+  "data": {
+   "fehlt": false,
+   "name": "did-vorqialifizierung",
+   "ordner": "Reise-Check",
+   "typ": "Tag"
+  }
+ },
+ {
   "id": "rc-wf-ampel",
   "data": {
    "fehlt": false,
@@ -1562,6 +1607,17 @@
    "ordner": "Nachfassprozess",
    "typ": "Workflow",
    "wo": "Benachrichtigung an Kathrin und Eliane"
+  }
+ },
+ {
+  "id": "wf-termin-gebucht",
+  "data": {
+   "fehlt": false,
+   "name": "Termin gebucht und Erinnerung",
+   "notiz": "Schritte: Bestätigungs-E-Mail „Ihre Terminbuchung wurde bestätigt“ an die Person · Benachrichtigung an Kathrin · warten bis 1 Stunde vor dem Termin · Erinnerungs-E-Mail · warten bis 15 Minuten vor dem Termin · Erinnerung an Kathrin.",
+   "ordner": "Service-Termine",
+   "typ": "Workflow",
+   "wo": "veröffentlicht · Trigger Appointment Status: Event type Normal, Status confirmed, kein Kalender-Filter (alle Kalender)"
   }
  }
 ]

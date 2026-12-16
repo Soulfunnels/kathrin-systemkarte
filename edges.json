@@ -1,5 +1,45 @@
 [
  {
+  "id": "e-amp-bestaetigung",
+  "data": {
+   "ausloeser": "Add to Workflow, in jedem Zweig nach dem Tag",
+   "from": "rc-wf-ampel",
+   "to": "rc-wf-bestaetigung"
+  }
+ },
+ {
+  "id": "e-amp-t-gelb",
+  "data": {
+   "ausloeser": "bei Ampel Gelb",
+   "from": "rc-wf-ampel",
+   "to": "rc-t-gelb"
+  }
+ },
+ {
+  "id": "e-amp-t-gruen",
+  "data": {
+   "ausloeser": "bei Ampel Grün",
+   "from": "rc-wf-ampel",
+   "to": "rc-t-gruen"
+  }
+ },
+ {
+  "id": "e-amp-t-orange",
+  "data": {
+   "ausloeser": "bei Ampel Orange",
+   "from": "rc-wf-ampel",
+   "to": "rc-t-orange"
+  }
+ },
+ {
+  "id": "e-amp-t-rot",
+  "data": {
+   "ausloeser": "bei Ampel Rot",
+   "from": "rc-wf-ampel",
+   "to": "rc-t-rot"
+  }
+ },
+ {
   "id": "e-angebotsurl-m1",
   "data": {
    "ausloeser": "Link „Ihr Reiseangebot ansehen“",
@@ -21,6 +61,14 @@
    "ausloeser": "Link „Ihr Reiseangebot ansehen“",
    "from": "cf-angebotsurl",
    "to": "m3"
+  }
+ },
+ {
+  "id": "e-best-t-vorquali",
+  "data": {
+   "ausloeser": "Add Tag, letzter Schritt",
+   "from": "rc-wf-bestaetigung",
+   "to": "rc-t-vorquali"
   }
  },
  {
@@ -528,6 +576,38 @@
   }
  },
  {
+  "id": "e-tg-ab",
+  "data": {
+   "ausloeser": "Termin gebucht",
+   "from": "k-ab",
+   "to": "wf-termin-gebucht"
+  }
+ },
+ {
+  "id": "e-tg-beratung",
+  "data": {
+   "ausloeser": "Termin gebucht",
+   "from": "rc-k-beratung",
+   "to": "wf-termin-gebucht"
+  }
+ },
+ {
+  "id": "e-tg-klarheit",
+  "data": {
+   "ausloeser": "Termin gebucht",
+   "from": "rc-k-klarheit",
+   "to": "wf-termin-gebucht"
+  }
+ },
+ {
+  "id": "e-tg-service",
+  "data": {
+   "ausloeser": "Termin gebucht",
+   "from": "k-service",
+   "to": "wf-termin-gebucht"
+  }
+ },
+ {
   "id": "e1",
   "data": {
    "ausloeser": "Formular abgeschickt",
@@ -725,14 +805,6 @@
    "ausloeser": "Termin gebucht: Goal, Kette stoppt",
    "from": "k-ab",
    "to": "wf-mails"
-  }
- },
- {
-  "id": "rc-e-disq-kal",
-  "data": {
-   "ausloeser": "Redirect to URL",
-   "from": "rc-disq",
-   "to": "rc-k-beratung"
   }
  },
  {
