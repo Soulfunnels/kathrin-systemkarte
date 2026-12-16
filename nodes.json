@@ -1,5 +1,16 @@
 [
  {
+  "id": "cf-angebotsurl",
+  "data": {
+   "fehlt": false,
+   "key": "angebotsurl",
+   "name": "Angebots-URL",
+   "ordner": "Nachfassprozess",
+   "typ": "Custom Field",
+   "wo": "{{contact.angebotsurl}} · Ordner „Reise-Angebote | Nachfrage-Automation“ · Single line · im Formular „Nachfassprozess starten“ Pflicht"
+  }
+ },
+ {
   "id": "cf-reiseziel",
   "data": {
    "fehlt": false,

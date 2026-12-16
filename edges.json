@@ -1,5 +1,29 @@
 [
  {
+  "id": "e-angebotsurl-m1",
+  "data": {
+   "ausloeser": "Link „Ihr Reiseangebot ansehen“",
+   "from": "cf-angebotsurl",
+   "to": "m1"
+  }
+ },
+ {
+  "id": "e-angebotsurl-m2",
+  "data": {
+   "ausloeser": "Link „Ihr Reiseangebot ansehen“",
+   "from": "cf-angebotsurl",
+   "to": "m2"
+  }
+ },
+ {
+  "id": "e-angebotsurl-m3",
+  "data": {
+   "ausloeser": "Link „Ihr Reiseangebot ansehen“",
+   "from": "cf-angebotsurl",
+   "to": "m3"
+  }
+ },
+ {
   "id": "e-fb-survey-buchungsnummer",
   "data": {
    "ausloeser": "speichert die Antwort",
@@ -189,6 +213,14 @@
    "ausloeser": "Zweig Unklar (#UNKLAR#)",
    "from": "fb-wf-auswertung",
    "to": "fb-task-pruefen"
+  }
+ },
+ {
+  "id": "e-fstart-angebotsurl",
+  "data": {
+   "ausloeser": "Formularfeld füllt es",
+   "from": "f-start",
+   "to": "cf-angebotsurl"
   }
  },
  {
