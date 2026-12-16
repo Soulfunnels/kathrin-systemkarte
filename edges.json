@@ -64,6 +64,14 @@
   }
  },
  {
+  "id": "e-best-m",
+  "data": {
+   "ausloeser": "Schritt „Bestätigung an den Kunden“",
+   "from": "rc-wf-bestaetigung",
+   "to": "rc-m-bestaetigung"
+  }
+ },
+ {
   "id": "e-best-t-vorquali",
   "data": {
    "ausloeser": "Add Tag, letzter Schritt",

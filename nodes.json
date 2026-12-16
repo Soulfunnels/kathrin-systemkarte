@@ -893,6 +893,16 @@
   }
  },
  {
+  "id": "rc-m-bestaetigung",
+  "data": {
+   "fehlt": false,
+   "name": "Bestätigungsmail Reise-Check",
+   "typ": "Mailvorlage",
+   "ordner": "Reise-Check",
+   "wo": "Betreff: Ihre Reiseanfrage ist bei uns eingegangen"
+  }
+ },
+ {
   "id": "rc-survey",
   "data": {
    "fehlt": false,
