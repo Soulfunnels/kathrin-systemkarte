@@ -1421,9 +1421,9 @@
    "name": "Bedarf Farblicht",
    "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Ja, wenn bei „Was raubt ihnen unterwegs am meisten Energie?“ Lautstärke gewählt ist, sonst Nein.",
    "ordner": "Reisestressoren",
-   "testmodus": "Entwurf, noch nicht veröffentlicht und nicht getestet.",
+   "testmodus": "Noch nicht getestet.",
    "typ": "Workflow",
-   "wo": "Entwurf"
+   "wo": "veröffentlicht (23.12.2026)"
   }
  },
  {
@@ -1433,9 +1433,9 @@
    "name": "Bedarf ReiseBalance",
    "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Ja, wenn eine der ReiseBalance-Antworten aus der Matrix gewählt ist (9 Fragen, 40 Bedingungen, ODER), sonst Nein.",
    "ordner": "Reisestressoren",
-   "testmodus": "Entwurf, noch nicht veröffentlicht und nicht getestet.",
+   "testmodus": "Noch nicht getestet.",
    "typ": "Workflow",
-   "wo": "Entwurf"
+   "wo": "veröffentlicht (23.12.2026)"
   }
  },
  {
@@ -1445,9 +1445,9 @@
    "name": "Bedarf Reiseprofil",
    "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Ja bei: unsicher, ob richtiges Reiseziel · Entscheidungen treffen · Klarheit · Inspiration (Wunsch) · „Ich weiß oft gar nicht genau was ich brauche“ · Verbindung · Inspiration (Reise soll geben) · „Glauben sie, dass das richtige Reiseziel ihr Wohlbefinden beeinflussen kann?“: Ja, auf jeden Fall / Wahrscheinlich / Vielleicht · „Haben sie schon einmal erlebt, dass sie sich an einem Urlaubsort sofort wohlgefühlt haben …?“: Ja · „Glauben sie, dass unterschiedliche Reiseziele unterschiedlich auf unser Wohlbefinden wirken können …?“: Ja, davon bin ich überzeugt / Das könnte ich mir gut vorstellen. Sonst Nein.",
    "ordner": "Reisestressoren",
-   "testmodus": "Entwurf, noch nicht veröffentlicht und nicht getestet.",
+   "testmodus": "Noch nicht getestet.",
    "typ": "Workflow",
-   "wo": "Entwurf"
+   "wo": "veröffentlicht (23.12.2026)"
   }
  },
  {
@@ -1457,9 +1457,9 @@
    "name": "Bedarf Reiseziel-Coaching",
    "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Ja bei: unsicher, ob richtiges Reiseziel · Klarheit · Inspiration (Wunsch) · „Ich weiß oft gar nicht genau was ich brauche“ · Inspiration (Reise soll geben) · „Glauben sie, dass das richtige Reiseziel ihr Wohlbefinden beeinflussen kann?“: Ja, auf jeden Fall / Wahrscheinlich / Vielleicht · „Haben sie schon einmal erlebt, dass sie sich an einem Urlaubsort sofort wohlgefühlt haben …?“: Ja · „Glauben sie, dass unterschiedliche Reiseziele unterschiedlich auf unser Wohlbefinden wirken können …?“: Ja, davon bin ich überzeugt. Sonst Nein.",
    "ordner": "Reisestressoren",
-   "testmodus": "Entwurf, noch nicht veröffentlicht und nicht getestet.",
+   "testmodus": "Noch nicht getestet.",
    "typ": "Workflow",
-   "wo": "Entwurf"
+   "wo": "veröffentlicht (23.12.2026)"
   }
  },
  {
@@ -1469,8 +1469,9 @@
    "ordner": "Reisestressoren",
    "name": "Reisestressoren – Benachrichtigung",
    "typ": "Workflow",
-   "wo": "Trigger Survey Submitted (Reise-Stressoren) · Wait 2 Min. · Internal Notification",
-   "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Wartet 2 Minuten, bis die anderen Workflows die Auswertungsfelder gefüllt haben, und schickt dann die interne Benachrichtigung."
+   "wo": "veröffentlicht (23.12.2026) · Trigger Survey Submitted (Reise-Stressoren) · Wait 2 Min. · Internal Notification",
+   "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Wartet 2 Minuten, bis die anderen Workflows die Auswertungsfelder gefüllt haben, und schickt dann die interne Benachrichtigung.",
+   "testmodus": "Noch nicht getestet."
   }
  },
  {
@@ -1480,9 +1481,9 @@
    "name": "Interesse energetisches Reisen",
    "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. „Interessieren sie sich dafür, künftig noch bewusster…“: „Ja - sehr“ → Hoch · „Vielleicht“ oder „Ich bin neugierig“ → Mittel · „Nein - ich buche rein nach Ziel und Preis“ oder keine Antwort → Kein.",
    "ordner": "Reisestressoren",
-   "testmodus": "Entwurf, noch nicht veröffentlicht und nicht getestet.",
+   "testmodus": "Noch nicht getestet.",
    "typ": "Workflow",
-   "wo": "Entwurf"
+   "wo": "veröffentlicht (23.12.2026)"
   }
  },
  {
@@ -1492,9 +1493,9 @@
    "name": "Interesse Farblicht",
    "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Hoch bei „Welches dieser Themen würde sie persönlich am meisten interessieren?“: Die Wirkung von Farben, Licht oder Umgebung auf mein Wohlbefinden kennenlernen, oder bei „Welche dieser Angebote würden sie wahrscheinlich nutzen?“: Farblicht-/Entspannungsanwendungen. Sonst Kein.",
    "ordner": "Reisestressoren",
-   "testmodus": "Entwurf, noch nicht veröffentlicht und nicht getestet.",
+   "testmodus": "Noch nicht getestet.",
    "typ": "Workflow",
-   "wo": "Entwurf"
+   "wo": "veröffentlicht (23.12.2026)"
   }
  },
  {
@@ -1504,9 +1505,9 @@
    "name": "Interesse ReiseBalance",
    "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Hoch bei „Welches dieser Themen würde sie persönlich am meisten interessieren?“: Stressfreier reisen und entspannter ankommen · Im Urlaub schneller abschalten und regenerieren · Mehr Energie aus dem Urlaub mit nach Hause nehmen, oder bei „Welche dieser Angebote würden sie wahrscheinlich nutzen?“: ReiseBalance-Programm. Sonst Kein.",
    "ordner": "Reisestressoren",
-   "testmodus": "Entwurf, noch nicht veröffentlicht und nicht getestet.",
+   "testmodus": "Noch nicht getestet.",
    "typ": "Workflow",
-   "wo": "Entwurf"
+   "wo": "veröffentlicht (23.12.2026)"
   }
  },
  {
@@ -1516,9 +1517,9 @@
    "name": "Interesse Reisekompass",
    "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Hoch bei „Welche dieser Angebote würden sie wahrscheinlich nutzen?“: Kostenloser Reisekompass. Sonst Kein.",
    "ordner": "Reisestressoren",
-   "testmodus": "Entwurf, noch nicht veröffentlicht und nicht getestet.",
+   "testmodus": "Noch nicht getestet.",
    "typ": "Workflow",
-   "wo": "Entwurf"
+   "wo": "veröffentlicht (23.12.2026)"
   }
  },
  {
@@ -1528,9 +1529,9 @@
    "name": "Interesse Reiseprofil",
    "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Hoch bei „Welches dieser Themen würde sie persönlich am meisten interessieren?“: Ein Reiseziel finden, das wirklich zu mir passt · Eine Reise die zu meiner aktuellen Lebensphase passt, bei „Welche dieser Angebote würden sie wahrscheinlich nutzen?“: Persönliches Reiseprofil, oder bei „Würden sie gerne erfahren, wie sie Reiseziele auswählen können …?“: Ja, das interessiert mich sehr · Ja, das klingt spannend. Mittel bei „Würden sie gerne erfahren, wie sie Reiseziele auswählen können …?“: Vielleicht. Sonst Kein.",
    "ordner": "Reisestressoren",
-   "testmodus": "Entwurf, noch nicht veröffentlicht und nicht getestet.",
+   "testmodus": "Noch nicht getestet.",
    "typ": "Workflow",
-   "wo": "Entwurf"
+   "wo": "veröffentlicht (23.12.2026)"
   }
  },
  {
@@ -1540,9 +1541,9 @@
    "name": "Interesse Reiseziel-Coaching",
    "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Hoch bei „Welches dieser Themen würde sie persönlich am meisten interessieren?“: Ein Reiseziel finden, das wirklich zu mir passt · Eine Reise die zu meiner aktuellen Lebensphase passt, bei „Welche dieser Angebote würden sie wahrscheinlich nutzen?“: Individuelles Reiseziel-Coaching, oder bei „Würden sie gerne erfahren, wie sie Reiseziele auswählen können …?“: Ja, das interessiert mich sehr. Mittel bei „Würden sie gerne erfahren, wie sie Reiseziele auswählen können …?“: Vielleicht. Sonst Kein.",
    "ordner": "Reisestressoren",
-   "testmodus": "Entwurf, noch nicht veröffentlicht und nicht getestet.",
+   "testmodus": "Noch nicht getestet.",
    "typ": "Workflow",
-   "wo": "Entwurf"
+   "wo": "veröffentlicht (23.12.2026)"
   }
  },
  {
@@ -1552,9 +1553,9 @@
    "name": "Wunsch Reisekompass",
    "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Ja bei „Welche dieser Angebote würden sie wahrscheinlich nutzen?“: Kostenloser Reisekompass, oder bei „Ich möchte den kostenlosen energetischen Reisekompass erhalten“: Ja. Sonst Nein.",
    "ordner": "Reisestressoren",
-   "testmodus": "Entwurf, noch nicht veröffentlicht und nicht getestet.",
+   "testmodus": "Noch nicht getestet.",
    "typ": "Workflow",
-   "wo": "Entwurf"
+   "wo": "veröffentlicht (23.12.2026)"
   }
  },
  {
