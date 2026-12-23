@@ -714,10 +714,10 @@ function zeig(){
   F.textContent="";
   const p=alleP().find(p=>h===slug(p[1])||h.startsWith(slug(p[1])+"-")), i=el("div","in");
   const t=p&&typen(p[0]).find(t=>h===slug(p[1])+"-"+slug(t));
-  if(!ready){ F.append(kopf("Alle Prozesse",[]),i); i.append(el("p","leer","Wird geladen…")); return; }
-  if(!nodes.size){ F.append(kopf("Alle Prozesse",[]),i); i.append(el("p","leer","Die Daten sind in dieser Ansicht nicht verfügbar.")); return; }
+  if(!ready){ F.append(kopf("Reisebüro Eisenstein GHL-Prozesse",[]),i); i.append(el("p","leer","Wird geladen…")); return; }
+  if(!nodes.size){ F.append(kopf("Reisebüro Eisenstein GHL-Prozesse",[]),i); i.append(el("p","leer","Die Daten sind in dieser Ansicht nicht verfügbar.")); return; }
   if(!p){
-    F.append(kopf("Alle Prozesse",[]),i); if(ichBins) i.append(zettel); const r=el("div","raster");
+    F.append(kopf("Reisebüro Eisenstein GHL-Prozesse",[]),i); if(ichBins) i.append(zettel); const r=el("div","raster");
     alleP().forEach(p=>{ const n=teile(p[0]).length; if(n) r.append(kachel(p[1],"",p[2],p[3],slug(p[1]))); }); i.append(r);
   } else if(!t){
     F.append(kopf(p[1],[["Übersicht","start"]]),i); if(ichBins&&WORUM[p[0]]) i.append(worum(p[0])); const r=el("div","raster");
