@@ -440,6 +440,14 @@
   }
  },
  {
+  "id": "e-rs-survey-wf-benachrichtigung",
+  "data": {
+   "from": "rs-survey",
+   "to": "rs-wf-benachrichtigung",
+   "ausloeser": "nach dem Absenden, wartet 2 Minuten"
+  }
+ },
+ {
   "id": "e-rs-survey-wf-interesse-energetisch",
   "data": {
    "ausloeser": "nach dem Absenden",
@@ -525,6 +533,14 @@
    "ausloeser": "setzt Ja / Nein",
    "from": "rs-wf-bedarf-reisezielcoaching",
    "to": "rs-wert-bedarf-reisezielcoaching"
+  }
+ },
+ {
+  "id": "e-rs-wf-benachrichtigung-n",
+  "data": {
+   "from": "rs-wf-benachrichtigung",
+   "to": "rs-n-ergebnis",
+   "ausloeser": "nach 2 Minuten"
   }
  },
  {

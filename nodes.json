@@ -1260,6 +1260,17 @@
   }
  },
  {
+  "id": "rs-n-ergebnis",
+  "data": {
+   "fehlt": false,
+   "ordner": "Reisestressoren",
+   "name": "Reise-Stressoren: Ergebnis",
+   "typ": "Benachrichtigung",
+   "wo": "im Workflow „Reisestressoren – Benachrichtigung“ · Betreff: Reise-Stressoren: Vorname Nachname · an All Users",
+   "notiz": "Interne Mail nach jeder ausgefüllten Umfrage. Enthält Name, E-Mail, die Interessen (Hoch / Mittel / Kein) und den erkannten Bedarf (Ja / Nein) je Angebot, das Interesse an energetischem Reisen und den Freitext zu „Was wünschen Sie sich von einer Reise am meisten?“."
+  }
+ },
+ {
   "id": "rs-survey",
   "data": {
    "fehlt": false,
@@ -1449,6 +1460,17 @@
    "testmodus": "Entwurf, noch nicht veröffentlicht und nicht getestet.",
    "typ": "Workflow",
    "wo": "Entwurf"
+  }
+ },
+ {
+  "id": "rs-wf-benachrichtigung",
+  "data": {
+   "fehlt": false,
+   "ordner": "Reisestressoren",
+   "name": "Reisestressoren – Benachrichtigung",
+   "typ": "Workflow",
+   "wo": "Trigger Survey Submitted (Reise-Stressoren) · Wait 2 Min. · Internal Notification",
+   "notiz": "Startet, wenn der Survey „Reise-Stressoren“ abgeschickt wird. Wartet 2 Minuten, bis die anderen Workflows die Auswertungsfelder gefüllt haben, und schickt dann die interne Benachrichtigung."
   }
  },
  {
