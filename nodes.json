@@ -1103,7 +1103,7 @@
    "name": "Was wünschen Sie sich von einer Reise am meisten?",
    "ordner": "Reisestressoren",
    "typ": "Custom Field",
-   "wo": "Ordner „Reisestressoren“ · {{contact.rs_motive}} · Multi line"
+   "wo": "Ordner „Reisestressoren - Ergebnis“ · {{contact.rs_motive}} · Multi line"
   }
  },
  {
@@ -1290,7 +1290,7 @@
    "name": "Bedarf Farblicht",
    "ordner": "Reisestressoren",
    "typ": "Custom Field",
-   "wo": "Ordner „Reisestressoren“ · {{contact.rs_wert_bedarf_farblicht}} · Radio: Ja / Nein"
+   "wo": "Ordner „Reisestressoren - Ergebnis“ · {{contact.rs_wert_bedarf_farblicht}} · Radio: Ja / Nein"
   }
  },
  {
@@ -1301,7 +1301,7 @@
    "name": "Bedarf ReiseBalance",
    "ordner": "Reisestressoren",
    "typ": "Custom Field",
-   "wo": "Ordner „Reisestressoren“ · {{contact.rs_wert_bedarf_reisebalance}} · Radio: Ja / Nein"
+   "wo": "Ordner „Reisestressoren - Ergebnis“ · {{contact.rs_wert_bedarf_reisebalance}} · Radio: Ja / Nein"
   }
  },
  {
@@ -1312,7 +1312,7 @@
    "name": "Bedarf Reisekompass",
    "ordner": "Reisestressoren",
    "typ": "Custom Field",
-   "wo": "Ordner „Reisestressoren“ · {{contact.rs_wert_bedarf_reisekompass}} · Radio: Ja / Nein"
+   "wo": "Ordner „Reisestressoren - Ergebnis“ · {{contact.rs_wert_bedarf_reisekompass}} · Radio: Ja / Nein"
   }
  },
  {
@@ -1323,7 +1323,7 @@
    "name": "Bedarf Reiseprofil",
    "ordner": "Reisestressoren",
    "typ": "Custom Field",
-   "wo": "Ordner „Reisestressoren“ · {{contact.rs_wert_bedarf_reiseprofil}} · Radio: Ja / Nein"
+   "wo": "Ordner „Reisestressoren - Ergebnis“ · {{contact.rs_wert_bedarf_reiseprofil}} · Radio: Ja / Nein"
   }
  },
  {
@@ -1334,7 +1334,7 @@
    "name": "Bedarf Reiseziel-Coaching",
    "ordner": "Reisestressoren",
    "typ": "Custom Field",
-   "wo": "Ordner „Reisestressoren“ · {{contact.rs_wert_bedarf_reisezielcoaching}} · Radio: Ja / Nein"
+   "wo": "Ordner „Reisestressoren - Ergebnis“ · {{contact.rs_wert_bedarf_reisezielcoaching}} · Radio: Ja / Nein"
   }
  },
  {
@@ -1345,7 +1345,7 @@
    "name": "Interesse energetisches Reisen",
    "ordner": "Reisestressoren",
    "typ": "Custom Field",
-   "wo": "Ordner „Reisestressoren“ · {{contact.rs_wert_interesse_energetisch}} · Radio: Hoch / Mittel / Kein"
+   "wo": "Ordner „Reisestressoren - Ergebnis“ · {{contact.rs_wert_interesse_energetisch}} · Radio: Hoch / Mittel / Kein"
   }
  },
  {
@@ -1356,7 +1356,7 @@
    "name": "Interesse Farblicht",
    "ordner": "Reisestressoren",
    "typ": "Custom Field",
-   "wo": "Ordner „Reisestressoren“ · {{contact.rs_wert_interesse_farblicht}} · Radio: Hoch / Mittel / Kein"
+   "wo": "Ordner „Reisestressoren - Ergebnis“ · {{contact.rs_wert_interesse_farblicht}} · Radio: Hoch / Mittel / Kein"
   }
  },
  {
@@ -1367,7 +1367,7 @@
    "name": "Interesse ReiseBalance",
    "ordner": "Reisestressoren",
    "typ": "Custom Field",
-   "wo": "Ordner „Reisestressoren“ · {{contact.rs_wert_interesse_reisebalance}} · Radio: Hoch / Mittel / Kein"
+   "wo": "Ordner „Reisestressoren - Ergebnis“ · {{contact.rs_wert_interesse_reisebalance}} · Radio: Hoch / Mittel / Kein"
   }
  },
  {
@@ -1378,7 +1378,7 @@
    "name": "Interesse Reisekompass",
    "ordner": "Reisestressoren",
    "typ": "Custom Field",
-   "wo": "Ordner „Reisestressoren“ · {{contact.rs_wert_interesse_reisekompass}} · Radio: Hoch / Mittel / Kein"
+   "wo": "Ordner „Reisestressoren - Ergebnis“ · {{contact.rs_wert_interesse_reisekompass}} · Radio: Hoch / Mittel / Kein"
   }
  },
  {
@@ -1389,7 +1389,7 @@
    "name": "Interesse Reiseprofil",
    "ordner": "Reisestressoren",
    "typ": "Custom Field",
-   "wo": "Ordner „Reisestressoren“ · {{contact.rs_wert_interesse_reiseprofil}} · Radio: Hoch / Mittel / Kein"
+   "wo": "Ordner „Reisestressoren - Ergebnis“ · {{contact.rs_wert_interesse_reiseprofil}} · Radio: Hoch / Mittel / Kein"
   }
  },
  {
@@ -1400,7 +1400,7 @@
    "name": "Interesse Reiseziel-Coaching",
    "ordner": "Reisestressoren",
    "typ": "Custom Field",
-   "wo": "Ordner „Reisestressoren“ · {{contact.rs_wert_interesse_reisezielcoaching}} · Radio: Hoch / Mittel / Kein"
+   "wo": "Ordner „Reisestressoren - Ergebnis“ · {{contact.rs_wert_interesse_reisezielcoaching}} · Radio: Hoch / Mittel / Kein"
   }
  },
  {
@@ -1411,7 +1411,7 @@
    "name": "Wunsch Reisekompass",
    "ordner": "Reisestressoren",
    "typ": "Custom Field",
-   "wo": "Ordner „Reisestressoren“ · {{contact.rs_wert_wunsch_reisekompass}} · Radio: Ja / Nein"
+   "wo": "Ordner „Reisestressoren - Ergebnis“ · {{contact.rs_wert_wunsch_reisekompass}} · Radio: Ja / Nein"
   }
  },
  {
